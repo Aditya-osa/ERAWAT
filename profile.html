@@ -25,11 +25,27 @@
     .about-narrative__text {
       width: 100% !important;
       max-width: 100% !important;
+      text-align: left !important;
+    }
+    .about-narrative {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 2rem !important;
+    }
+    .about-narrative__heading {
+      margin: 0 0 0.75rem 0 !important;
+      line-height: 1.25 !important;
     }
     .about-narrative__text p {
       width: 100% !important;
       max-width: 100% !important;
       max-inline-size: 100% !important;
+      line-height: 1.4 !important;
+      margin: 0 0 0.9rem 0 !important;
+      text-align: left !important;
+    }
+    .about-narrative__text p:last-child {
+      margin-bottom: 0 !important;
     }
   </style>
 </head>
@@ -211,10 +227,10 @@
           <div class="split-layout__content" data-aos="fade-right">
             <span class="section-tag"><span class="section-tag__dot"></span>Company Overview</span>
             <h2 class="split-layout__heading">Empty capsules, made in Indore since 1997.</h2>
-            <p class="split-layout__lead">
+            <p class="split-layout__lead" style="line-height: 1.4;">
               Erawat Pharma Limited is part of the Erawat Group. We make empty hard capsules in gelatin and in HPMC for vegetarian formulations, and we are the second largest capsule manufacturer in India.
             </p>
-            <p class="split-layout__lead">
+            <p class="split-layout__lead" style="line-height: 1.4;">
               Our team has worked in capsule technology for more than 30 years as a group, and a strong R&amp;D unit sits behind every batch we ship.
             </p>
             <div>
@@ -361,7 +377,7 @@
           <div class="split-layout__content" data-aos="fade-left" data-aos-delay="150">
             <span class="section-tag"><span class="section-tag__dot"></span>Engineering &amp; Support</span>
             <h2 class="split-layout__heading">Backed by technical people, not just a sales desk.</h2>
-            <p class="split-layout__lead">
+            <p class="split-layout__lead" style="line-height: 1.4;">
               Our R&amp;D unit and EPL technical team work with customers on filling machine settings and problem solving. When a capsule behaves differently on your line, you talk to someone who understands both the capsule and the machine.
             </p>
             <div>
