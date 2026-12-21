@@ -214,7 +214,7 @@
           </div>
           <div class="split-layout__media" data-aos="fade-left" data-aos-delay="150">
             <div class="ph" data-ratio="3:2">
-              <img src="images/whoweare2.png" alt="Erawat engineering and operations team at plant">
+              <img src="images/careers-capsules.jpg" alt="Erawat blue and white hard capsules">
               <span class="ph__tag">Team at plant, 3:2</span>
             </div>
           </div>
