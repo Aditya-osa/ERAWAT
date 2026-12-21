@@ -1802,16 +1802,10 @@
         grid-template-columns: 1fr 1fr;
         gap: 0.75rem;
         width: 100% !important;
-        height: 0;
+        height: 140px !important;
         margin-left: 0 !important;
-        opacity: 0;
-        overflow: hidden;
-        transition: height 0.35s ease, opacity 0.3s ease;
-      }
-
-      .lwh-card.is-open .lwh-side {
-        height: 140px;
-        opacity: 1;
+        opacity: 1 !important;
+        overflow: visible;
       }
 
       .lwh-side-item {
@@ -1819,26 +1813,6 @@
         clip-path: none !important;
         opacity: 1 !important;
         transform: none !important;
-      }
-
-      .lwh-touch-btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        position: absolute;
-        top: 0.85rem;
-        right: 0.85rem;
-        z-index: 4;
-        padding: 0.35rem 0.75rem;
-        border: 0;
-        border-radius: 999px;
-        background: rgba(8, 8, 8, 0.72);
-        color: #F4F0E8;
-        font-size: 0.7rem;
-        font-weight: 600;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        cursor: pointer;
       }
 
       .lwh-meta {
@@ -3459,8 +3433,6 @@ font-size: clamp(17px, 1.0625vw, 17px);
               <article class="lwh-card" id="ww-lwh-card">
                 <div class="lwh-main">
                   <video class="lwh-img" id="ww-video" data-src="images/yellow-tab.mp4" autoplay loop muted playsinline preload="none" aria-label="Automated cleanroom capsule production and AC container logistics"></video>
-                  <button type="button" class="lwh-touch-btn" id="ww-touch-btn" aria-expanded="false">+2 Views</button>
-                 
                 </div>
                 <div class="lwh-side">
                   <div class="lwh-side-item">
