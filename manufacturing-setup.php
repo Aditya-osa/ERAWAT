@@ -12,11 +12,11 @@
   <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
     <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/styles.css?v=2.4">
+  <link rel="stylesheet" href="css/styles.css?v=2.5">
   <link rel="stylesheet" href="css/aos.css">
   <style>
     .about-narrative,
@@ -81,7 +81,7 @@
        1. STICKY HEADER
        ==================================================================== -->
   <header class="site-header">
-    <!-- Top Utility Bar (Modern Sleek Design) -->
+    <!-- Top Utility Bar -->
     <div class="site-topbar">
       <div class="site-topbar__inner">
         <div class="site-topbar__left">
@@ -119,8 +119,6 @@
             <a href="request-sample.html" class="site-topbar__link site-topbar__link--highlight">Request Sample</a>
           </div>
 
-
-
           <span class="site-topbar__divider" aria-hidden="true"></span>
 
           <a href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer"
@@ -135,6 +133,7 @@
         </div>
       </div>
     </div>
+
     <div class="header__inner">
       <a class="brand" href="index.html" aria-label="Erawat Pharma Limited Home" data-aos="fade-down"
         data-aos-duration="600">
@@ -144,15 +143,19 @@
         </span>
       </a>
 
-      <button type="button" id="navToggle" class="nav-toggle" aria-controls="siteNav" aria-expanded="false">
-        Menu
+      <button type="button" id="navToggle" class="nav-toggle" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="nav-toggle__lines" aria-hidden="true">
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </span>
       </button>
 
       <nav class="site-nav" id="siteNav" aria-label="Primary navigation" data-aos="fade-down" data-aos-duration="600"
         data-aos-delay="100">
         <ul class="nav__list">
           <li><a class="nav__link" href="profile.html">About</a></li>
-          <li><a class="nav__link is-active" href="manufacturing-setup.html">Manufacturing Setup</a></li>
+          <li><a class="nav__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
           <li><a class="nav__link" href="certification.html">Certification</a></li>
           <li><a class="nav__link" href="epl-products.html">Products</a></li>
           <li><a class="nav__link" href="export.html">Export</a></li>
@@ -224,16 +227,11 @@
       <div class="container page-banner__inner">
         <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Infrastructure &amp; Capacity</span>
         <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Manufacturing Setup</h1>
-        <nav class="breadcrumb" aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="150">
-          <a href="index.html">Home</a>
-          <span class="breadcrumb__sep">/</span>
-          <span class="breadcrumb__current">Manufacturing Setup</span>
-        </nav>
       </div>
     </section>
 
     <!-- 2. Intro + Facility Facts -->
-    <section class="section">
+    <section class="section" style="padding-block: 1rem 1.25rem !important;">
       <div class="container">
         <div class="split-layout">
           <div class="split-layout__content" data-aos="fade-right">
@@ -286,7 +284,7 @@
         <!-- Manufacturing Setup & Machinery Detailed Information -->
         <div class="about-narrative" data-aos="fade-up" data-aos-delay="150">
           <div class="about-narrative__item">
-            <h2 class="about-narrative__heading">Manufacturing Setup</h2>
+            <h2 class="about-narrative__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Manufacturing Setup</h2>
             <div class="about-narrative__text">
               <p>
                 With fully automated &amp; state of the art manufacturing facility, we are manufacturing more than 6.5 billion capsules in a wide range of sizes &amp; varities.
@@ -295,7 +293,7 @@
           </div>
 
           <div class="about-narrative__item">
-            <h2 class="about-narrative__heading">Machinery</h2>
+            <h2 class="about-narrative__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Machinery</h2>
             <div class="about-narrative__text">
               <p>
                 Our Highspeed <strong>capsule manufacturing</strong> plants and the printing machines are manufactured at highly Sophisticated Engineering facility of the group, Erawat Engineering Pvt. Ltd. Some of the distinct features of our capsule manufacturing plant are:-
@@ -449,67 +447,6 @@
       </div>
     </section>
 
-    <!-- 4. Quality Control Lab (Split) -->
-    <section class="section">
-      <div class="container">
-        <div class="split-layout split-layout--img-left">
-          <div class="split-layout__media" data-aos="fade-right">
-            <div class="ph" data-ratio="4:3">
-              <img src="images/whoweare3.png" alt="Analytical QC testing laboratory with calibrated instruments">
-              <span class="ph__tag">Lab instruments, 4:3</span>
-            </div>
-          </div>
-          <div class="split-layout__content" data-aos="fade-left" data-aos-delay="150">
-            <span class="section-tag"><span class="section-tag__dot"></span>In-House Analytical Laboratory</span>
-            <h2 class="split-layout__heading">Tested before it leaves.</h2>
-            <p class="split-layout__lead">
-              Dimension, moisture, disintegration and visual checks run on every lot. Retention samples are kept for traceability across the product shelf life.
-            </p>
-            <ul style="padding-left: 1.25rem; line-height: 1.8; color: var(--ink-700); margin: 0;">
-              <li><strong>Dimensional checks:</strong> Lock length, wall thickness, and outer diameter tolerance tests.</li>
-              <li><strong>Chemical analysis:</strong> Moisture balance, loss on drying (LOD), and sulphated ash.</li>
-              <li><strong>Microbiological screening:</strong> Bioburden and total aerobic microbial counts.</li>
-            </ul>
-            <div style="margin-top: 1rem;">
-              <a class="btn-gradient-pill" href="technical-details.html"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">See Pharmacopeial Standards</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">See Pharmacopeial Standards</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 5. Product Packaging Gallery -->
-        <div style="margin-top: var(--space-3xl);">
-          <span class="section-tag" data-aos="fade-up"><span class="section-tag__dot"></span>Facility Tour</span>
-          <h2 class="section-heading" data-aos="fade-up" data-aos-delay="100">Product Packaging</h2>
-          <div class="gallery-grid gallery-grid--packaging gallery-grid--full-height">
-            <div class="gallery-tile gallery-tile--full-height" data-aos="zoom-in" data-aos-delay="100">
-              <img src="images/pack1n.jpg" alt="Erawat Pharma Limited Corrugated Export Packaging Carton - Front">
-              <span class="gallery-tile__caption">01 Export Packaging Carton (Front)</span>
-            </div>
-            <div class="gallery-tile gallery-tile--full-height" data-aos="zoom-in" data-aos-delay="200">
-              <img src="images/packaging-box2.png" alt="Erawat Pharma Limited Corrugated Export Packaging Carton - Side">
-              <span class="gallery-tile__caption">02 Export Packaging Carton (Side)</span>
-            </div>
-            <!-- <div class="gallery-tile" data-aos="zoom-in" data-aos-delay="300">
-              <img src="images/whoweare2.png" alt="Automated Inspection">
-              <span class="gallery-tile__caption">03 Inspection</span>
-            </div>
-            <div class="gallery-tile" data-aos="zoom-in" data-aos-delay="400">
-              <img src="images/whoweare4.png" alt="Packing Station">
-              <span class="gallery-tile__caption">04 Packing</span>
-            </div>
-            <div class="gallery-tile" data-aos="zoom-in" data-aos-delay="500">
-              <img src="images/buycard3.png" alt="Climate-Controlled Warehouse">
-              <span class="gallery-tile__caption">05 Warehouse</span>
-            </div>
-            <div class="gallery-tile" data-aos="zoom-in" data-aos-delay="600">
-              <img src="images/whoweare3.png" alt="R&D Analytical Lab">
-              <span class="gallery-tile__caption">06 R&amp;D lab</span>
-            </div> -->
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 6. CTA Band -->
     <section class="cta-band" aria-label="Call to Action">
       <div class="container cta-band__inner">
@@ -535,26 +472,19 @@
           <p class="footer__desc">
             Erawat Pharma Limited, an Erawat Group Company, ranks among the top Capsule manufacturers in the world &amp; second largest in India. Founded in 1997.
           </p>
-
-          <div class="footer__contact">
-            <h2 class="footer__heading">Contact Details</h2>
-            <address class="footer__address">
-              <span class="footer__address-line">12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span>
-              <a class="footer__link" href="tel:+917316659100">+91 731 6659100</a>
-              <a class="footer__link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
-              <a class="footer__link" href="mailto:marketing@erawatgroup.com">marketing@erawatgroup.com</a>
-            </address>
-          </div>
         </div>
 
-        <div class="footer__columns">
+        <div class="footer__columns footer__columns--3">
           <div>
             <h2 class="footer__heading">Quick links</h2>
             <ul class="footer__list">
-              <li><a class="footer__link" href="index.html">Home</a></li>
-              <li><a class="footer__link" href="epl-products.html">Products</a></li>
-              <li><a class="footer__link" href="technical-details.html">Technical Details</a></li>
+              <li><a class="footer__link" href="profile.html">About</a></li>
+              <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
               <li><a class="footer__link" href="certification.html">Certification</a></li>
+              <li><a class="footer__link" href="epl-products.html">Products</a></li>
+              <li><a class="footer__link" href="contact.html">Contact</a></li>
+              <li><a class="footer__link" href="careers.html">Careers</a></li>
+              <li><a class="footer__link" href="#" data-open-modal="modalSendInquiry">Send Inquiry</a></li>
             </ul>
           </div>
 
@@ -569,14 +499,14 @@
             </ul>
           </div>
 
-          <div>
-            <h2 class="footer__heading">Navigation</h2>
-            <ul class="footer__list">
-              <li><a class="footer__link" href="export.html">Export</a></li>
-              <li><a class="footer__link" href="contact.html">Contact Us</a></li>
-              <li><a class="footer__link" href="product.html">Size-by-Size Details</a></li>
-              <li><a class="footer__link" href="sitemap.html">SiteMap</a></li>
-            </ul>
+          <div class="footer__contact">
+            <h2 class="footer__heading">Contact Details</h2>
+            <address class="footer__address">
+              <span class="footer__address-line">12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span>
+              <a class="footer__link" href="tel:+917316659100">+91 731 6659100</a>
+              <a class="footer__link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
+              <a class="footer__link" href="mailto:marketing@erawatgroup.com">marketing@erawatgroup.com</a>
+            </address>
           </div>
         </div>
       </div>

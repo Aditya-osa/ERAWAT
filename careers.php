@@ -12,11 +12,11 @@
   <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=2.5">
   <link rel="stylesheet" href="css/aos.css">
 </head>
 <body>
@@ -35,7 +35,7 @@
        1. STICKY HEADER
        ==================================================================== -->
   <header class="site-header">
-    <!-- Top Utility Bar (Modern Sleek Design) -->
+    <!-- Top Utility Bar -->
     <div class="site-topbar">
       <div class="site-topbar__inner">
         <div class="site-topbar__left">
@@ -73,8 +73,6 @@
             <a href="request-sample.html" class="site-topbar__link site-topbar__link--highlight">Request Sample</a>
           </div>
 
-
-
           <span class="site-topbar__divider" aria-hidden="true"></span>
 
           <a href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer"
@@ -89,6 +87,7 @@
         </div>
       </div>
     </div>
+
     <div class="header__inner">
       <a class="brand" href="index.html" aria-label="Erawat Pharma Limited Home" data-aos="fade-down"
         data-aos-duration="600">
@@ -98,8 +97,12 @@
         </span>
       </a>
 
-      <button type="button" id="navToggle" class="nav-toggle" aria-controls="siteNav" aria-expanded="false">
-        Menu
+      <button type="button" id="navToggle" class="nav-toggle" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="nav-toggle__lines" aria-hidden="true">
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </span>
       </button>
 
       <nav class="site-nav" id="siteNav" aria-label="Primary navigation" data-aos="fade-down" data-aos-duration="600"
@@ -111,7 +114,7 @@
           <li><a class="nav__link" href="epl-products.html">Products</a></li>
           <li><a class="nav__link" href="export.html">Export</a></li>
           <li><a class="nav__link" href="contact.html">Contact</a></li>
-          <li><a class="nav__link is-active" href="careers.html">Careers</a></li>
+          <li><a class="nav__link" href="careers.html">Careers</a></li>
         </ul>
         <div class="nav__mobile-cta">
           <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
@@ -178,11 +181,6 @@
       <div class="container page-banner__inner">
         <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Join Our Team</span>
         <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Careers at Erawat</h1>
-        <nav class="breadcrumb" aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="150">
-          <a href="index.html">Home</a>
-          <span class="breadcrumb__sep">/</span>
-          <span class="breadcrumb__current">Careers</span>
-        </nav>
       </div>
     </section>
 
@@ -192,7 +190,7 @@
         <div class="split-layout">
           <div class="split-layout__content" data-aos="fade-right">
             <span class="section-tag"><span class="section-tag__dot"></span>Engineering Culture</span>
-            <h2 class="split-layout__heading">Work on something that goes into every tablet and capsule line.</h2>
+            <h2 class="split-layout__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Work on something that goes into every tablet and capsule line.</h2>
             <p class="split-layout__lead">
               Erawat has been making capsules since 1997. You will work with experienced engineers, a technical R&amp;D team and a plant that runs every day. We train people on the job and promote from within.
             </p>
@@ -211,7 +209,7 @@
         <!-- 3. Current Openings Accordion -->
         <div id="openPositions" class="career-openings-section" data-aos="fade-up">
           <span class="section-tag"><span class="section-tag__dot"></span>Opportunities</span>
-          <h2 class="section-heading" style="margin-bottom: 0.5rem;">Current Openings</h2>
+          <h2 class="section-heading" style="margin-bottom: 0.5rem; color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Current Openings</h2>
           <p style="color: var(--ink-600); font-size: 0.95rem; margin-bottom: 1.5rem;">
             Explore our open positions across engineering, quality assurance, chemical formulation, and operations. Click on any role to view detailed responsibilities and qualifications.
           </p>
@@ -566,7 +564,7 @@
       <div class="container">
         <div class="join-us-card" id="joinUsCard">
           <div class="join-us-header">
-            <h2 class="join-us-title">Join Us</h2>
+            <h2 class="join-us-title" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Join Us</h2>
             <p class="join-us-lead">We are hiring! Erawat Group is always in search of good talent. Reach us &amp; be a part of our team</p>
           </div>
 
@@ -939,26 +937,19 @@
           <p class="footer__desc">
             Erawat Pharma Limited, an Erawat Group Company, ranks among the top Capsule manufacturers in the world &amp; second largest in India. Founded in 1997.
           </p>
-
-          <div class="footer__contact">
-            <h2 class="footer__heading">Contact Details</h2>
-            <address class="footer__address">
-              <span class="footer__address-line">12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span>
-              <a class="footer__link" href="tel:+917316659100">+91 731 6659100</a>
-              <a class="footer__link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
-              <a class="footer__link" href="mailto:marketing@erawatgroup.com">marketing@erawatgroup.com</a>
-            </address>
-          </div>
         </div>
 
-        <div class="footer__columns">
+        <div class="footer__columns footer__columns--3">
           <div>
             <h2 class="footer__heading">Quick links</h2>
             <ul class="footer__list">
-              <li><a class="footer__link" href="index.html">Home</a></li>
-              <li><a class="footer__link" href="epl-products.html">Products</a></li>
-              <li><a class="footer__link" href="technical-details.html">Technical Details</a></li>
+              <li><a class="footer__link" href="profile.html">About</a></li>
+              <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
               <li><a class="footer__link" href="certification.html">Certification</a></li>
+              <li><a class="footer__link" href="epl-products.html">Products</a></li>
+              <li><a class="footer__link" href="contact.html">Contact</a></li>
+              <li><a class="footer__link" href="careers.html">Careers</a></li>
+              <li><a class="footer__link" href="#" data-open-modal="modalSendInquiry">Send Inquiry</a></li>
             </ul>
           </div>
 
@@ -969,18 +960,18 @@
               <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
               <li><a class="footer__link" href="why-us.html">Why Choose Us</a></li>
               <li><a class="footer__link" href="request-sample.html">Request Sample</a></li>
-              <li><a class="footer__link is-active" href="careers.html">Careers</a></li>
+              <li><a class="footer__link" href="careers.html">Careers</a></li>
             </ul>
           </div>
 
-          <div>
-            <h2 class="footer__heading">Navigation</h2>
-            <ul class="footer__list">
-              <li><a class="footer__link" href="export.html">Export</a></li>
-              <li><a class="footer__link" href="contact.html">Contact Us</a></li>
-              <li><a class="footer__link" href="product.html">Size-by-Size Details</a></li>
-              <li><a class="footer__link" href="sitemap.html">SiteMap</a></li>
-            </ul>
+          <div class="footer__contact">
+            <h2 class="footer__heading">Contact Details</h2>
+            <address class="footer__address">
+              <span class="footer__address-line">12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span>
+              <a class="footer__link" href="tel:+917316659100">+91 731 6659100</a>
+              <a class="footer__link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
+              <a class="footer__link" href="mailto:marketing@erawatgroup.com">marketing@erawatgroup.com</a>
+            </address>
           </div>
         </div>
       </div>

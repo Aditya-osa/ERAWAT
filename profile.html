@@ -12,11 +12,11 @@
   <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/styles.css?v=2.2">
+  <link rel="stylesheet" href="css/styles.css?v=2.5">
   <link rel="stylesheet" href="css/aos.css">
   <style>
     .about-narrative,
@@ -34,7 +34,7 @@
     }
     .about-narrative__heading {
       margin: 0 0 0.75rem 0 !important;
-      line-height: 1.25 !important;
+      line-height: 1.15 !important;
     }
     .about-narrative__text p {
       width: 100% !important;
@@ -65,7 +65,7 @@
        1. STICKY HEADER
        ==================================================================== -->
   <header class="site-header">
-    <!-- Top Utility Bar (Modern Sleek Design) -->
+    <!-- Top Utility Bar -->
     <div class="site-topbar">
       <div class="site-topbar__inner">
         <div class="site-topbar__left">
@@ -103,8 +103,6 @@
             <a href="request-sample.html" class="site-topbar__link site-topbar__link--highlight">Request Sample</a>
           </div>
 
-
-
           <span class="site-topbar__divider" aria-hidden="true"></span>
 
           <a href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer"
@@ -119,6 +117,7 @@
         </div>
       </div>
     </div>
+
     <div class="header__inner">
       <a class="brand" href="index.html" aria-label="Erawat Pharma Limited Home" data-aos="fade-down"
         data-aos-duration="600">
@@ -139,7 +138,7 @@
       <nav class="site-nav" id="siteNav" aria-label="Primary navigation" data-aos="fade-down" data-aos-duration="600"
         data-aos-delay="100">
         <ul class="nav__list">
-          <li><a class="nav__link is-active" href="profile.html">About</a></li>
+          <li><a class="nav__link" href="profile.html">About</a></li>
           <li><a class="nav__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
           <li><a class="nav__link" href="certification.html">Certification</a></li>
           <li><a class="nav__link" href="epl-products.html">Products</a></li>
@@ -212,11 +211,7 @@
       <div class="container page-banner__inner">
         <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>About</span>
         <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">About Erawat Pharma</h1>
-        <nav class="breadcrumb" aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="150">
-          <a href="index.html">Home</a>
-          <span class="breadcrumb__sep">/</span>
-          <span class="breadcrumb__current">About</span>
-        </nav>
+      
       </div>
     </section>
 
@@ -226,11 +221,11 @@
         <div class="split-layout">
           <div class="split-layout__content" data-aos="fade-right">
             <span class="section-tag"><span class="section-tag__dot"></span>Company Overview</span>
-            <h2 class="split-layout__heading">Empty capsules, made in Indore since 1997.</h2>
-            <p class="split-layout__lead" style="line-height: 1.4;">
+            <h2 class="split-layout__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Empty capsules, made in Indore since 1997.</h2>
+            <p class="split-layout__lead">
               Erawat Pharma Limited is part of the Erawat Group. We make empty hard capsules in gelatin and in HPMC for vegetarian formulations, and we are the second largest capsule manufacturer in India.
             </p>
-            <p class="split-layout__lead" style="line-height: 1.4;">
+            <p class="split-layout__lead">
               Our team has worked in capsule technology for more than 30 years as a group, and a strong R&amp;D unit sits behind every batch we ship.
             </p>
             <div>
@@ -238,82 +233,116 @@
             </div>
           </div>
           <div class="split-layout__media split-layout__img--offset" data-aos="fade-left" data-aos-delay="150">
-            <div class="ph" data-ratio="4:3">
-              <img src="images/whoweare1.png" alt="Capsule macro close-up view of empty hard gelatin and vegetarian shells">
-              <span class="ph__tag">Capsule macro, 4:3</span>
+            <div class="split-collage">
+              <div class="split-collage__item split-collage__item--wide">
+                <img src="images/aboutnew1.jpg" alt="Erawat capsule manufacturing facility" loading="eager">
+              </div>
+              <div class="split-collage__item">
+                <img src="images/aboutnew2.jpg" alt="Erawat cleanroom production lines" loading="lazy">
+              </div>
+              <div class="split-collage__item">
+                <img src="images/aboutnew3.jpg" alt="Erawat capsule quality inspection" loading="lazy">
+              </div>
             </div>
           </div>
         </div>
 
         <!-- 3. Stat Strip -->
-        <!-- <div class="stat-strip" data-aos="fade-up">
+        <div class="stat-strip" data-aos="fade-up">
+          <div class="stat-strip__item">
+            <span class="stat-strip__num">#2</span>
+            <span class="stat-strip__label">Largest Capsule Manufacturer in India</span>
+          </div>
           <div class="stat-strip__item">
             <span class="stat-strip__num">1997</span>
-            <span class="stat-strip__label">Year founded</span>
+            <span class="stat-strip__label">Year Founded</span>
           </div>
           <div class="stat-strip__item">
-            <span class="stat-strip__num">30+ years</span>
-            <span class="stat-strip__label">Group experience in capsule technology</span>
+            <span class="stat-strip__num">20 Yrs</span>
+            <span class="stat-strip__label">Hard Capsule Experience</span>
           </div>
           <div class="stat-strip__item">
-            <span class="stat-strip__num">No. 2</span>
-            <span class="stat-strip__label">Largest capsule maker in India</span>
-          </div>
-          <div class="stat-strip__item">
-            <span class="stat-strip__num">2</span>
-            <span class="stat-strip__label">Capsule types: gelatin and HPMC</span>
-          </div>
-        </div> -->
-
-        <!-- 3b. Gallery Section (3 Images) -->
-        <div class="gallery-grid" data-aos="fade-up" data-aos-delay="100">
-          <div class="gallery-tile">
-            <img src="images/aboutnew1.jpg" alt="Erawat capsule manufacturing facility" loading="lazy" width="370" height="255">
-          </div>
-          <div class="gallery-tile">
-            <img src="images/aboutnew2.jpg" alt="Erawat cleanroom production lines" loading="lazy" width="370" height="220">
-          </div>
-          <div class="gallery-tile">
-            <img src="images/aboutnew3.jpg" alt="Erawat capsule quality inspection" loading="lazy" width="370" height="225">
+            <span class="stat-strip__num">30 Yrs</span>
+            <span class="stat-strip__label">Total Group Experience</span>
           </div>
         </div>
 
         <!-- 3c. Detailed Company Story, Philosophy & Quality Policy -->
         <div class="about-narrative" data-aos="fade-up" data-aos-delay="150">
           <div class="about-narrative__item">
-            <h2 class="about-narrative__heading">Who are We and What's our Experience</h2>
-            <div class="about-narrative__text">
-              <p>
-                Erawat Pharma Limited, an Erawat Group Company, ranks among the <strong>top Capsule manufacturers</strong> in the world &amp; second largest in India.
-              </p>
-              <p>
-                Founded in 1997, we have a very rich experience of 20 years in manufacturing of hard capsules; and a 30 years of total group experience in the capsules manufacturing technologies. Because of our high technical competence and very strong R &amp; D support, besides having achieved excellence in the manufacturing of Gelatin Capsules, we have also developed capability of manufacturing HPMC Capsules or the Vegetarian Capsules.
-              </p>
-              <p>
-                As is known well, manufacturing of <strong>HPMC Capsules</strong> is a very special capability, which only a very few Companies worldwide have been able to achieve and Erawat Pharma is one of them. With our strong R &amp; D capability &amp; with our very high emphasis on process controls and through our strong engineering back up, we have been able to successfully develop Capsules best suited for running on the high speed Capsule filling machines. With our excellence in quality and consistency in deliveries, we can easily boast of supplying Capsules to most of the top ranking Companies within India and to a wide range of customers Internationally, including European &amp; US Customers.
-              </p>
+            <div class="experience-split">
+              <div class="experience-split__media">
+                <img src="images/aboutnew1.jpg" alt="Erawat capsule manufacturing facility" loading="lazy" width="540" height="405">
+              </div>
+              <div class="experience-split__content">
+                <h2 class="about-narrative__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Who are We and What's our Experience</h2>
+                <div class="about-narrative__text">
+                  <p>
+                    Erawat Pharma Limited, an Erawat Group Company, ranks among the <strong>top Capsule manufacturers</strong> in the world &amp; second largest in India.
+                  </p>
+                  <p>
+                    Founded in 1997, we have a very rich experience of 20 years in manufacturing of hard capsules; and a 30 years of total group experience in the capsules manufacturing technologies. Because of our high technical competence and very strong R &amp; D support, besides having achieved excellence in the manufacturing of Gelatin Capsules, we have also developed capability of manufacturing HPMC Capsules or the Vegetarian Capsules.
+                  </p>
+                  <p>
+                    As is known well, manufacturing of <strong>HPMC Capsules</strong> is a very special capability, which only a very few Companies worldwide have been able to achieve and Erawat Pharma is one of them. With our strong R &amp; D capability &amp; with our very high emphasis on process controls and through our strong engineering back up, we have been able to successfully develop Capsules best suited for running on the high speed Capsule filling machines. With our excellence in quality and consistency in deliveries, we can easily boast of supplying Capsules to most of the top ranking Companies within India and to a wide range of customers Internationally, including European &amp; US Customers.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
 
-          <div class="about-narrative__item">
-            <h2 class="about-narrative__heading">Our Guiding Philosophy and Quality Policy</h2>
-            <div class="about-narrative__text">
-              <p>
-                Erawat Pharma strongly believes in &ldquo;Building an Ever &ndash; Growing Relationship&rdquo; with our associates, whether a customer or a supplier or any other stake holder in any form. When it comes to serving our customers, we make it sure to step beyond quality and serve the customers&rsquo; requirements with CONSISTENCY .
-              </p>
-              <p>
-                <strong>Our Group's Quality Policy clearly states that:</strong><br>
-                We are committed to meet the customer and regulatory requirement, in order to ensure total customer satisfaction. We believe in achieving this by collecting and critically working on customer&rsquo;s feedback, continuous improvement in product quality, continuous improvement in productivity and following GMP with active implementation of documented systems and procedures.
-              </p>
-            </div>
-          </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="about-narrative__item">
-            <h2 class="about-narrative__heading">Mission Statement</h2>
-            <div class="about-narrative__text">
-              <p>
-                To provide pharmaceutical manufacturers with products and services with consistent quality of such a level that gives our customers highest output, highest reliability, maximum continuity and thus lowest production cost.
-              </p>
+    <!-- 5. Our Mission Section (Full-Width Parallax, Matching Home) -->
+    <section class="section--mission" id="missionSection" aria-label="Our Mission">
+      <div class="mission-parallax__bg" aria-hidden="true">
+        <video class="mission-parallax__video" autoplay muted loop playsinline preload="auto" poster="images/banners/bannerawat2.png">
+          <source src="images/banners/paralexvideo.mp4" type="video/mp4">
+          <source src="images/banners/paralexvideo.mov" type="video/quicktime">
+          <source src="images/banners/paralexvideo.mov" type="video/mp4">
+        </video>
+      </div>
+      <div class="mission-parallax__overlay" aria-hidden="true"></div>
+      <div class="container mission-parallax__container">
+        <div class="mission-parallax__content">
+          <span class="section-tag" data-aos="fade-down" data-aos-duration="600"><span class="section-tag__dot"></span>Our Mission</span>
+
+          <blockquote class="mission-card__text" data-aos="fade-up" data-aos-duration="700" data-aos-delay="150">
+            &ldquo;To provide pharmaceutical manufacturers with products and services with consistent quality of such
+            a level that gives our customers highest output, highest reliability, maximum continuity and thus lowest
+            production cost.&rdquo;
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Guiding Philosophy & Quality Policy -->
+    <section class="section">
+      <div class="container">
+        <div class="about-narrative__item philosophy-section-split" data-aos="fade-up" data-aos-delay="100">
+          <div class="philosophy-aside">
+            <span class="philosophy-eyebrow">Standards &amp; GMP</span>
+            <h2 class="about-narrative__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Our Guiding Philosophy and Quality Policy</h2>
+          </div>
+          <div class="philosophy-main">
+            <div class="philosophy-grid">
+              <article class="philosophy-card">
+                <h3 class="philosophy-card__title">Our Guiding Philosophy</h3>
+                <span class="philosophy-card__sub">Building an Ever &ndash; Growing Relationship</span>
+                <p class="philosophy-card__text">
+                  Erawat Pharma strongly believes in &ldquo;Building an Ever &ndash; Growing Relationship&rdquo; with our associates, whether a customer or a supplier or any other stake holder in any form. When it comes to serving our customers, we make it sure to step beyond quality and serve the customers&rsquo; requirements with CONSISTENCY .
+                </p>
+              </article>
+
+              <article class="philosophy-card">
+                <h3 class="philosophy-card__title">Our Group's Quality Policy clearly states that:</h3>
+                <span class="philosophy-card__sub">GMP &amp; Documented Systems</span>
+                <p class="philosophy-card__text">
+                  We are committed to meet the customer and regulatory requirement, in order to ensure total customer satisfaction. We believe in achieving this by collecting and critically working on customer&rsquo;s feedback, continuous improvement in product quality, continuous improvement in productivity and following GMP with active implementation of documented systems and procedures.
+                </p>
+              </article>
             </div>
           </div>
         </div>
@@ -377,7 +406,7 @@
           <div class="split-layout__content" data-aos="fade-left" data-aos-delay="150">
             <span class="section-tag"><span class="section-tag__dot"></span>Engineering &amp; Support</span>
             <h2 class="split-layout__heading">Backed by technical people, not just a sales desk.</h2>
-            <p class="split-layout__lead" style="line-height: 1.4;">
+            <p class="split-layout__lead">
               Our R&amp;D unit and EPL technical team work with customers on filling machine settings and problem solving. When a capsule behaves differently on your line, you talk to someone who understands both the capsule and the machine.
             </p>
             <div>
@@ -413,26 +442,19 @@
           <p class="footer__desc">
             Erawat Pharma Limited, an Erawat Group Company, ranks among the top Capsule manufacturers in the world &amp; second largest in India. Founded in 1997.
           </p>
-
-          <div class="footer__contact">
-            <h2 class="footer__heading">Contact Details</h2>
-            <address class="footer__address">
-              <span class="footer__address-line">12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span>
-              <a class="footer__link" href="tel:+917316659100">+91 731 6659100</a>
-              <a class="footer__link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
-              <a class="footer__link" href="mailto:marketing@erawatgroup.com">marketing@erawatgroup.com</a>
-            </address>
-          </div>
         </div>
 
-        <div class="footer__columns">
+        <div class="footer__columns footer__columns--3">
           <div>
             <h2 class="footer__heading">Quick links</h2>
             <ul class="footer__list">
-              <li><a class="footer__link" href="index.html">Home</a></li>
-              <li><a class="footer__link" href="epl-products.html">Products</a></li>
-              <li><a class="footer__link" href="technical-details.html">Technical Details</a></li>
+              <li><a class="footer__link" href="profile.html">About</a></li>
+              <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
               <li><a class="footer__link" href="certification.html">Certification</a></li>
+              <li><a class="footer__link" href="epl-products.html">Products</a></li>
+              <li><a class="footer__link" href="contact.html">Contact</a></li>
+              <li><a class="footer__link" href="careers.html">Careers</a></li>
+              <li><a class="footer__link" href="#" data-open-modal="modalSendInquiry">Send Inquiry</a></li>
             </ul>
           </div>
 
@@ -447,14 +469,14 @@
             </ul>
           </div>
 
-          <div>
-            <h2 class="footer__heading">Navigation</h2>
-            <ul class="footer__list">
-              <li><a class="footer__link" href="export.html">Export</a></li>
-              <li><a class="footer__link" href="contact.html">Contact Us</a></li>
-              <li><a class="footer__link" href="product.html">Size-by-Size Details</a></li>
-              <li><a class="footer__link" href="sitemap.html">SiteMap</a></li>
-            </ul>
+          <div class="footer__contact">
+            <h2 class="footer__heading">Contact Details</h2>
+            <address class="footer__address">
+              <span class="footer__address-line">12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span>
+              <a class="footer__link" href="tel:+917316659100">+91 731 6659100</a>
+              <a class="footer__link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
+              <a class="footer__link" href="mailto:marketing@erawatgroup.com">marketing@erawatgroup.com</a>
+            </address>
           </div>
         </div>
       </div>

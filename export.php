@@ -12,11 +12,11 @@
   <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=2.5">
   <link rel="stylesheet" href="css/aos.css">
 </head>
 <body>
@@ -97,8 +97,12 @@
         </span>
       </a>
 
-      <button type="button" id="navToggle" class="nav-toggle" aria-controls="siteNav" aria-expanded="false">
-        Menu
+      <button type="button" id="navToggle" class="nav-toggle" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="nav-toggle__lines" aria-hidden="true">
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </span>
       </button>
 
       <nav class="site-nav" id="siteNav" aria-label="Primary navigation" data-aos="fade-down" data-aos-duration="600"
@@ -108,7 +112,7 @@
           <li><a class="nav__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
           <li><a class="nav__link" href="certification.html">Certification</a></li>
           <li><a class="nav__link" href="epl-products.html">Products</a></li>
-          <li><a class="nav__link is-active" href="export.html">Export</a></li>
+          <li><a class="nav__link" href="export.html">Export</a></li>
           <li><a class="nav__link" href="contact.html">Contact</a></li>
           <li><a class="nav__link" href="careers.html">Careers</a></li>
         </ul>
@@ -177,11 +181,6 @@
       <div class="container page-banner__inner">
         <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Global Supply Chain</span>
         <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Global Export</h1>
-        <nav class="breadcrumb" aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="150">
-          <a href="index.html">Home</a>
-          <span class="breadcrumb__sep">/</span>
-          <span class="breadcrumb__current">Export</span>
-        </nav>
       </div>
     </section>
 
@@ -411,26 +410,19 @@
           <p class="footer__desc">
             Erawat Pharma Limited, an Erawat Group Company, ranks among the top Capsule manufacturers in the world &amp; second largest in India. Founded in 1997.
           </p>
-
-          <div class="footer__contact">
-            <h2 class="footer__heading">Contact Details</h2>
-            <address class="footer__address">
-              <span class="footer__address-line">12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span>
-              <a class="footer__link" href="tel:+917316659100">+91 731 6659100</a>
-              <a class="footer__link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
-              <a class="footer__link" href="mailto:marketing@erawatgroup.com">marketing@erawatgroup.com</a>
-            </address>
-          </div>
         </div>
 
-        <div class="footer__columns">
+        <div class="footer__columns footer__columns--3">
           <div>
             <h2 class="footer__heading">Quick links</h2>
             <ul class="footer__list">
-              <li><a class="footer__link" href="index.html">Home</a></li>
-              <li><a class="footer__link" href="epl-products.html">Products</a></li>
-              <li><a class="footer__link" href="technical-details.html">Technical Details</a></li>
+              <li><a class="footer__link" href="profile.html">About</a></li>
+              <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
               <li><a class="footer__link" href="certification.html">Certification</a></li>
+              <li><a class="footer__link" href="epl-products.html">Products</a></li>
+              <li><a class="footer__link" href="contact.html">Contact</a></li>
+              <li><a class="footer__link" href="careers.html">Careers</a></li>
+              <li><a class="footer__link" href="#" data-open-modal="modalSendInquiry">Send Inquiry</a></li>
             </ul>
           </div>
 
@@ -445,14 +437,14 @@
             </ul>
           </div>
 
-          <div>
-            <h2 class="footer__heading">Navigation</h2>
-            <ul class="footer__list">
-              <li><a class="footer__link is-active" href="export.html">Export</a></li>
-              <li><a class="footer__link" href="contact.html">Contact Us</a></li>
-              <li><a class="footer__link" href="product.html">Size-by-Size Details</a></li>
-              <li><a class="footer__link" href="sitemap.html">SiteMap</a></li>
-            </ul>
+          <div class="footer__contact">
+            <h2 class="footer__heading">Contact Details</h2>
+            <address class="footer__address">
+              <span class="footer__address-line">12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span>
+              <a class="footer__link" href="tel:+917316659100">+91 731 6659100</a>
+              <a class="footer__link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
+              <a class="footer__link" href="mailto:marketing@erawatgroup.com">marketing@erawatgroup.com</a>
+            </address>
           </div>
         </div>
       </div>
