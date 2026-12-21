@@ -119,20 +119,232 @@
                 <div class="nav__mobile-cta">
           <div class="nav__mobile-contacts">
             <div class="nav__mobile-contact-row">
-              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               <span class="nav__mobile-contact-label">Email Us:</span>
               <a class="nav__mobile-contact-link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
             </div>
             <div class="nav__mobile-contact-row">
-              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               <span class="nav__mobile-contact-label">Phone:</span>
               <a class="nav__mobile-contact-link" href="tel:+917316659100">+91 731 6659100</a>
             </div>
             <div class="nav__mobile-links-row">
-              <a class="nav__mobile-sample-link" href="request-sample.html"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4 15V4a2 2 0 0 1 2-2h8.5L20 7.5V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1"/><path d="M2 15h10"/><path d="m9 18 3-3-3-3"/></svg><span>Request Sample</span></a>
-              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.7a1.64 1.64 0 0 0-1.64 1.64c0 .91.73 1.64 1.64 1.64s1.64-.73 1.64-1.64A1.64 1.64 0 0 0 7.83 6.7Z"/></svg><span>LinkedIn</span></a>
+              <a class="nav__mobile-sample-link" href="request-sample.html">Request Sample</a>
+              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
+          <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
+            <span class="btn-anim__text">
+              <span class="btn-anim__text-track">
+                <span class="btn-anim__text-item">Send Inquiry</span>
+                <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
+              </span>
+            </span>
+            <span class="btn-anim__icon">
+              <span class="btn-anim__icon-track">
+                <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
+                  stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M4 2L8 6L4 10" />
+                </svg>
+                <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
+                  fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M4 2L8 6L4 10" />
+                </svg>
+              </span>
+            </span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="header__actions" data-aos="fade-down" data-aos-duration="600" data-aos-delay="200">
+        <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
+          <span class="btn-anim__text">
+            <span class="btn-anim__text-track">
+              <span class="btn-anim__text-item">Send Inquiry</span>
+              <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
+            </span>
+          </span>
+          <span class="btn-anim__icon">
+            <span class="btn-anim__icon-track">
+              <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M4 2L8 6L4 10" />
+              </svg>
+              <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
+                fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M4 2L8 6L4 10" />
+              </svg>
+            </span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- 1. Page Banner -->
+    <section class="page-banner" aria-label="Page Header">
+      <div class="page-banner__video-wrap" aria-hidden="true">
+        <video class="page-banner__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/banners/innerbanner-poster.jpg" src="images/banners/innerbanner.mp4">
+          <source src="images/banners/innerbanner.mp4" type="video/mp4">
+        </video>
+        <div class="page-banner__overlay"></div>
+      </div>
+      <div class="container page-banner__inner">
+        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Free Trial Evaluation</span>
+        <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Request a Sample</h1>
+        <p class="page-banner__subline" data-aos="fade-up" data-aos-delay="150">Tell us what you fill and on which machine. We will send the right capsule.</p>
+      </div>
+    </section>
+
+    <!-- 2. Form + What Happens Next (3 Short Groups) -->
+    <section class="section">
+      <div class="container">
+        <div class="split-layout" style="align-items: flex-start;">
+          <!-- Left: 3-Group Form -->
+          <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: clamp(1.5rem, 3vw, 2.5rem); box-shadow: 0 4px 16px rgba(0,0,0,0.04);" data-aos="fade-right">
+            <h2 style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 800; color: var(--ink-950); margin: 0 0 1.5rem;">Sample Dispatch Request</h2>
+
+            <form id="sampleDispatchForm" novalidate>
+              <!-- Group 1: Your Company -->
+              <fieldset style="border: none; padding: 0; margin: 0 0 1.75rem 0;">
+                <legend style="font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; color: var(--green-900); border-bottom: 2px solid var(--green-600); padding-bottom: 0.35rem; margin-bottom: 1rem; width: 100%;">1. Your Company Details</legend>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; margin-bottom: 0.85rem;">
+                  <div class="field-line">
+                    <label class="field-line__label" for="sampCompanyName">Company Name<span class="required-star">*</span></label>
+                    <input class="field-line__input" type="text" id="sampCompanyName" name="company" placeholder="e.g. Medilife Formulations" required>
+                  </div>
+                  <div class="field-line">
+                    <label class="field-line__label" for="sampUserName">Your Name<span class="required-star">*</span></label>
+                    <input class="field-line__input" type="text" id="sampUserName" name="name" placeholder="e.g. Rajesh Sharma" required>
+                  </div>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem;">
+                  <div class="field-line">
+                    <label class="field-line__label" for="sampEmail">Official Email<span class="required-star">*</span></label>
+                    <input class="field-line__input" type="email" id="sampEmail" name="email" placeholder="name@company.com" required>
+                  </div>
+                  <div class="field-line">
+                    <label class="field-line__label" for="sampPhone">Phone Number<span class="required-star">*</span></label>
+                    <input class="field-line__input" type="tel" id="sampPhone" name="phone" placeholder="e.g. 9876543210" required>
+                  </div>
+                </div>
+              </fieldset>
+
+              <!-- Group 2: What You Need -->
+              <fieldset style="border: none; padding: 0; margin: 0 0 1.75rem 0;">
+                <legend style="font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; color: var(--green-900); border-bottom: 2px solid var(--green-600); padding-bottom: 0.35rem; margin-bottom: 1rem; width: 100%;">2. What You Need</legend>
+                
+                <div style="margin-bottom: 1rem;">
+                  <label class="field-line__label">Capsule Type<span class="required-star">*</span></label>
+                  <div style="display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin-top: 0.35rem;">
+                    <label style="font-size: 0.9rem; font-weight: 500; display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer;">
+                      <input type="radio" name="capsule_type" value="Gelatin" checked> Gelatin Hard Capsule
+                    </label>
+                    <label style="font-size: 0.9rem; font-weight: 500; display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer;">
+                      <input type="radio" name="capsule_type" value="HPMC"> HPMC Vegetarian Capsule
+                    </label>
+                  </div>
+                </div>
+
+                <div class="field-line" style="margin-bottom: 1rem;">
+                  <label class="field-line__label">Sizes Required (Multiple Selection)</label>
+                  <div class="interest-minimal__chips" style="margin-top: 0.35rem;">
+                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="00"><span>00</span></label>
+                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="0EL"><span>0EL</span></label>
+                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="0" checked><span>0</span></label>
+                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="1"><span>1</span></label>
+                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="2"><span>2</span></label>
+                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="3"><span>3</span></label>
+                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="4"><span>4</span></label>
+                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="5"><span>5</span></label>
+                  </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; margin-bottom: 0.85rem;">
+                  <div class="field-line">
+                    <label class="field-line__label" for="sampColour">Colour Preference</label>
+                    <input class="field-line__input" type="text" id="sampColour" name="colour" placeholder="e.g. Clear, White/White, Custom">
+                  </div>
+                  <div class="field-line">
+                    <label class="field-line__label" for="sampVol">Monthly Requirement</label>
+                    <input class="field-line__input" type="text" id="sampVol" name="monthly_vol" placeholder="e.g. 5 Million Capsules">
+                  </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem;">
+                  <div class="field-line">
+                    <label class="field-line__label" for="sampMachine">Filling Machine Make &amp; Model</label>
+                    <input class="field-line__input" type="text" id="sampMachine" name="machine" placeholder="e.g. Bosch GKF 702 / Pam Pac">
+                  </div>
+                  <div class="field-line">
+                    <label class="field-line__label" for="sampProduct">Product Formulation Type</label>
+                    <select class="field-line__input" id="sampProduct" name="formulation_type">
+                      <option value="Powder">Dry Powder</option>
+                      <option value="Granules">Granules</option>
+                      <option value="Pellets">Pellets / Beads</option>
+                      <option value="Liquid">Non-aqueous Liquid / Paste</option>
+                      <option value="Tablet">Tablet in Capsule</option>
+                    </select>
+                  </div>
+                </div>
+              </fieldset>
+
+              <!-- Group 3: Where to Send -->
+              <fieldset style="border: none; padding: 0; margin: 0 0 1.5rem 0;">
+                <legend style="font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; color: var(--green-900); border-bottom: 2px solid var(--green-600); padding-bottom: 0.35rem; margin-bottom: 1rem; width: 100%;">3. Shipping Destination</legend>
+                <div class="field-line" style="margin-bottom: 0.85rem;">
+                  <label class="field-line__label" for="sampAddress">Factory / Delivery Address<span class="required-star">*</span></label>
+                  <textarea class="field-line__input field-line__textarea" id="sampAddress" name="shipping_address" rows="2" placeholder="Street address, unit/gate number, city, and postal code..." required></textarea>
+                </div>
+                <div class="field-line" style="margin-bottom: 1rem;">
+                  <label class="field-line__label" for="sampCountry">Country<span class="required-star">*</span></label>
+                  <input class="field-line__input" type="text" id="sampCountry" name="country" placeholder="e.g. India" required>
+                </div>
+                <label style="font-size: 0.825rem; color: var(--ink-700); display: flex; align-items: flex-start; gap: 0.5rem; cursor: pointer;">
+                  <input type="checkbox" name="agree_contact" required checked style="margin-top: 0.2rem;">
+                  <span>I agree to be contacted by Erawat technical team regarding this sample request.</span>
+                </label>
+              </fieldset>
+
+              <button type="submit" class="btn-gradient-pill" style="width: 100%;"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Send Sample Request</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Sample Request</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
+              <div class="form-status is-hidden" id="sampleFormStatus" style="margin-top: 1rem;" role="status"></div>
+            </form>
+          </div>
+
+          <!-- Right Column: What Happens Next (3 Numbered Lines) -->
+          <div data-aos="fade-left" data-aos-delay="150">
+            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: clamp(1.5rem, 2.5vw, 2rem); box-shadow: 0 4px 16px rgba(0,0,0,0.04); margin-bottom: 2rem;">
+              <span class="section-tag"><span class="section-tag__dot"></span>Fast Fulfillment</span>
+              <h3 style="font-family: var(--font-heading); font-size: 1.45rem; font-weight: 800; color: var(--ink-950); margin: 0.5rem 0 1.25rem;">What happens next</h3>
+
+              <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                  <span style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--green-600); line-height: 1;">1</span>
+                  <div>
+                    <strong style="display: block; font-size: 0.95rem; color: var(--ink-950); margin-bottom: 0.2rem;">Technical Review</strong>
+                    <p style="font-size: 0.85rem; color: var(--ink-700); margin: 0; line-height: 1.5;">Our engineering team reviews your filling machine model and active formulation requirements.</p>
+                  </div>
+                </div>
+
+                <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                  <span style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--green-600); line-height: 1;">2</span>
+                  <div>
+                    <strong style="display: block; font-size: 0.95rem; color: var(--ink-950); margin-bottom: 0.2rem;">Email Confirmation</strong>
+                    <p style="font-size: 0.85rem; color: var(--ink-700); margin: 0; line-height: 1.5;">We confirm exact size, colour availability, and batch quantity by email within 24 hours.</p>
+                  </div>
+                </div>
+
+                <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                  <span style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--green-600); line-height: 1;">3</span>
+                  <div>
+                    <strong style="display: block; font-size: 0.95rem; color: var(--ink-950); margin-bottom: 0.2rem;">Sample Ships (2&ndash;3 Working Days)</strong>
+                    <p style="font-size: 0.85rem; color: var(--ink-700); margin: 0; line-height: 1.5;">Your sample box is sealed in moisture-barrier packaging and dispatched via express courier with tracking.</p>
+                  </div>
+                </div>
+              </div>
             </div>
 
             <!-- 4. FAQ -->

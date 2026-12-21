@@ -119,20 +119,239 @@
                 <div class="nav__mobile-cta">
           <div class="nav__mobile-contacts">
             <div class="nav__mobile-contact-row">
-              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               <span class="nav__mobile-contact-label">Email Us:</span>
               <a class="nav__mobile-contact-link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
             </div>
             <div class="nav__mobile-contact-row">
-              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               <span class="nav__mobile-contact-label">Phone:</span>
               <a class="nav__mobile-contact-link" href="tel:+917316659100">+91 731 6659100</a>
             </div>
             <div class="nav__mobile-links-row">
-              <a class="nav__mobile-sample-link" href="request-sample.html"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4 15V4a2 2 0 0 1 2-2h8.5L20 7.5V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1"/><path d="M2 15h10"/><path d="m9 18 3-3-3-3"/></svg><span>Request Sample</span></a>
-              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.7a1.64 1.64 0 0 0-1.64 1.64c0 .91.73 1.64 1.64 1.64s1.64-.73 1.64-1.64A1.64 1.64 0 0 0 7.83 6.7Z"/></svg><span>LinkedIn</span></a>
+              <a class="nav__mobile-sample-link" href="request-sample.html">Request Sample</a>
+              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
+          <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
+            <span class="btn-anim__text">
+              <span class="btn-anim__text-track">
+                <span class="btn-anim__text-item">Send Inquiry</span>
+                <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
+              </span>
+            </span>
+            <span class="btn-anim__icon">
+              <span class="btn-anim__icon-track">
+                <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
+                  stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M4 2L8 6L4 10" />
+                </svg>
+                <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
+                  fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M4 2L8 6L4 10" />
+                </svg>
+              </span>
+            </span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="header__actions" data-aos="fade-down" data-aos-duration="600" data-aos-delay="200">
+        <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
+          <span class="btn-anim__text">
+            <span class="btn-anim__text-track">
+              <span class="btn-anim__text-item">Send Inquiry</span>
+              <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
+            </span>
+          </span>
+          <span class="btn-anim__icon">
+            <span class="btn-anim__icon-track">
+              <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M4 2L8 6L4 10" />
+              </svg>
+              <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
+                fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M4 2L8 6L4 10" />
+              </svg>
+            </span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- 1. Page Banner -->
+    <section class="page-banner" aria-label="Page Header">
+      <div class="page-banner__video-wrap" aria-hidden="true">
+        <video class="page-banner__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/banners/innerbanner-poster.jpg" src="images/banners/innerbanner.mp4">
+          <source src="images/banners/innerbanner.mp4" type="video/mp4">
+        </video>
+        <div class="page-banner__overlay"></div>
+      </div>
+      <div class="container page-banner__inner">
+        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Regulatory &amp; Compliance</span>
+        <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Certification</h1>
+      </div>
+    </section>
+
+    <!-- 2. Intro -->
+    <section class="section">
+      <div class="container">
+        <div style="max-width: 48rem;" data-aos="fade-up">
+          <span class="section-tag"><span class="section-tag__dot"></span>Audit Proof</span>
+          <h2 class="section-heading" style="margin-top: 0.5rem; color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Verified quality standards for global filings.</h2>
+          <p class="section-lead">
+            Pharmaceutical buyers need paperwork they can file. Here are our current certificates and the documents we share with customers on request.
+          </p>
+        </div>
+
+                <!-- 3. Certificate Grid (6 Cards, 3 Columns Desktop, 2 Tablet, 1 Mobile) -->
+        <div class="cert-grid">
+          <!-- Card 1: WHO-GMP -->
+          <article class="cert-card" data-aos="fade-up" data-aos-delay="100" data-open-modal="modalCertLightbox" data-cert-title="WHO-GMP Certification" data-cert-issuer="Food and Drugs Administration, Madhya Pradesh (Form 28)" data-cert-img="images/cert/ecert5.jpg">
+            <div class="cert-card__preview">
+              <img src="images/cert/ecert5.jpg" alt="WHO-GMP Certificate" loading="lazy" width="425" height="603">
+              <div class="cert-card__preview-overlay">
+                <span class="cert-card__preview-badge">View Certificate</span>
+              </div>
+            </div>
+            <div>
+              <span class="cert-card__badge">GMP Standard</span>
+              <h3 class="cert-card__title">WHO-GMP Certification</h3>
+              <p class="cert-card__body-text">Good Manufacturing Practice compliance certificate issued by State Licensing Authority, Food and Drugs Administration MP (Form 28).</p>
+            </div>
+            <div class="cert-card__footer">
+              <span class="cert-card__valid">Status: Certified (Till 2027)</span>
+              <button type="button" class="cert-card__btn"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">View Document</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">View Document</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
+            </div>
+          </article>
+
+          <!-- Card 2: ISO 9001:2015 -->
+          <article class="cert-card" data-aos="fade-up" data-aos-delay="150" data-open-modal="modalCertLightbox" data-cert-title="ISO 9001:2015 Quality Management System" data-cert-issuer="RINA Services S.p.A. / IQNET / IAF (Cert #40285/20/AN)" data-cert-img="images/cert/ecert1.jpg">
+            <div class="cert-card__preview">
+              <img src="images/cert/ecert1.jpg" alt="ISO 9001:2015 QMS Certificate" loading="lazy" width="425" height="603">
+              <div class="cert-card__preview-overlay">
+                <span class="cert-card__preview-badge">View Certificate</span>
+              </div>
+            </div>
+            <div>
+              <span class="cert-card__badge">ISO Certified</span>
+              <h3 class="cert-card__title">ISO 9001:2015 QMS</h3>
+              <p class="cert-card__body-text">Certified Quality Management System covering manufacturing of gelatin and HPMC capsule shells by RINA, IQNET &amp; IAF.</p>
+            </div>
+            <div class="cert-card__footer">
+              <span class="cert-card__valid">Status: Certified (Till 2026)</span>
+              <button type="button" class="cert-card__btn"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">View Document</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">View Document</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
+            </div>
+          </article>
+
+          <!-- Card 3: Halal Certification -->
+          <article class="cert-card" data-aos="fade-up" data-aos-delay="200" data-open-modal="modalCertLightbox" data-cert-title="Halal Product Certification" data-cert-issuer="JUHF Certification Pvt. Ltd. (Jamiat Ulama Halal Foundation)" data-cert-img="images/cert/ecert4.jpg">
+            <div class="cert-card__preview">
+              <img src="images/cert/ecert4.jpg" alt="Halal Certificate" loading="lazy" width="425" height="603">
+              <div class="cert-card__preview-overlay">
+                <span class="cert-card__preview-badge">View Certificate</span>
+              </div>
+            </div>
+            <div>
+              <span class="cert-card__badge">Religious Compliance</span>
+              <h3 class="cert-card__title">Halal Certification</h3>
+              <p class="cert-card__body-text">Halal certified empty hard gelatin and HPMC capsule shells compliant with Islamic Shariah (MS 1500:2019 &amp; GSO standards).</p>
+            </div>
+            <div class="cert-card__footer">
+              <span class="cert-card__valid">Status: Certified</span>
+              <button type="button" class="cert-card__btn"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">View Document</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">View Document</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
+            </div>
+          </article>
+
+          <!-- Card 4: Kosher Certification -->
+          <article class="cert-card" data-aos="fade-up" data-aos-delay="250" data-open-modal="modalCertLightbox" data-cert-title="Kosher Product Certification" data-cert-issuer="Kosher Inspection Service - India (Rabbi David Refaeli)" data-cert-img="images/cert/ecert3.jpg">
+            <div class="cert-card__preview">
+              <img src="images/cert/ecert3.jpg" alt="Kosher Certificate" loading="lazy" width="425" height="603">
+              <div class="cert-card__preview-overlay">
+                <span class="cert-card__preview-badge">View Certificate</span>
+              </div>
+            </div>
+            <div>
+              <span class="cert-card__badge">Religious Compliance</span>
+              <h3 class="cert-card__title">Kosher Certification</h3>
+              <p class="cert-card__body-text">Kashrut compliance certificate for empty hard gelatin and cellulose capsule shells under regular rabbinical supervision.</p>
+            </div>
+            <div class="cert-card__footer">
+              <span class="cert-card__valid">Status: Certified</span>
+              <button type="button" class="cert-card__btn"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">View Document</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">View Document</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
+            </div>
+          </article>
+
+          <!-- Card 5: US FDA DMF #17515 -->
+          <article class="cert-card" data-aos="fade-up" data-aos-delay="300" data-open-modal="modalCertLightbox" data-cert-title="US FDA Drug Master File (DMF #17515)" data-cert-issuer="US Food and Drug Administration (FDA)" data-cert-img="images/cert/ecert7.jpg">
+            <div class="cert-card__preview">
+              <img src="images/cert/ecert7.jpg" alt="US FDA DMF Acknowledgement" loading="lazy" width="425" height="603">
+              <div class="cert-card__preview-overlay">
+                <span class="cert-card__preview-badge">View Certificate</span>
+              </div>
+            </div>
+            <div>
+              <span class="cert-card__badge">US FDA Registration</span>
+              <h3 class="cert-card__title">US FDA DMF #17515</h3>
+              <p class="cert-card__body-text">Type IV Drug Master File acknowledgement letter from the US FDA for empty hard gelatin capsules manufactured in Pithampur, India.</p>
+            </div>
+            <div class="cert-card__footer">
+              <span class="cert-card__valid">Status: US FDA Acknowledged</span>
+              <button type="button" class="cert-card__btn"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">View Document</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">View Document</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
+            </div>
+          </article>
+
+          <!-- Card 6: One Star Export House -->
+          <article class="cert-card" data-aos="fade-up" data-aos-delay="350" data-open-modal="modalCertLightbox" data-cert-title="One Star Export House Recognition" data-cert-issuer="Ministry of Commerce and Industry / DGFT, Govt. of India" data-cert-img="images/cert/ecert6.jpg">
+            <div class="cert-card__preview">
+              <img src="images/cert/ecert6.jpg" alt="One Star Export House Recognition" loading="lazy" width="425" height="603">
+              <div class="cert-card__preview-overlay">
+                <span class="cert-card__preview-badge">View Certificate</span>
+              </div>
+            </div>
+            <div>
+              <span class="cert-card__badge">Govt. Recognition</span>
+              <h3 class="cert-card__title">One Star Export House</h3>
+              <p class="cert-card__body-text">Certificate of Recognition as One Star Export House by Directorate General of Foreign Trade, Ministry of Commerce &amp; Industry.</p>
+            </div>
+            <div class="cert-card__footer">
+              <span class="cert-card__valid">Status: Recognized (Till 2028)</span>
+              <button type="button" class="cert-card__btn"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">View Document</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">View Document</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. What This Means For Your Audit (Two-Column List) -->
+    <section class="section section--blue">
+      <div class="container">
+        <span class="section-tag" data-aos="fade-up"><span class="section-tag__dot"></span>Quality Assurance</span>
+        <h2 class="section-heading" data-aos="fade-up" data-aos-delay="100">What this means for your audit</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; margin-top: 2rem;">
+          <div data-aos="fade-right">
+            <h3 style="font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; color: var(--ink-950); margin-bottom: 1rem; border-bottom: 2px solid var(--green-600); padding-bottom: 0.5rem;">Batch Integrity &amp; Traceability</h3>
+            <ul style="padding-left: 1.25rem; line-height: 1.85; color: var(--ink-800);">
+              <li><strong>Traceable lots:</strong> Every raw material delivery and final shipping carton is linked to a permanent batch manufacturing record.</li>
+              <li><strong>Retention samples:</strong> Maintained in environmental stability chambers for the full shelf life of each batch.</li>
+              <li><strong>Change control:</strong> Formal procedural review before any engineering or formulation adjustment is implemented.</li>
+            </ul>
+          </div>
+          <div data-aos="fade-left" data-aos-delay="150">
+            <h3 style="font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; color: var(--ink-950); margin-bottom: 1rem; border-bottom: 2px solid var(--green-600); padding-bottom: 0.5rem;">Testing &amp; Personnel Control</h3>
+            <ul style="padding-left: 1.25rem; line-height: 1.85; color: var(--ink-800);">
+              <li><strong>Pharmacopeial test methods:</strong> Validated against IP, BP, and USP standards for disintegration, moisture, and bioburden.</li>
+              <li><strong>Controlled storage:</strong> Cleanrooms and packaging zones operate under continuous computerized humidity and temperature logging.</li>
+              <li><strong>Documented training:</strong> Rigorous standard operating procedure (SOP) qualification for line operators and QA analysts.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- 5. Documents On Request (Table) -->

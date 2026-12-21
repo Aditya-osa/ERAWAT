@@ -119,20 +119,172 @@
                 <div class="nav__mobile-cta">
           <div class="nav__mobile-contacts">
             <div class="nav__mobile-contact-row">
-              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               <span class="nav__mobile-contact-label">Email Us:</span>
               <a class="nav__mobile-contact-link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
             </div>
             <div class="nav__mobile-contact-row">
-              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               <span class="nav__mobile-contact-label">Phone:</span>
               <a class="nav__mobile-contact-link" href="tel:+917316659100">+91 731 6659100</a>
             </div>
             <div class="nav__mobile-links-row">
-              <a class="nav__mobile-sample-link" href="request-sample.html"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4 15V4a2 2 0 0 1 2-2h8.5L20 7.5V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1"/><path d="M2 15h10"/><path d="m9 18 3-3-3-3"/></svg><span>Request Sample</span></a>
-              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.7a1.64 1.64 0 0 0-1.64 1.64c0 .91.73 1.64 1.64 1.64s1.64-.73 1.64-1.64A1.64 1.64 0 0 0 7.83 6.7Z"/></svg><span>LinkedIn</span></a>
+              <a class="nav__mobile-sample-link" href="request-sample.html">Request Sample</a>
+              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
+          <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
+            <span class="btn-anim__text">
+              <span class="btn-anim__text-track">
+                <span class="btn-anim__text-item">Send Inquiry</span>
+                <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
+              </span>
+            </span>
+            <span class="btn-anim__icon">
+              <span class="btn-anim__icon-track">
+                <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
+                  stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M4 2L8 6L4 10" />
+                </svg>
+                <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
+                  fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M4 2L8 6L4 10" />
+                </svg>
+              </span>
+            </span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="header__actions" data-aos="fade-down" data-aos-duration="600" data-aos-delay="200">
+        <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
+          <span class="btn-anim__text">
+            <span class="btn-anim__text-track">
+              <span class="btn-anim__text-item">Send Inquiry</span>
+              <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
+            </span>
+          </span>
+          <span class="btn-anim__icon">
+            <span class="btn-anim__icon-track">
+              <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M4 2L8 6L4 10" />
+              </svg>
+              <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
+                fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M4 2L8 6L4 10" />
+              </svg>
+            </span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- 1. Page Banner -->
+    <section class="page-banner" aria-label="Page Header">
+      <div class="page-banner__video-wrap" aria-hidden="true">
+        <video class="page-banner__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/banners/innerbanner-poster.jpg" src="images/banners/innerbanner.mp4">
+          <source src="images/banners/innerbanner.mp4" type="video/mp4">
+        </video>
+        <div class="page-banner__overlay"></div>
+      </div>
+      <div class="container page-banner__inner">
+        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>The Erawat Advantage</span>
+        <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Why Buy From Us</h1>
+      </div>
+    </section>
+
+    <!-- 2. Intro -->
+    <section class="section">
+      <div class="container">
+        <div style="max-width: 48rem;" data-aos="fade-up">
+          <span class="section-tag"><span class="section-tag__dot"></span>Operational Reliability</span>
+          <h2 class="section-heading" style="margin-top: 0.5rem;">Protecting your line efficiency shift after shift.</h2>
+          <p class="section-lead">
+            Capsules are a small cost in your product and a big cost when they fail. This is how we keep your line running.
+          </p>
+        </div>
+
+        <!-- Three Large Numbered Blocks (Big numeral 01, 02, 03 in accent colour but light weight) -->
+        <div class="why-reasons-list">
+          <!-- Reason 01 -->
+          <article class="why-block" data-aos="fade-up">
+            <div class="why-block__content">
+              <div class="why-num">01</div>
+              <h3 class="why-title">Fewer rejections.</h3>
+              <p class="why-desc">
+                Minimal rejections on the filling machine mean higher yield and less wasted formulation. Our consistent dome curvature and wall thickness prevent crushing, telescoping, and split ends.
+              </p>
+              <div class="why-meaning">
+                <span class="why-meaning__label">What this means for you:</span>
+                Less expensive fill material thrown away.
+              </div>
+            </div>
+            <div class="why-block__media">
+              <div class="ph" data-ratio="4:3">
+                <img src="images/buycard1.png" alt="High speed filling machine close-up">
+                <span class="ph__tag">Filling machine close-up, 4:3</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reason 02 (Alternates sides) -->
+          <article class="why-block" data-aos="fade-up">
+            <div class="why-block__content">
+              <div class="why-num">02</div>
+              <h3 class="why-title">Technical help when you need it.</h3>
+              <p class="why-desc">
+                Our technical team and R&amp;D unit are available to fix mechanical and setting problems on your filling machines. When machine tolerances drift or powder density shifts, our engineers provide prompt tooling adjustments.
+              </p>
+              <div class="why-meaning">
+                <span class="why-meaning__label">What this means for you:</span>
+                You call us, not wait for a report.
+              </div>
+            </div>
+            <div class="why-block__media">
+              <div class="ph" data-ratio="4:3">
+                <img src="images/buycard2.png" alt="EPL Technical engineer working at customer filling machine">
+                <span class="ph__tag">Engineer at machine, 4:3</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reason 03 -->
+          <article class="why-block" data-aos="fade-up">
+            <div class="why-block__content">
+              <div class="why-num">03</div>
+              <h3 class="why-title">Less downtime.</h3>
+              <p class="why-desc">
+                Capsule performance is built to give minimum downtime on the filling machine, so machine and operator output go up. Smooth separation and positive locking reduce cleaning stops.
+              </p>
+              <div class="why-meaning">
+                <span class="why-meaning__label">What this means for you:</span>
+                More capsules filled per shift.
+              </div>
+            </div>
+            <div class="why-block__media">
+              <div class="ph" data-ratio="4:3">
+                <img src="images/buycard3.png" alt="Packed formulation bottles and cartons">
+                <span class="ph__tag">Packed bottles, 4:3</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 6. Customer Voice (Single Quiet Text Block with Company Name, No Photo) -->
+        <div class="customer-voice-card" data-aos="zoom-in">
+          <blockquote class="customer-voice-card__quote">
+            &ldquo;Switching our high-speed filling lines to Erawat cut machine stoppage time by nearly 40%. The batch-to-batch dimensional consistency gives our plant managers dependable yield and zero batch rejections.&rdquo;
+          </blockquote>
+          <div class="customer-voice-card__author">
+            &mdash; Senior Vice President of Operations, Formulation Pharma Manufacturer
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- 7. CTA Band -->

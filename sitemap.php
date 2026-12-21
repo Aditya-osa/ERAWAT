@@ -119,20 +119,114 @@
                 <div class="nav__mobile-cta">
           <div class="nav__mobile-contacts">
             <div class="nav__mobile-contact-row">
-              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               <span class="nav__mobile-contact-label">Email Us:</span>
               <a class="nav__mobile-contact-link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
             </div>
             <div class="nav__mobile-contact-row">
-              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               <span class="nav__mobile-contact-label">Phone:</span>
               <a class="nav__mobile-contact-link" href="tel:+917316659100">+91 731 6659100</a>
             </div>
             <div class="nav__mobile-links-row">
-              <a class="nav__mobile-sample-link" href="request-sample.html"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4 15V4a2 2 0 0 1 2-2h8.5L20 7.5V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1"/><path d="M2 15h10"/><path d="m9 18 3-3-3-3"/></svg><span>Request Sample</span></a>
-              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.7a1.64 1.64 0 0 0-1.64 1.64c0 .91.73 1.64 1.64 1.64s1.64-.73 1.64-1.64A1.64 1.64 0 0 0 7.83 6.7Z"/></svg><span>LinkedIn</span></a>
+              <a class="nav__mobile-sample-link" href="request-sample.html">Request Sample</a>
+              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
+          <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
+            <span class="btn-anim__text">
+              <span class="btn-anim__text-track">
+                <span class="btn-anim__text-item">Send Inquiry</span>
+                <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
+              </span>
+            </span>
+            <span class="btn-anim__icon">
+              <span class="btn-anim__icon-track">
+                <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
+                  stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M4 2L8 6L4 10" />
+                </svg>
+                <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
+                  fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M4 2L8 6L4 10" />
+                </svg>
+              </span>
+            </span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="header__actions" data-aos="fade-down" data-aos-duration="600" data-aos-delay="200">
+        <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
+          <span class="btn-anim__text">
+            <span class="btn-anim__text-track">
+              <span class="btn-anim__text-item">Send Inquiry</span>
+              <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
+            </span>
+          </span>
+          <span class="btn-anim__icon">
+            <span class="btn-anim__icon-track">
+              <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M4 2L8 6L4 10" />
+              </svg>
+              <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
+                fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M4 2L8 6L4 10" />
+              </svg>
+            </span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="page-banner" aria-label="Page Header">
+      <div class="page-banner__video-wrap" aria-hidden="true">
+        <video class="page-banner__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/banners/innerbanner-poster.jpg" src="images/banners/innerbanner.mp4">
+          <source src="images/banners/innerbanner.mp4" type="video/mp4">
+        </video>
+        <div class="page-banner__overlay"></div>
+      </div>
+      <div class="container page-banner__inner">
+        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Directory</span>
+        <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">SiteMap</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width: 52rem;" data-aos="fade-up">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 2rem;">
+          <!-- Column 1: Company -->
+          <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 2rem;">
+            <h2 style="font-family: var(--font-heading); font-size: 1.45rem; font-weight: 800; color: var(--green-900); border-bottom: 2px solid var(--green-600); padding-bottom: 0.5rem; margin-bottom: 1.25rem;">Company</h2>
+            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.85rem;">
+              <li><a href="index.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; Home (Main Overview)</a></li>
+              <li><a href="profile.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; About Us (Company Story &amp; R&amp;D)</a></li>
+              <li><a href="manufacturing-setup.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; Manufacturing Setup (Scale &amp; Cleanrooms)</a></li>
+              <li><a href="certification.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; Certification (WHO-GMP, ISO, Halal, Kosher)</a></li>
+              <li><a href="why-us.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; Why Choose Us (Uptime &amp; Technical Support)</a></li>
+              <li><a href="export.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; Global Export (40+ Countries &amp; Supply Chain)</a></li>
+              <li><a href="careers.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; Careers (Open Positions &amp; Culture)</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Products and Support -->
+          <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 2rem;">
+            <h2 style="font-family: var(--font-heading); font-size: 1.45rem; font-weight: 800; color: var(--green-900); border-bottom: 2px solid var(--green-600); padding-bottom: 0.5rem; margin-bottom: 1.25rem;">Products &amp; Support</h2>
+            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.85rem;">
+              <li><a href="epl-products.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; Empty Hard Capsules (Gelatin &amp; HPMC)</a></li>
+              <li><a href="product.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; Product Detail (Size-by-Size Selector)</a></li>
+              <li><a href="technical-details.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; Technical Specs (Dimensional Tolerances)</a></li>
+              <li><a href="request-sample.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; Request Sample (Complimentary Evaluation)</a></li>
+              <li><a href="contact.html" style="color: var(--ink-900); text-decoration: none; font-weight: 600; font-size: 0.95rem;">&bull; Contact Us (Direct Factory Support)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
