@@ -532,6 +532,12 @@
         
         // Handle pre-fills (e.g. role for job apply, size for sample)
         const modal = document.getElementById(modalId);
+        if (!modal) {
+          if (modalId === "modalSendInquiry") {
+            window.location.href = "contact.html";
+          }
+          return;
+        }
         if (modal) {
           const role = trigger.getAttribute("data-role");
           if (role) {
