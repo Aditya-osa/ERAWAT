@@ -165,135 +165,20 @@
                 <div class="nav__mobile-cta">
           <div class="nav__mobile-contacts">
             <div class="nav__mobile-contact-row">
+              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               <span class="nav__mobile-contact-label">Email Us:</span>
               <a class="nav__mobile-contact-link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
             </div>
             <div class="nav__mobile-contact-row">
+              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               <span class="nav__mobile-contact-label">Phone:</span>
               <a class="nav__mobile-contact-link" href="tel:+917316659100">+91 731 6659100</a>
             </div>
             <div class="nav__mobile-links-row">
-              <a class="nav__mobile-sample-link" href="request-sample.html">Request Sample</a>
-              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="nav__mobile-sample-link" href="request-sample.html"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4 15V4a2 2 0 0 1 2-2h8.5L20 7.5V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1"/><path d="M2 15h10"/><path d="m9 18 3-3-3-3"/></svg><span>Request Sample</span></a>
+              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.7a1.64 1.64 0 0 0-1.64 1.64c0 .91.73 1.64 1.64 1.64s1.64-.73 1.64-1.64A1.64 1.64 0 0 0 7.83 6.7Z"/></svg><span>LinkedIn</span></a>
             </div>
           </div>
-          <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
-            <span class="btn-anim__text">
-              <span class="btn-anim__text-track">
-                <span class="btn-anim__text-item">Send Inquiry</span>
-                <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
-              </span>
-            </span>
-            <span class="btn-anim__icon">
-              <span class="btn-anim__icon-track">
-                <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
-                  stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="M4 2L8 6L4 10" />
-                </svg>
-                <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
-                  fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="M4 2L8 6L4 10" />
-                </svg>
-              </span>
-            </span>
-          </a>
-        </div>
-      </nav>
-
-      <div class="header__actions" data-aos="fade-down" data-aos-duration="600" data-aos-delay="200">
-        <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
-          <span class="btn-anim__text">
-            <span class="btn-anim__text-track">
-              <span class="btn-anim__text-item">Send Inquiry</span>
-              <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
-            </span>
-          </span>
-          <span class="btn-anim__icon">
-            <span class="btn-anim__icon-track">
-              <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
-                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M4 2L8 6L4 10" />
-              </svg>
-              <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
-                fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M4 2L8 6L4 10" />
-              </svg>
-            </span>
-          </span>
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <main id="mainContent">
-    <!-- 1. Page Banner -->
-    <section class="page-banner" aria-label="Page Header">
-      <div class="page-banner__video-wrap" aria-hidden="true">
-        <video class="page-banner__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/banners/innerbanner-poster.jpg" src="images/banners/innerbanner.mp4">
-          <source src="images/banners/innerbanner.mp4" type="video/mp4">
-        </video>
-        <div class="page-banner__overlay"></div>
-      </div>
-      <div class="container page-banner__inner">
-        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Infrastructure &amp; Capacity</span>
-        <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Manufacturing Setup</h1>
-      </div>
-    </section>
-
-    <!-- 2. Intro + Facility Facts -->
-    <section class="section" style="padding-block: 1rem 1.25rem !important;">
-      <div class="container">
-        <div class="split-layout">
-          <div class="split-layout__content" data-aos="fade-right">
-            <span class="section-tag"><span class="section-tag__dot"></span>cGMP Cleanrooms</span>
-            <h2 class="split-layout__heading">One of the largest capsule plants in India.</h2>
-            <p class="split-layout__lead">
-              Our plant in Indore makes gelatin and HPMC hard capsules in sizes 00, 0EL, 0, 1, 2, 3, 4 and 5. Every stage, from raw material to packing, is controlled and logged.
-            </p>
-            <div class="spec-table-container" style="margin-top: 1rem;">
-              <table class="spec-table" aria-label="Facility Specifications">
-                <thead>
-                  <tr>
-                    <th>Facility Parameter</th>
-                    <th>Specification / Value</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td><strong>Installed Capacity</strong></td>
-                    <td>12+ Billion capsules per year</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Capsule Types</strong></td>
-                    <td>Gelatin &amp; HPMC (Vegetarian)</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Sizes Manufactured</strong></td>
-                    <td>00, 0EL, 0, 1, 2, 3, 4, 5</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Cleanroom Standard</strong></td>
-                    <td>Class 100,000 / ISO 8 cGMP compliant</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Air Quality Control</strong></td>
-                    <td>Dedicated computerized AHUs, 24/7 RH &amp; temp control</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div class="split-layout__media" data-aos="fade-left" data-aos-delay="150">
-            <div class="ph" data-ratio="4:3">
-              <img src="images/whoweare2.png" alt="Cleanroom automated capsule production line">
-              <span class="ph__tag">Automated cleanroom, 4:3</span>
-            </div>
-          </div>
-        </div>
 
         <!-- Manufacturing Setup & Machinery Detailed Information -->
         <div class="about-narrative" data-aos="fade-up" data-aos-delay="150">

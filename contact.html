@@ -119,185 +119,20 @@
                 <div class="nav__mobile-cta">
           <div class="nav__mobile-contacts">
             <div class="nav__mobile-contact-row">
+              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               <span class="nav__mobile-contact-label">Email Us:</span>
               <a class="nav__mobile-contact-link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
             </div>
             <div class="nav__mobile-contact-row">
+              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               <span class="nav__mobile-contact-label">Phone:</span>
               <a class="nav__mobile-contact-link" href="tel:+917316659100">+91 731 6659100</a>
             </div>
             <div class="nav__mobile-links-row">
-              <a class="nav__mobile-sample-link" href="request-sample.html">Request Sample</a>
-              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="nav__mobile-sample-link" href="request-sample.html"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4 15V4a2 2 0 0 1 2-2h8.5L20 7.5V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1"/><path d="M2 15h10"/><path d="m9 18 3-3-3-3"/></svg><span>Request Sample</span></a>
+              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.7a1.64 1.64 0 0 0-1.64 1.64c0 .91.73 1.64 1.64 1.64s1.64-.73 1.64-1.64A1.64 1.64 0 0 0 7.83 6.7Z"/></svg><span>LinkedIn</span></a>
             </div>
           </div>
-          <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
-            <span class="btn-anim__text">
-              <span class="btn-anim__text-track">
-                <span class="btn-anim__text-item">Send Inquiry</span>
-                <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
-              </span>
-            </span>
-            <span class="btn-anim__icon">
-              <span class="btn-anim__icon-track">
-                <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
-                  stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="M4 2L8 6L4 10" />
-                </svg>
-                <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
-                  fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="M4 2L8 6L4 10" />
-                </svg>
-              </span>
-            </span>
-          </a>
-        </div>
-      </nav>
-
-      <div class="header__actions" data-aos="fade-down" data-aos-duration="600" data-aos-delay="200">
-        <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
-          <span class="btn-anim__text">
-            <span class="btn-anim__text-track">
-              <span class="btn-anim__text-item">Send Inquiry</span>
-              <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
-            </span>
-          </span>
-          <span class="btn-anim__icon">
-            <span class="btn-anim__icon-track">
-              <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
-                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M4 2L8 6L4 10" />
-              </svg>
-              <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
-                fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M4 2L8 6L4 10" />
-              </svg>
-            </span>
-          </span>
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <main id="mainContent">
-    <!-- 1. Page Banner -->
-    <section class="page-banner" aria-label="Page Header">
-      <div class="page-banner__video-wrap" aria-hidden="true">
-        <video class="page-banner__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/banners/innerbanner-poster.jpg" src="images/banners/innerbanner.mp4">
-          <source src="images/banners/innerbanner.mp4" type="video/mp4">
-        </video>
-        <div class="page-banner__overlay"></div>
-      </div>
-      <div class="container page-banner__inner">
-        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Direct Plant Contact</span>
-        <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Contact Us</h1>
-      </div>
-    </section>
-
-    <!-- 2. Form + Contact Details (Thin Dividers, No Icon Circles) -->
-    <section class="section">
-      <div class="container">
-        <div class="split-layout" style="align-items: flex-start;">
-          <!-- Left: Direct Contact Details (Thin Dividers, No Icon Circles) -->
-          <div class="contact-sticky-col" data-aos="fade-right" style="display: flex; flex-direction: column; gap: 1.75rem;">
-            <div style="border-bottom: 1px solid #e2e8f0; padding-bottom: 1.5rem;">
-              <span class="section-tag"><span class="section-tag__dot"></span>Corporate Headquarters</span>
-              <h3 style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--ink-950); margin: 0.5rem 0;">Erawat Pharma Limited</h3>
-              <p style="font-size: 0.95rem; color: var(--ink-700); line-height: 1.6; margin: 0;">
-                12-C/FA, Scheme No. 94, Ring Road,<br>
-                Near Pipliyahana Square, Indore &ndash; 452016,<br>
-                Madhya Pradesh, India
-              </p>
-            </div>
-
-            <div style="border-bottom: 1px solid #e2e8f0; padding-bottom: 1.5rem;">
-              <span style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--ink-500); margin-bottom: 0.35rem;">Direct Phone</span>
-              <a href="tel:+917316659100" style="font-family: var(--font-heading); font-size: 1.35rem; font-weight: 800; color: var(--green-900); text-decoration: none;">+91 731 6659100</a>
-              <span style="display: block; font-size: 0.825rem; color: var(--ink-500); margin-top: 0.25rem;">Monday to Saturday &bull; 9:30 AM &ndash; 6:30 PM IST</span>
-            </div>
-
-            <div style="border-bottom: 1px solid #e2e8f0; padding-bottom: 1.5rem;">
-              <span style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--ink-500); margin-bottom: 0.35rem;">Email Communication</span>
-              <p style="margin: 0; line-height: 1.6;">
-                General: <a href="mailto:info@erawatgroup.com" style="color: var(--green-700); font-weight: 600; text-decoration: none;">info@erawatgroup.com</a><br>
-                Marketing &amp; Export: <a href="mailto:marketing@erawatgroup.com" style="color: var(--green-700); font-weight: 600; text-decoration: none;">marketing@erawatgroup.com</a>
-              </p>
-            </div>
-
-            <div>
-              <span style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--ink-500); margin-bottom: 0.35rem;">Sampling &amp; Trials</span>
-              <p style="font-size: 0.95rem; color: var(--ink-700); line-height: 1.6; margin: 0 0 0.75rem;">
-                Need machine-test quantities dispatched to your manufacturing facility?
-              </p>
-              <a href="request-sample.html" class="btn-outline-white" style="color: var(--green-900); border-color: #cbd5e1;"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Request Sample Dispatch</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Request Sample Dispatch</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
-            </div>
-          </div>
-
-          <!-- Right: Direct Inquiry Form -->
-          <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: clamp(1.5rem, 3vw, 2.5rem); box-shadow: 0 4px 16px rgba(0,0,0,0.04);" data-aos="fade-left" data-aos-delay="150">
-            <h2 style="font-family: var(--font-heading); font-size: 1.65rem; font-weight: 800; color: var(--ink-950); margin: 0 0 0.5rem;">Send A Message</h2>
-            <p style="font-size: 0.95rem; color: var(--ink-500); margin: 0 0 1.5rem;">Fill out your technical requirements below. Our engineering and sales team will respond within 24 hours.</p>
-
-            <form id="contactPageForm" novalidate>
-              <div class="field-line" style="margin-bottom: 1rem;">
-                <label class="field-line__label" for="contactFullName">Full Name<span class="required-star">*</span></label>
-                <input class="field-line__input" type="text" id="contactFullName" name="fullName" placeholder="e.g. Rajesh Sharma" required>
-              </div>
-
-              <div class="field-line" style="margin-bottom: 1rem;">
-                <label class="field-line__label" for="contactCompany">Company Name<span class="required-star">*</span></label>
-                <input class="field-line__input" type="text" id="contactCompany" name="company" placeholder="e.g. Medilife Formulations" required>
-              </div>
-
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
-                <div class="field-line">
-                  <label class="field-line__label" for="contactEmail">Work Email<span class="required-star">*</span></label>
-                  <input class="field-line__input" type="email" id="contactEmail" name="email" placeholder="name@company.com" required>
-                </div>
-                <div class="field-line">
-                  <label class="field-line__label" for="contactPhone">Phone Number<span class="required-star">*</span></label>
-                  <input class="field-line__input" type="tel" id="contactPhone" name="phone" placeholder="e.g. 9876543210" required>
-                </div>
-              </div>
-
-              <div class="field-line" style="margin-bottom: 1rem;">
-                <label class="field-line__label" for="contactCountry">Country<span class="required-star">*</span></label>
-                <input class="field-line__input" type="text" id="contactCountry" name="country" placeholder="e.g. India" required>
-              </div>
-
-              <!-- Interest Area (Chips) -->
-              <div class="field-line" style="margin-bottom: 1.25rem;">
-                <label class="field-line__label">Interest Area (Capsule Sizes)</label>
-                <div style="margin-top: 0.5rem;">
-                  <span style="font-size: 0.8rem; font-weight: 600; color: var(--ink-700); display: block; margin-bottom: 0.25rem;">Gelatin Sizes:</span>
-                  <div class="interest-minimal__chips" style="margin-bottom: 0.75rem;">
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="00"><span>00</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="0EL"><span>0EL</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="0"><span>0</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="1"><span>1</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="2"><span>2</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="3"><span>3</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="4"><span>4</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="5"><span>5</span></label>
-                  </div>
-
-                  <span style="font-size: 0.8rem; font-weight: 600; color: var(--ink-700); display: block; margin-bottom: 0.25rem;">HPMC Vegetarian Sizes:</span>
-                  <div class="interest-minimal__chips">
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="00"><span>00</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="0EL"><span>0EL</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="0"><span>0</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="1"><span>1</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="2"><span>2</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="3"><span>3</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="4"><span>4</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="5"><span>5</span></label>
-                  </div>
-                </div>
-              </div>
 
               <div class="field-line" style="margin-bottom: 1.5rem;">
                 <label class="field-line__label" for="contactMessage">Your Message</label>

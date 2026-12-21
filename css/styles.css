@@ -7841,3 +7841,20 @@ body {
     top: 120px;
   }
 }
+
+@media (max-width: 1024px) {
+  .nav__mobile-icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    color: #1C552C;
+  }
+
+  .nav__mobile-social .nav__mobile-icon {
+    color: #ffffff;
+  }
+
+  .nav__mobile-sample-link {
+    gap: 6px;
+  }
+}

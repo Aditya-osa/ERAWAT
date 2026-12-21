@@ -118,154 +118,20 @@
                 <div class="nav__mobile-cta">
           <div class="nav__mobile-contacts">
             <div class="nav__mobile-contact-row">
+              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               <span class="nav__mobile-contact-label">Email Us:</span>
               <a class="nav__mobile-contact-link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
             </div>
             <div class="nav__mobile-contact-row">
+              <svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               <span class="nav__mobile-contact-label">Phone:</span>
               <a class="nav__mobile-contact-link" href="tel:+917316659100">+91 731 6659100</a>
             </div>
             <div class="nav__mobile-links-row">
-              <a class="nav__mobile-sample-link" href="request-sample.html">Request Sample</a>
-              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="nav__mobile-sample-link" href="request-sample.html"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4 15V4a2 2 0 0 1 2-2h8.5L20 7.5V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1"/><path d="M2 15h10"/><path d="m9 18 3-3-3-3"/></svg><span>Request Sample</span></a>
+              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.7a1.64 1.64 0 0 0-1.64 1.64c0 .91.73 1.64 1.64 1.64s1.64-.73 1.64-1.64A1.64 1.64 0 0 0 7.83 6.7Z"/></svg><span>LinkedIn</span></a>
             </div>
           </div>
-          <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
-            <span class="btn-anim__text">
-              <span class="btn-anim__text-track">
-                <span class="btn-anim__text-item">Send Inquiry</span>
-                <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
-              </span>
-            </span>
-            <span class="btn-anim__icon">
-              <span class="btn-anim__icon-track">
-                <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
-                  stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="M4 2L8 6L4 10" />
-                </svg>
-                <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
-                  fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="M4 2L8 6L4 10" />
-                </svg>
-              </span>
-            </span>
-          </a>
-        </div>
-      </nav>
-
-      <div class="header__actions" data-aos="fade-down" data-aos-duration="600" data-aos-delay="200">
-        <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
-          <span class="btn-anim__text">
-            <span class="btn-anim__text-track">
-              <span class="btn-anim__text-item">Send Inquiry</span>
-              <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span>
-            </span>
-          </span>
-          <span class="btn-anim__icon">
-            <span class="btn-anim__icon-track">
-              <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none"
-                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M4 2L8 6L4 10" />
-              </svg>
-              <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12"
-                fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M4 2L8 6L4 10" />
-              </svg>
-            </span>
-          </span>
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <main id="mainContent">
-    <section class="page-banner" aria-label="Page Header">
-      <div class="page-banner__video-wrap" aria-hidden="true">
-        <video class="page-banner__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/banners/innerbanner-poster.jpg" src="images/banners/innerbanner.mp4">
-          <source src="images/banners/innerbanner.mp4" type="video/mp4">
-        </video>
-        <div class="page-banner__overlay"></div>
-      </div>
-      <div class="container page-banner__inner">
-        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Confirmation</span>
-        <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Thanks, we have your request.</h1>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container" style="max-width: 44rem; text-align: center; padding-block: 2rem 4rem;" data-aos="fade-up">
-        <div style="width: 64px; height: 64px; border-radius: 50%; background: var(--sage-100); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; color: var(--green-700);">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <polyline points="20 6 9 17 4 12"></polyline>
-          </svg>
-        </div>
-        <h2 style="font-family: var(--font-heading); font-size: clamp(1.75rem, 2.5vw, 2.25rem); font-weight: 800; color: var(--ink-950); margin: 0 0 1rem;">Inquiry Confirmed</h2>
-        <p style="font-size: 1.05rem; color: var(--ink-700); line-height: 1.6; margin: 0 0 1.5rem;">
-          Someone from our EPL technical team will reply within 1 business day at the email you provided. If your inquiry is urgent, please call us directly on <a href="tel:+917316659100" style="color: var(--green-900); font-weight: 700;">+91 731 6659100</a>.
-        </p>
-        <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-          <a class="btn-gradient-pill" href="index.html"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Back to Home</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Back to Home</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
-          <a class="btn-outline-white" style="color: var(--ink-900); border-color: #cbd5e1;" href="epl-products.html">View Products</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
-            <span class="brand__logo-wrap">
-              <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="180" height="48">
-            </span>
-          </a>
-          <p class="footer__desc">
-            Erawat Pharma Limited, an Erawat Group Company, ranks among the top Capsule manufacturers in the world &amp; second largest in India. Founded in 1997.
-          </p>
-        </div>
-
-        <div class="footer__columns footer__columns--3">
-          <div>
-            <h2 class="footer__heading">Quick links</h2>
-            <ul class="footer__list">
-              <li><a class="footer__link" href="profile.html">About</a></li>
-              <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
-              <li><a class="footer__link" href="certification.html">Certification</a></li>
-              <li><a class="footer__link" href="epl-products.html">Products</a></li>
-              <li><a class="footer__link" href="contact.html">Contact</a></li>
-              <li><a class="footer__link" href="careers.html">Careers</a></li>
-              <li><a class="footer__link" href="#" data-open-modal="modalSendInquiry">Send Inquiry</a></li>
-            </ul>
-          </div>
-
-          <div>
-            <h2 class="footer__heading">Company</h2>
-            <ul class="footer__list">
-              <li><a class="footer__link" href="profile.html">About</a></li>
-              <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
-              <li><a class="footer__link" href="why-us.html">Why Choose Us</a></li>
-              <li><a class="footer__link" href="request-sample.html">Request Sample</a></li>
-              <li><a class="footer__link" href="careers.html">Careers</a></li>
-            </ul>
-          </div>
-
-          <div class="footer__contact">
-            <h2 class="footer__heading">Contact Details</h2>
-            <address class="footer__address">
-              <span class="footer__address-line"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span></span>
-              <a class="footer__link" href="tel:+917316659100"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>+91 731 6659100</span></a>
-              <a class="footer__link" href="mailto:info@erawatgroup.com"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>info@erawatgroup.com</span></a>
-              <a class="footer__link" href="mailto:marketing@erawatgroup.com"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>marketing@erawatgroup.com</span></a>
-            </address>
-          </div>
-        </div>
-      </div>
 
       <div class="footer__bottom">
         <p>Copyright &copy; 2026 Erawat Pharma Limited. All Rights Reserved | <a class="footer__link" href="sitemap.html">SiteMap</a></p>
