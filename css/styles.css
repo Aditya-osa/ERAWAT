@@ -7858,3 +7858,38 @@ body {
     gap: 6px;
   }
 }
+
+/* Inquiry Modal Z-Index & Mobile Responsiveness Fix */
+.modal-backdrop {
+  z-index: 10000 !important;
+}
+
+.modal-dialog {
+  max-height: 90dvh !important;
+  overflow-y: auto !important;
+  box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+  .modal-backdrop {
+    align-items: center !important;
+    padding: 12px !important;
+  }
+
+  .modal-dialog {
+    max-width: 100% !important;
+    max-height: calc(100dvh - 24px) !important;
+    border-radius: 12px !important;
+    padding: 1.25rem 1rem !important;
+  }
+
+  .modal-form > div[style*="grid-template-columns"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  .modal-form .interest-minimal__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}
