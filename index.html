@@ -2538,7 +2538,21 @@ font-size: clamp(17px, 1.0625vw, 17px);
           <li><a class="nav__link" href="contact.html">Contact</a></li>
           <li><a class="nav__link" href="careers.html">Careers</a></li>
         </ul>
-        <div class="nav__mobile-cta">
+                <div class="nav__mobile-cta">
+          <div class="nav__mobile-contacts">
+            <div class="nav__mobile-contact-row">
+              <span class="nav__mobile-contact-label">Email Us:</span>
+              <a class="nav__mobile-contact-link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
+            </div>
+            <div class="nav__mobile-contact-row">
+              <span class="nav__mobile-contact-label">Phone:</span>
+              <a class="nav__mobile-contact-link" href="tel:+917316659100">+91 731 6659100</a>
+            </div>
+            <div class="nav__mobile-links-row">
+              <a class="nav__mobile-sample-link" href="request-sample.html">Request Sample</a>
+              <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
           <a class="btn-gradient-pill" href="#getStartedSection">
             <span class="btn-anim__text">
               <span class="btn-anim__text-track">
@@ -3034,10 +3048,13 @@ font-size: clamp(17px, 1.0625vw, 17px);
             smy = damp(smy, my, 6.5, dt);
           }
 
-          var q = sp * 4, nar = innerWidth < 800, w = [], k, i;
+          /* Give 3rd screen (q: 2..3) 34% of #ez scroll + hold plateau */
+          var q = sp < .44 ? sp / .22 : (sp < .78 ? 2 + (sp - .44) / .34 : 3 + (sp - .78) / .22),
+            nar = innerWidth < 800, w = [], k, i;
           for (k = 0; k < 4; k++) {
             var d = (k == 0 && q < .5) || (k == 3 && q > 3.5) ? 0 : Math.abs(q - (k + .5));
-            w.push(qss(1 - d * ((k == 2 && q > 2.5) ? 1.45 : 1.92)));
+            if (k == 2) d = Math.max(0, d - .18);
+            w.push(qss(1 - d * ((k == 2 && q > 2.5) ? 1.55 : 1.92)));
           }
 
           /* colours (cached string to avoid CSS gradient thrashing) */
@@ -3439,18 +3456,16 @@ font-size: clamp(17px, 1.0625vw, 17px);
             <div class="ww-grid" id="ww-grid">
               <article class="lwh-card" id="ww-lwh-card">
                 <div class="lwh-main">
-                  <video class="lwh-img" src="images/video_preview_h264.mp4" autoplay loop muted playsinline preload="auto" aria-label="Automated cleanroom capsule production and AC container logistics"></video>
-                  <div class="lwh-scrim" aria-hidden="true"></div>
-                  <span class="lwh-logo-badge" aria-hidden="true">ERAWAT PHARMA</span>
+                  <video class="lwh-img" id="ww-video" data-src="images/yellow-tab.mp4" autoplay loop muted playsinline preload="none" aria-label="Automated cleanroom capsule production and AC container logistics"></video>
                   <button type="button" class="lwh-touch-btn" id="ww-touch-btn" aria-expanded="false">+2 Views</button>
                  
                 </div>
                 <div class="lwh-side">
                   <div class="lwh-side-item">
-                    <img src="images/whoweare1-custom.jpg" alt="Empty hard Gelatin and HPMC vegetarian capsule polymers" class="lwh-img" loading="eager" decoding="async">
+                    <img src="images/whoweare1-custom.jpg" alt="Empty hard Gelatin and HPMC vegetarian capsule polymers" class="lwh-img" loading="lazy" decoding="async">
                   </div>
                   <div class="lwh-side-item">
-                    <img src="images/whoweare3-custom.jpg" alt="Stringent I.P. 2014 quality inspection of empty hard capsules" class="lwh-img" loading="eager" decoding="async">
+                    <img src="images/whoweare3-custom.jpg" alt="Stringent I.P. 2014 quality inspection of empty hard capsules" class="lwh-img" loading="lazy" decoding="async">
                   </div>
                 </div>
               </article>
@@ -3600,6 +3615,18 @@ font-size: clamp(17px, 1.0625vw, 17px);
             touchBtn.textContent = open ? 'Hide' : '+2 Views';
           });
         }
+        var wwVid = document.getElementById('ww-video');
+        if (wwVid && wwVid.dataset.src) {
+          var loadWwVid = function () {
+            if (!wwVid.src) { wwVid.src = wwVid.dataset.src; wwVid.load(); wwVid.play().catch(function () {}); }
+          };
+          if ('IntersectionObserver' in window) {
+            var vo = new IntersectionObserver(function (en) {
+              if (en[0].isIntersecting) { loadWwVid(); vo.disconnect(); }
+            }, { rootMargin: '300px' });
+            vo.observe(wwVid);
+          } else { loadWwVid(); }
+        }
 
         function tick(t) {
           requestAnimationFrame(tick);
@@ -3661,12 +3688,12 @@ font-size: clamp(17px, 1.0625vw, 17px);
         </div>
 
         <div class="pv-media" id="pv-media">
-          <img class="pv-img" id="pv-img" src="images/banners/tumvideoimg.jpg" alt="Erawat capsule manufacturing cleanroom facility" decoding="async">
+          <img class="pv-img" id="pv-img" src="images/banners/tumvideoimg.jpg" alt="Erawat capsule manufacturing cleanroom facility" loading="lazy" decoding="async">
           <div class="pv-shade" id="pv-shade"></div>
         </div>
 
         <button type="button" class="pv-play" id="pv-play" data-open-modal="modalFacilityVideo"
-          data-video-src="https://www.youtube.com/embed/9Zb0B9ABYlw?si=NDvobKFWEKUeato7&autoplay=1&mute=1"
+          data-video-src="https://www.youtube.com/embed/9Zb0B9ABYlw?autoplay=1&mute=1&start=32&rel=0"
           aria-label="Play Erawat Capsule Manufacturing Video">
           <i></i>
         </button>
@@ -4053,7 +4080,7 @@ font-size: clamp(17px, 1.0625vw, 17px);
         <div class="footer__brand">
           <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
             <span class="brand__logo-wrap">
-              <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="180" height="48">
+              <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="180" height="48" loading="lazy" decoding="async">
             </span>
           </a>
           <p class="footer__desc">
@@ -4089,10 +4116,10 @@ font-size: clamp(17px, 1.0625vw, 17px);
           <div class="footer__contact">
             <h2 class="footer__heading">Contact Details</h2>
             <address class="footer__address">
-              <span class="footer__address-line">12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span>
-              <a class="footer__link" href="tel:+917316659100">+91 731 6659100</a>
-              <a class="footer__link" href="mailto:info@erawatgroup.com">info@erawatgroup.com</a>
-              <a class="footer__link" href="mailto:marketing@erawatgroup.com">marketing@erawatgroup.com</a>
+              <span class="footer__address-line"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span></span>
+              <a class="footer__link" href="tel:+917316659100"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>+91 731 6659100</span></a>
+              <a class="footer__link" href="mailto:info@erawatgroup.com"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>info@erawatgroup.com</span></a>
+              <a class="footer__link" href="mailto:marketing@erawatgroup.com"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>marketing@erawatgroup.com</span></a>
             </address>
           </div>
         </div>
@@ -4116,7 +4143,7 @@ font-size: clamp(17px, 1.0625vw, 17px);
       <button type="button" class="modal-close-btn" data-close-modal aria-label="Close video modal">&times;</button>
       <h3 class="sr-only" id="facilityVideoModalTitle" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;">Erawat Capsule Manufacturing Video</h3>
       <div class="video-modal__frame">
-        <iframe id="facilityVideoIframe" width="560" height="315" src="" data-src="https://www.youtube.com/embed/9Zb0B9ABYlw?si=NDvobKFWEKUeato7&autoplay=1&mute=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe id="facilityVideoIframe" width="560" height="315" src="" data-src="https://www.youtube.com/embed/9Zb0B9ABYlw?autoplay=1&mute=1&start=32&rel=0" title="YouTube video player" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
     </div>
   </div>
