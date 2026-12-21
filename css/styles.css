@@ -3796,7 +3796,7 @@ body.is-loading {
   display: none !important;
 }
 
-.section--mission .section-tag {
+.section--mission:has(.mission-parallax__bg) .section-tag {
   color: #ffffff !important;
   border-color: rgba(255, 255, 255, 0.85) !important;
 }
@@ -7433,13 +7433,13 @@ textarea:focus {
   border-color: rgba(255, 255, 255, 0.85) !important;
 }
 
-.section--mission .section-tag,
-.section--mission .mission-card__text {
+.section--mission:has(.mission-parallax__bg) .section-tag,
+.section--mission:has(.mission-parallax__bg) .mission-card__text {
   color: #ffffff !important;
   -webkit-text-fill-color: #ffffff !important;
 }
 
-.section--mission .section-tag {
+.section--mission:has(.mission-parallax__bg) .section-tag {
   border-color: rgba(255, 255, 255, 0.85) !important;
 }
 
@@ -7644,7 +7644,7 @@ main,
   display: none !important;
 }
 
-.section--mission .section-tag {
+.section--mission:has(.mission-parallax__bg) .section-tag {
   color: #ffffff !important;
   border-color: rgba(255, 255, 255, 0.85) !important;
 }
