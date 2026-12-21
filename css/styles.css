@@ -7834,3 +7834,10 @@ body {
   border-color: #ff701b !important;
   color: #ffffff !important;
 }
+
+@media (min-width: 901px) {
+  .contact-sticky-col {
+    position: sticky;
+    top: 120px;
+  }
+}
