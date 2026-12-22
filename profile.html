@@ -250,9 +250,23 @@
       color: #1e293b;
     }
 
-    @media (max-width: 1200px) {
+    @media (min-width: 1440px) {
+      .exp-media-wrap,
+      .phil-aside {
+        position: sticky;
+        top: 120px;
+        align-self: start;
+      }
+    }
+
+    @media (max-width: 1199px) {
+      .exp-split {
+        gap: 2rem;
+      }
+
       .phil-layout {
         grid-template-columns: 1fr 1fr;
+        gap: 1.25rem;
       }
 
       .phil-aside {
@@ -260,9 +274,10 @@
       }
     }
 
-    @media (max-width: 991px) {
+    @media (max-width: 1023px) {
       .exp-split {
-        grid-template-columns: 1fr;
+        grid-template-columns: 0.85fr 1fr;
+        gap: 1.25rem;
       }
 
       .phil-capsules {
@@ -271,6 +286,7 @@
     }
 
     @media (max-width: 767px) {
+      .exp-split,
       .phil-layout {
         grid-template-columns: 1fr;
       }
@@ -280,10 +296,22 @@
       }
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 575px) {
       .exp-stat {
         border-right: 0;
         padding-right: 0;
+      }
+    }
+
+    @media (max-width: 374px) {
+      .exp-stats {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.85rem;
+      }
+
+      .phil-card {
+        padding: 1.2rem 1rem 1.5rem;
       }
     }
   </style>
