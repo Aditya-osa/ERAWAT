@@ -99,7 +99,7 @@
        TOP UTILITY BAR (MATCHING INDEX.HTML)
        -------------------------------------------------------------------------- */
     .site-topbar {
-      background: linear-gradient(50deg, #166801 0%, #089c2f 100%) !important;
+      background: #1C552C !important;
       color: #94a3b8;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
       font-size: 1rem;
@@ -150,10 +150,9 @@
     }
 
     .site-topbar__link {
-      color: #ffffff !important;
+      color: #e2e8f0;
       text-decoration: none;
-      font-weight: 400 !important;
-      font-size: 17px;
+      font-weight: 600;
       transition: color 0.2s ease;
       display: inline-flex;
       align-items: center;
@@ -565,7 +564,7 @@
     }
 
     .site-footer {
-      background: linear-gradient(50deg, #166801 0%, #089c2f 100%) !important;
+      background: #1C552C !important;
     }
 
     .site-footer .footer__link:hover,
@@ -1278,26 +1277,41 @@
       perspective: 1500px;
     }
 
-    /* Card Design from index.html (.mfg-card) */
+    /* Card Design (.ew-card.mfg-card) */
     .ew-card.mfg-card {
       position: relative;
       display: flex;
       flex-direction: column;
-      border-radius: 14px !important;
+      border-radius: 16px !important;
       background: #ffffff !important;
-      min-height: clamp(220px, 30vh, 270px) !important;
+      border: 1px solid #e2e8f0 !important;
+      box-shadow: none !important;
+      min-height: clamp(230px, 28vh, 268px) !important;
       height: auto !important;
       max-height: none !important;
       box-sizing: border-box;
-      overflow: visible !important;
+      overflow: hidden !important;
       transform-style: preserve-3d;
       backface-visibility: hidden;
       will-change: transform, opacity;
-      transition: border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .ew-card.mfg-card::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 64px;
+      height: 64px;
+      background: #67b922;
+      border-top-left-radius: 100%;
+      pointer-events: none;
+      z-index: 1;
     }
 
     .ew-card.mfg-card .mfg-card__badge {
-      transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     #ew-chip,
@@ -1317,78 +1331,43 @@
       flex: 1 1 auto;
       text-decoration: none;
       color: inherit;
-      padding: clamp(1.2rem, 1.6vw, 1.5rem) clamp(1rem, 1.4vw, 1.35rem) clamp(0.9rem, 1.2vw, 1.1rem) !important;
+      padding: clamp(1.35rem, 1.8vw, 1.7rem) clamp(1.25rem, 1.7vw, 1.65rem) !important;
       border-radius: inherit;
       box-sizing: border-box;
       position: relative;
-      overflow: visible !important;
+      z-index: 2;
     }
 
     .mfg-card__badge {
       position: absolute;
-      top: 14px !important;
-      left: -6px !important;
+      top: 0 !important;
+      left: 0 !important;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-width: 92px !important;
-      height: 64px !important;
-      padding: 0 10px !important;
-      border-radius: 8px 14px 14px 3px !important;
-      font-weight: 800;
-      font-size: 0.92rem !important;
+      min-width: 70px !important;
+      height: 40px !important;
+      padding: 0 14px 2px 12px !important;
+      border-radius: 0 0 26px 0 !important;
+      background: #1C552C !important;
+      font-weight: 700;
+      font-size: 1.02rem !important;
+      letter-spacing: 0.02em;
       color: #ffffff;
       z-index: 5;
-      transition: transform 0.3s ease;
     }
 
-    .mfg-card:hover .mfg-card__badge,
-    .mfg-card.is-spot .mfg-card__badge {
-      transform: scale(1.06);
-    }
-
+    /* Concave left-edge swoosh under top-left badge */
     .mfg-card__badge::before {
       content: "";
       position: absolute;
       top: 100%;
       left: 0;
-      width: 0;
-      height: 0;
-      border-style: solid;
-      border-width: 0 6px 6px 0 !important;
-    }
-
-    /* Unified Brand Green (#1C552C) Card Theme (No Gradients) */
-    .mfg-card--green,
-    .mfg-card--yellow,
-    .mfg-card--orange {
-      border: 2px solid #1C552C !important;
-      background: #ffffff !important;
-    }
-
-    .mfg-card--green .mfg-card__badge,
-    .mfg-card--yellow .mfg-card__badge,
-    .mfg-card--orange .mfg-card__badge {
-      background: #1C552C;
-    }
-
-    .mfg-card--green .mfg-card__badge::before,
-    .mfg-card--yellow .mfg-card__badge::before,
-    .mfg-card--orange .mfg-card__badge::before {
-      border-color: transparent #12381c transparent transparent;
-    }
-
-    .mfg-card--green .mfg-card__headline,
-    .mfg-card--yellow .mfg-card__headline,
-    .mfg-card--orange .mfg-card__headline {
-      color: #1C552C !important;
-    }
-
-    .mfg-card--green .mfg-card__readmore,
-    .mfg-card--yellow .mfg-card__readmore,
-    .mfg-card--orange .mfg-card__readmore {
-      color: #1C552C;
-      text-decoration-color: #1C552C;
+      width: 18px;
+      height: 18px;
+      background: radial-gradient(circle at 100% 100%, transparent 17.5px, #1C552C 18px);
+      border: none !important;
+      pointer-events: none;
     }
 
     .mfg-card--green:hover,
@@ -1397,86 +1376,132 @@
     .mfg-card--yellow.is-spot,
     .mfg-card--orange:hover,
     .mfg-card--orange.is-spot {
-      border-color: #1C552C !important;
+      border-color: rgba(28, 85, 44, 0.28) !important;
+      box-shadow: none !important;
       background: #ffffff !important;
-    }
-
-    .mfg-card--green:hover .mfg-card__readmore,
-    .mfg-card--green.is-spot .mfg-card__readmore,
-    .mfg-card--yellow:hover .mfg-card__readmore,
-    .mfg-card--yellow.is-spot .mfg-card__readmore,
-    .mfg-card--orange:hover .mfg-card__readmore,
-    .mfg-card--orange.is-spot .mfg-card__readmore {
-      color: #ff701b;
-      text-decoration-color: #ff701b;
-      text-decoration-thickness: 2.5px;
     }
 
     .mfg-card__body {
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
       align-items: center;
-      text-align: center;
+      text-align: left;
       height: 100% !important;
       flex: 1 1 auto;
-      justify-content: center;
-      gap: 10px !important;
+      gap: clamp(1rem, 1.5vw, 1.45rem) !important;
       box-sizing: border-box;
+      padding-top: 0.6rem;
+    }
+
+    .mfg-card__icon-col {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+      padding-right: clamp(0.95rem, 1.4vw, 1.35rem);
+      border-right: 1px solid #e2e8f0;
+      align-self: stretch;
+    }
+
+    .mfg-card__icon-circle {
+      width: clamp(82px, 6.8vw, 102px);
+      height: clamp(82px, 6.8vw, 102px);
+      border-radius: 50%;
+      background: #eef6ea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #1C552C;
+    }
+
+    .ew-card.mfg-card .mfg-card__icon-circle svg {
+      width: 52%;
+      height: 52%;
+      display: block;
+      color: #1C552C !important;
+    }
+
+    .ew-card.mfg-card .mfg-card__readmore svg {
+      color: #ffffff !important;
+    }
+
+    .mfg-card__right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex: 1 1 auto;
+      min-width: 0;
+      height: 100%;
     }
 
     .mfg-card__content {
       margin-top: 0;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      text-align: center;
+      align-items: flex-start;
+      text-align: left;
       width: 100%;
-      padding-top: 10px;
+      padding-top: 0;
     }
 
     .mfg-card__category {
-      font-size: clamp(0.9rem, 1.05vw, 1.05rem) !important;
-      font-weight: 600;
-      color: #64748b;
-      line-height: 1.2;
+      font-size: clamp(0.84rem, 0.92vw, 0.94rem) !important;
+      font-weight: 500;
+      color: #475569;
+      line-height: 1.25;
+      margin-bottom: 2px;
     }
 
     .mfg-card__headline {
       font-family: var(--font-heading, "Rubik", sans-serif);
-      font-size: clamp(1.38rem, 1.7vw, 1.75rem) !important;
+      font-size: clamp(1.3rem, 1.55vw, 1.62rem) !important;
       font-weight: 700 !important;
       line-height: 1.18;
-      margin: 4px 0 8px !important;
-      color: #000000 !important;
+      margin: 0 0 8px !important;
+      color: #1C552C !important;
     }
 
     .mfg-card__desc {
-      font-size: clamp(0.9rem, 1vw, 1.02rem) !important;
-      line-height: 1.4 !important;
-      color: #64748b;
+      font-size: clamp(0.86rem, 0.92vw, 0.94rem) !important;
+      line-height: 1.48 !important;
+      color: #334155;
       margin: 0;
-      max-width: 32ch;
+      max-width: 34ch;
     }
 
     .mfg-card__action {
-      padding-top: 10px !important;
-      padding-bottom: 4px !important;
+      padding-top: 14px !important;
+      padding-bottom: 0 !important;
       display: flex;
-      justify-content: center;
+      justify-content: flex-start;
       width: 100%;
     }
 
-    .mfg-card__readmore {
-      display: inline-block;
+    .ew-card.mfg-card .mfg-card__readmore {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 20px;
+      border-radius: 999px;
+      background: #f36f0b;
+      color: #ffffff !important;
       font-family: var(--font-body, "Rubik", sans-serif);
-      font-size: 1.04rem;
-      font-weight: 700;
-      text-decoration: underline;
-      text-underline-offset: 6px;
-      text-decoration-thickness: 1.5px;
-      letter-spacing: 0.02em;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none !important;
+      letter-spacing: 0.01em !important;
       cursor: pointer;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .ew-card.mfg-card:hover .mfg-card__readmore,
+    .ew-card.mfg-card.is-spot .mfg-card__readmore {
+      background: #e05e00;
+      color: #ffffff !important;
+      text-decoration: none !important;
+      letter-spacing: 0.01em !important;
+      transform: translateX(2px);
     }
 
     .ew-prog {
@@ -1540,9 +1565,23 @@
       }
 
       .mfg-card__badge {
-        min-width: 72px !important;
-        height: 52px !important;
-        font-size: 0.82rem !important;
+        min-width: 58px !important;
+        height: 34px !important;
+        font-size: 0.88rem !important;
+      }
+
+      .mfg-card__icon-circle {
+        width: 70px;
+        height: 70px;
+      }
+
+      .mfg-card__icon-col {
+        padding-right: 0.85rem;
+      }
+
+      .ew-card.mfg-card::after {
+        width: 48px;
+        height: 48px;
       }
     }
 
@@ -1584,17 +1623,18 @@
     .ww-in {
       width: 100%;
       display: grid;
-      grid-template-columns: 1fr minmax(0, 860px);
-      gap: clamp(1.5rem, 3.2vw, 3.5rem);
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: clamp(1.5rem, 3vw, 3.25rem);
       align-items: center;
     }
 
     .ww h2 {
-      margin: 0 0 18px !important;
-      font-size: clamp(2rem, 1.8rem + 1.3vw, 2.85rem) !important;
+      margin: 0 0 14px !important;
+      font-size: clamp(2.1rem, 1.9rem + 1.35vw, 3rem) !important;
       line-height: 1.12 !important;
       font-weight: 700 !important;
-      color: #000000 !important;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
     }
 
     .ww h2 .w {
@@ -1611,21 +1651,27 @@
       will-change: transform;
     }
 
+    .ww h2 .w:last-child > span {
+      color: #f36f0b !important;
+      -webkit-text-fill-color: #f36f0b !important;
+    }
+
     .ww p {
-      margin: 0 0 16px;
-      font-size: clamp(0.95rem, 1.02vw, 1.08rem);
-      line-height: 1.4;
-      color: #475569;
-      max-width: 60ch;
+      margin: 0 0 14px;
+      font-size: clamp(0.93rem, 0.98vw, 1.03rem);
+      line-height: 1.5;
+      color: #1e293b;
+      max-width: 56ch;
     }
 
     .ww p a {
-      color: #1d4ed8;
+      color: #1C552C !important;
       text-decoration: none;
-      font-weight: 600;
+      font-weight: 700;
     }
 
     .ww p a:hover {
+      color: #f36f0b !important;
       text-decoration: underline;
     }
 
@@ -1634,14 +1680,65 @@
       will-change: opacity;
     }
 
+    .ww-features {
+      display: grid;
+      grid-template-columns: repeat(4, max-content);
+      gap: clamp(0.75rem, 1.25vw, 1.25rem);
+      align-items: center;
+      margin: 18px 0 22px;
+    }
+
+    .ww-feat {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ww-feat__icon {
+      width: 28px;
+      height: 28px;
+      flex: 0 0 28px;
+      color: #1C552C !important;
+    }
+
+    .ww-feat__icon svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      color: #1C552C !important;
+    }
+
+    .ww-feat__text {
+      font-size: 0.78rem;
+      line-height: 1.22;
+      font-weight: 600;
+      color: #1e293b;
+      white-space: nowrap;
+    }
+
     .ww-cta {
-      margin-top: 20px;
+      margin-top: 4px;
       will-change: opacity, transform;
+    }
+
+    #ww-btn.btn-black-pill {
+      background: #f36f0b !important;
+      border-color: #f36f0b !important;
+      color: #ffffff !important;
+      text-transform: uppercase;
+      padding: 12px 26px !important;
+      border-radius: 999px !important;
+    }
+
+    #ww-btn.btn-black-pill:hover {
+      background: #e05e00 !important;
+      border-color: #e05e00 !important;
     }
 
     .ww-grid {
       position: relative;
       width: 100%;
+      padding: 12px 26px;
       perspective: 1400px;
     }
 
@@ -1650,29 +1747,48 @@
       display: flex;
       align-items: stretch;
       width: 100%;
-      max-width: 860px;
-      height: clamp(400px, 36vw, 520px);
-      overflow: hidden;
-      border-radius: 18px;
+      max-width: 780px;
+      height: clamp(380px, 34vw, 480px);
+      overflow: visible;
+      border-radius: 24px;
       will-change: transform, opacity;
+    }
+
+    .lwh-card::before {
+      content: "";
+      position: absolute;
+      left: -24px;
+      top: 10%;
+      bottom: -12px;
+      width: 44%;
+      border-radius: 40px;
+      background: linear-gradient(180deg, #e5f3d8 0%, #67b922 100%);
+      transform: skewX(-11deg);
+      opacity: 0;
+      z-index: 0;
+      pointer-events: none;
+      transition: opacity 0.45s ease;
     }
 
     @media (min-width: 1200px) {
       .lwh-card {
-        height: 520px;
+        height: 470px;
       }
     }
 
     .lwh-main {
       position: relative;
+      z-index: 1;
       width: 100%;
       height: 100%;
       border-radius: 18px;
+      border: 0 solid #ffffff;
       overflow: hidden;
       background: #080808;
       flex-shrink: 0;
-      will-change: width;
-      transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: none;
+      will-change: width, transform;
+      transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), border-radius 0.65s cubic-bezier(0.22, 1, 0.36, 1), border-width 0.45s ease;
     }
 
     .lwh-img {
@@ -1681,7 +1797,11 @@
       object-fit: cover;
       display: block;
       will-change: transform;
-      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .lwh-side-item .lwh-img {
+      transform: skewX(11deg) scale(1.22);
     }
 
     .lwh-scrim {
@@ -1744,58 +1864,73 @@
     }
 
     .lwh-side {
+      position: relative;
+      z-index: 1;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
       width: 0;
       height: 100%;
       margin-left: 0;
       opacity: 0;
-      overflow: hidden;
+      overflow: visible;
       flex-shrink: 0;
+      transform: skewX(-11deg);
       will-change: width, opacity, margin-left;
-      transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1), margin-left 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+      transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1), margin-left 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
     }
 
     .lwh-side-item {
       position: relative;
       flex: 1 1 0;
       min-height: 0;
-      border-radius: 18px;
+      border-radius: 24px;
+      border: 4px solid #ffffff;
       overflow: hidden;
       background: #080808;
-      clip-path: inset(0% 0% 0% 100%);
       opacity: 0;
-      transform: scale(1.08);
-      will-change: clip-path, opacity, transform;
-      transition: clip-path 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.04s, opacity 0.45s ease 0.04s, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.04s;
+      transform: scale(1.04);
+      will-change: opacity, transform;
+      transition: opacity 0.5s ease 0.08s, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.05s;
     }
 
     .lwh-side-item:nth-child(2) {
-      transition-delay: 0.1s;
+      transition-delay: 0.12s;
     }
 
     @media (min-width: 768px) {
-      .lwh-card:hover .lwh-main {
-        width: calc(60% - 5px);
-      }
-
-      .lwh-card:hover .lwh-main .lwh-img {
-        transform: scale(1.04);
-      }
-
-      .lwh-card:hover .lwh-side {
-        width: calc(40% - 5px);
-        margin-left: 10px;
+      .lwh-card.is-open::before,
+      .lwh-card:hover::before {
         opacity: 1;
       }
 
+      .lwh-card.is-open .lwh-main,
+      .lwh-card:hover .lwh-main {
+        width: calc(58% - 6px);
+        transform: skewX(-11deg);
+        border-radius: 28px;
+        border-width: 4px;
+      }
+
+      .lwh-card.is-open .lwh-main .lwh-img,
+      .lwh-card:hover .lwh-main .lwh-img {
+        transform: skewX(11deg) scale(1.24);
+      }
+
+      .lwh-card.is-open .lwh-side,
+      .lwh-card:hover .lwh-side {
+        width: calc(42% - 6px);
+        margin-left: 12px;
+        opacity: 1;
+      }
+
+      .lwh-card.is-open .lwh-side-item,
       .lwh-card:hover .lwh-side-item {
-        clip-path: inset(0% 0% 0% 0%);
         opacity: 1;
         transform: scale(1);
       }
 
+      .lwh-card.is-open .lwh-logo-badge,
       .lwh-card:hover .lwh-logo-badge {
         opacity: 1;
       }
@@ -1812,6 +1947,15 @@
     }
 
     @media (max-width: 767px) {
+      .ww-features {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .ww-grid {
+        padding: 0;
+      }
+
       .lwh-card {
         flex-direction: column;
         height: auto;
@@ -1819,10 +1963,21 @@
         gap: 0.75rem;
       }
 
+      .lwh-card::before {
+        display: none;
+      }
+
       .lwh-main {
         width: 100% !important;
         height: 240px;
         border-radius: 14px;
+        border: 0;
+        transform: none;
+      }
+
+      .lwh-main .lwh-img,
+      .lwh-side-item .lwh-img {
+        transform: none !important;
       }
 
       .lwh-side {
@@ -1834,11 +1989,12 @@
         margin-left: 0 !important;
         opacity: 1 !important;
         overflow: visible;
+        transform: none;
       }
 
       .lwh-side-item {
         border-radius: 12px;
-        clip-path: none !important;
+        border: 0;
         opacity: 1 !important;
         transform: none !important;
       }
@@ -3222,58 +3378,100 @@ font-size: clamp(17px, 1.0625vw, 17px);
           </div>
 
           <div class="ew-row" id="ew-row">
-            <!-- Card 1: Product Quality (Lime Green Theme) -->
+            <!-- Card 1: Product Quality -->
             <article class="ew-card mfg-card mfg-card--green">
               <a class="mfg-card__link" href="why-us.html" aria-label="View more about Product specifications">
                 <div class="mfg-card__badge">01</div>
                 <div class="mfg-card__body">
-                  <div class="mfg-card__content">
-                    <span class="mfg-card__category">Product Quality</span>
-                    <h3 class="mfg-card__headline">Minimal Rejections</h3>
-                    <p class="mfg-card__desc">
-                      Minimal rejections on filing machine, resulting in higher yield and lesser wastage of expensive formulation.
-                    </p>
+                  <div class="mfg-card__icon-col" aria-hidden="true">
+                    <div class="mfg-card__icon-circle">
+                      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="13" y="6" width="14" height="5" rx="1.5" fill="currentColor"/>
+                        <path d="M15 11h10v3l3 3.5V37a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3V17.5L15 14v-3z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+                        <rect x="14.5" y="21" width="11" height="10" rx="1" fill="currentColor" opacity="0.2"/>
+                        <line x1="15" y1="21" x2="25" y2="21" stroke="currentColor" stroke-width="2.2"/>
+                        <circle cx="33" cy="31" r="7.5" fill="#1C552C" stroke="#eef6ea" stroke-width="2"/>
+                        <path d="M29.8 31.2l2.1 2.1 4.2-4.3" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </div>
                   </div>
-                  <div class="mfg-card__action">
-                    <span class="mfg-card__readmore">Read More</span>
+                  <div class="mfg-card__right">
+                    <div class="mfg-card__content">
+                      <span class="mfg-card__category">Product Quality</span>
+                      <h3 class="mfg-card__headline">Minimal Rejections</h3>
+                      <p class="mfg-card__desc">
+                        Minimal rejections on filing machine, resulting in higher yield and lesser wastage of expensive formulation.
+                      </p>
+                    </div>
+                    <div class="mfg-card__action">
+                      <span class="mfg-card__readmore">Read More <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                    </div>
                   </div>
                 </div>
               </a>
             </article>
 
-            <!-- Card 2: Technical Support (Golden Yellow Theme) -->
+            <!-- Card 2: Technical Support -->
             <article class="ew-card mfg-card mfg-card--yellow">
               <a class="mfg-card__link" href="why-us.html" aria-label="View more about Certifications and Technical Support">
                 <div class="mfg-card__badge">02</div>
                 <div class="mfg-card__body">
-                  <div class="mfg-card__content">
-                    <span class="mfg-card__category">Technical Support</span>
-                    <h3 class="mfg-card__headline">Dedicated R&amp;D Team</h3>
-                    <p class="mfg-card__desc">
-                      Readily available technical team from EPL and R&amp;D unit to rectify mechanical and setting related problems on customer's filing machines.
-                    </p>
+                  <div class="mfg-card__icon-col" aria-hidden="true">
+                    <div class="mfg-card__icon-circle">
+                      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="12" r="4.2" fill="currentColor"/>
+                        <circle cx="13.5" cy="14.5" r="3.4" fill="currentColor"/>
+                        <circle cx="34.5" cy="14.5" r="3.4" fill="currentColor"/>
+                        <path d="M17.5 24c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5v1.5h-13V24z" fill="currentColor"/>
+                        <path d="M8.5 24.5c0-2.5 2.1-4.3 4.8-4.3 1.4 0 2.7.5 3.6 1.3-.9 1.1-1.4 2.4-1.4 3.8v.2H8.5v-1z" fill="currentColor"/>
+                        <path d="M39.5 24.5c0-2.5-2.1-4.3-4.8-4.3-1.4 0-2.7.5-3.6 1.3.9 1.1 1.4 2.4 1.4 3.8v.2h7v-1z" fill="currentColor"/>
+                        <path d="M24 27.5l1.6 2.3 2.8-.4.4 2.8 2.5 1.3-1.1 2.6 1.4 2.5-2.4 1.5.1 2.8-2.8.2-1.5 2.4-2.5-1.4-2.5 1.4-1.5-2.4-2.8-.2.1-2.8-2.4-1.5 1.4-2.5-1.1-2.6 2.5-1.3.4-2.8 2.8.4L24 27.5z" fill="currentColor"/>
+                        <circle cx="24" cy="36" r="3.6" fill="#eef6ea"/>
+                      </svg>
+                    </div>
                   </div>
-                  <div class="mfg-card__action">
-                    <span class="mfg-card__readmore">Read More</span>
+                  <div class="mfg-card__right">
+                    <div class="mfg-card__content">
+                      <span class="mfg-card__category">Technical Support</span>
+                      <h3 class="mfg-card__headline">Dedicated R&amp;D Team</h3>
+                      <p class="mfg-card__desc">
+                        Readily available technical team from EPL and R&amp;D unit to rectify mechanical and setting related problems on customer's filing machines.
+                      </p>
+                    </div>
+                    <div class="mfg-card__action">
+                      <span class="mfg-card__readmore">Read More <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                    </div>
                   </div>
                 </div>
               </a>
             </article>
 
-            <!-- Card 3: Machine Performance (Warm Orange Theme) -->
+            <!-- Card 3: Machine Performance -->
             <article class="ew-card mfg-card mfg-card--orange">
               <a class="mfg-card__link" href="why-us.html" aria-label="View more about Technical Specs">
                 <div class="mfg-card__badge">03</div>
                 <div class="mfg-card__body">
-                  <div class="mfg-card__content">
-                    <span class="mfg-card__category">Machine Performance</span>
-                    <h3 class="mfg-card__headline">Zero Downtime</h3>
-                    <p class="mfg-card__desc">
-                      Machine performance such as to give minimum downtime on filing machine, thus increasing machine and operator output.
-                    </p>
+                  <div class="mfg-card__icon-col" aria-hidden="true">
+                    <div class="mfg-card__icon-circle">
+                      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10.5 34a16 16 0 1 1 27 0" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+                        <path d="M14.5 28.5l2.5 1.2M14 21l2.8.5M18 15l2 2M24 12.5V15.5M30 15l-2 2M34 21l-2.8.5M33.5 28.5l-2.5 1.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                        <circle cx="24" cy="30" r="3.4" fill="currentColor"/>
+                        <path d="M24 30l-5.5-9.5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                      </svg>
+                    </div>
                   </div>
-                  <div class="mfg-card__action">
-                    <span class="mfg-card__readmore">Read More</span>
+                  <div class="mfg-card__right">
+                    <div class="mfg-card__content">
+                      <span class="mfg-card__category">Machine Performance</span>
+                      <h3 class="mfg-card__headline">Zero Downtime</h3>
+                      <p class="mfg-card__desc">
+                        Machine performance such as to give minimum downtime on filing machine, thus increasing machine and operator output.
+                      </p>
+                    </div>
+                    <div class="mfg-card__action">
+                      <span class="mfg-card__readmore">Read More <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                    </div>
                   </div>
                 </div>
               </a>
@@ -3446,6 +3644,32 @@ font-size: clamp(17px, 1.0625vw, 17px);
               <h2 class="section-heading" id="nextStepsHeading">Who We Are</h2>
               <p class="section-lead">Erawat Pharma Limited, an Erawat Group Company, ranks among the top <a href="manufacturing-setup.html">Capsule manufacturers</a> in the world &amp; second largest in India.</p>
               <p class="section-lead">Manufacturing empty hard capsules since 1997, our team brings more than 30 years of total group experience in capsule manufacturing technologies. Backed by high technical competence and rigorous R &amp; D, we manufacture empty Gelatin Capsules as well as plant-derived <a href="epl-products.html">HPMC Capsules</a> for vegetarian and hygroscopic formulations.</p>
+              <div class="ww-features" aria-label="Key highlights">
+                <div class="ww-feat">
+                  <span class="ww-feat__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>
+                  </span>
+                  <span class="ww-feat__text">Since<br>1997</span>
+                </div>
+                <div class="ww-feat">
+                  <span class="ww-feat__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 2.1 3.1-.3 1 3 2.7 1.6-.8 3.1.8 3.1-2.7 1.6-1 3-3.1-.3L12 22l-2.4-2.1-3.1.3-1-3-2.7-1.6.8-3.1-.8-3.1 2.7-1.6 1-3 3.1.3L12 2z"/><path d="M9 12l2 2 4-4"/></svg>
+                  </span>
+                  <span class="ww-feat__text">30+<br>Years of<br>Experience</span>
+                </div>
+                <div class="ww-feat">
+                  <span class="ww-feat__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 13C12 8.5 8 5 4 5c0 4 3 8 8 8z"/><path d="M12 11c0-4.5 4-8 8-8 0 4-3 8-8 8z"/></svg>
+                  </span>
+                  <span class="ww-feat__text">Gelatin &amp;<br>HPMC Capsules</span>
+                </div>
+                <div class="ww-feat">
+                  <span class="ww-feat__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="5" transform="rotate(35 12 12)"/><line x1="7.8" y1="9.1" x2="16.2" y2="14.9"/></svg>
+                  </span>
+                  <span class="ww-feat__text">Vegetarian<br>Formulations</span>
+                </div>
+              </div>
               <div class="ww-cta" id="ww-btn-wrap">
                 <a class="btn-black-pill" id="ww-btn" href="profile.html">
                   <span class="btn-anim__text">
@@ -3605,6 +3829,11 @@ font-size: clamp(17px, 1.0625vw, 17px);
           var b = qss((p - (nar ? .2 : .42)) / .16);
           btnWrap.style.opacity = reduce ? 1 : b.toFixed(4);
           btnWrap.style.transform = 'translate3d(0,' + (reduce ? 0 : (1 - b) * 18).toFixed(2) + 'px,0)';
+
+          /* video starts full-width then splits into 2-column collage */
+          if (lwhCard) {
+            lwhCard.classList.toggle('is-open', reduce || p >= 0.22);
+          }
 
           /* tiles fly smoothly into 2x2 grid with damped 3D tilt + parallax */
           var fScale = nar ? .45 : 1;

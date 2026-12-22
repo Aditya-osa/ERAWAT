@@ -6945,7 +6945,7 @@ p {
 
 /* Top Utility Bar & White Header */
 .site-topbar {
-  background: linear-gradient(50deg, #166801 0%, #089c2f 100%) !important;
+  background: #1C552C !important;
 }
 
 .site-topbar__social {
@@ -7154,7 +7154,7 @@ textarea:focus {
 
 /* Footer */
 .site-footer {
-  background: linear-gradient(50deg, #166801 0%, #089c2f 100%) !important;
+  background: #1C552C !important;
 }
 
 .site-footer .footer__link:hover,
@@ -7554,9 +7554,8 @@ main,
 }
 
 .site-topbar__link {
-  color: #ffffff !important;
-  font-weight: 400 !important;
-  font-size: 17px;
+  color: #e2e8f0 !important;
+  font-weight: 600 !important;
 }
 
 .site-topbar__link--highlight {
