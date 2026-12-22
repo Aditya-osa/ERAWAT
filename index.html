@@ -459,7 +459,11 @@
     #missionSection .section-tag,
     .section--mission .section-tag {
       color: #1C552C !important;
-      border-color: #1C552C !important;
+      font-size: clamp(12px, 1.1vw, 17px) !important;
+      font-weight: 500 !important;
+      padding: clamp(0.45rem, 0.7vw, 0.7rem) clamp(0.75rem, 0.9vw, 0.9rem) !important;
+      border-radius: 69px !important;
+      border: 1px solid #c0c0c0 !important;
       margin-bottom: 1.25rem !important;
     }
 
@@ -515,6 +519,19 @@
       width: clamp(340px, 44vw, 560px);
       height: auto;
       margin: 1.25rem auto 0;
+    }
+
+    #inquiryForm .field-line__label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    #inquiryForm .field-label-icon {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      color: #1C552C !important;
     }
 
     .section-lead,
@@ -4629,8 +4646,8 @@ font-size: clamp(17px, 1.0625vw, 17px);
           <div class="inquiry-split__left" data-aos="fade-right" data-aos-duration="700">
             <div class="inquiry-header-compact">
               <span class="section-tag"><span class="section-tag__dot"></span>Direct Factory Support &bull; EPL India</span>
-              <h2 class="inquiry-heading" id="getStartedHeading">
-                Send A Technical Inquiry
+              <h2 class="inquiry-heading" id="getStartedHeading" style="color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;">
+                Send A <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">Technical Inquiry</span>
               </h2>
               <p class="inquiry-lead">
                 Submit your requirements below. Our EPL technical engineering &amp; R&amp;D team will connect with you within 24 hours.
@@ -4641,14 +4658,14 @@ font-size: clamp(17px, 1.0625vw, 17px);
               <!-- Row 1: Name* & Company Name* -->
               <div class="form-grid-row--2">
                 <div class="field-line">
-                  <label class="field-line__label" for="fullName">Name<span class="required-star">*</span></label>
+                  <label class="field-line__label" for="fullName"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Name<span class="required-star">*</span></label>
                   <input class="field-line__input" type="text" id="fullName" name="fullName"
                     placeholder="e.g. Rajesh Sharma" autocomplete="name" required>
                   <span class="field__error" id="fullNameError" aria-live="polite"></span>
                 </div>
 
                 <div class="field-line">
-                  <label class="field-line__label" for="companyName">Company Name<span class="required-star">*</span></label>
+                  <label class="field-line__label" for="companyName"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4M10 18h4"/></svg>Company Name<span class="required-star">*</span></label>
                   <input class="field-line__input" type="text" id="companyName" name="companyName"
                     placeholder="e.g. Medilife Formulations" autocomplete="organization" required>
                   <span class="field__error" id="companyNameError" aria-live="polite"></span>
@@ -4658,14 +4675,14 @@ font-size: clamp(17px, 1.0625vw, 17px);
               <!-- Row 2: Official Email* & 10 Digit Contact Number* -->
               <div class="form-grid-row--2">
                 <div class="field-line">
-                  <label class="field-line__label" for="workEmail">Official Email Id<span class="required-star">*</span></label>
+                  <label class="field-line__label" for="workEmail"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Official Email Id<span class="required-star">*</span></label>
                   <input class="field-line__input" type="email" id="workEmail" name="workEmail"
                     placeholder="e.g. name@company.com" autocomplete="email" required>
                   <span class="field__error" id="workEmailError" aria-live="polite"></span>
                 </div>
 
                 <div class="field-line">
-                  <label class="field-line__label" for="phoneNumber">10 Digit Contact Number<span class="required-star">*</span></label>
+                  <label class="field-line__label" for="phoneNumber"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>10 Digit Contact Number<span class="required-star">*</span></label>
                   <input class="field-line__input" type="tel" id="phoneNumber" name="phoneNumber"
                     placeholder="e.g. 9876543210" autocomplete="tel" required>
                   <span class="field__error" id="phoneNumberError" aria-live="polite"></span>
@@ -4675,7 +4692,7 @@ font-size: clamp(17px, 1.0625vw, 17px);
               <!-- Row 3: Designation* & Location (Country* & City*) -->
               <div class="form-grid-row--2">
                 <div class="field-line">
-                  <label class="field-line__label" for="designation">Designation<span class="required-star">*</span></label>
+                  <label class="field-line__label" for="designation"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Designation<span class="required-star">*</span></label>
                   <input class="field-line__input" type="text" id="designation" name="designation"
                     placeholder="e.g. Procurement / Production Manager" required>
                   <span class="field__error" id="designationError" aria-live="polite"></span>
@@ -4683,12 +4700,12 @@ font-size: clamp(17px, 1.0625vw, 17px);
 
                 <div class="field-line-row">
                   <div class="field-line">
-                    <label class="field-line__label" for="country">Country<span class="required-star">*</span></label>
+                    <label class="field-line__label" for="country"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>Country<span class="required-star">*</span></label>
                     <input class="field-line__input" type="text" id="country" name="country" placeholder="e.g. India" required>
                     <span class="field__error" id="countryError" aria-live="polite"></span>
                   </div>
                   <div class="field-line">
-                    <label class="field-line__label" for="city">City<span class="required-star">*</span></label>
+                    <label class="field-line__label" for="city"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>City<span class="required-star">*</span></label>
                     <input class="field-line__input" type="text" id="city" name="city" placeholder="e.g. Mumbai" required>
                     <span class="field__error" id="cityError" aria-live="polite"></span>
                   </div>
@@ -4697,7 +4714,7 @@ font-size: clamp(17px, 1.0625vw, 17px);
 
               <!-- Row 4: Interest Area (Capsule Sizes) -->
               <div class="field-line interest-area-line" style="margin-block: 0.25rem 1rem;">
-                <label class="field-line__label">Interest Area<span class="required-star">*</span> <span class="field-line__hint">(Capsule sizes)</span></label>
+                <label class="field-line__label"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="5" transform="rotate(35 12 12)"/><line x1="7.8" y1="9.1" x2="16.2" y2="14.9"/></svg>Interest Area<span class="required-star">*</span> <span class="field-line__hint">(Capsule sizes)</span></label>
                 <div class="interest-minimal">
                   <div class="interest-minimal__group">
                     <span class="interest-minimal__title">Gelatin:</span>
@@ -4731,7 +4748,7 @@ font-size: clamp(17px, 1.0625vw, 17px);
 
               <!-- Row 5: Your Message -->
               <div class="field-line" style="margin-bottom: 1.25rem;">
-                <label class="field-line__label" for="inquiryMessage">Your message</label>
+                <label class="field-line__label" for="inquiryMessage"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Your message</label>
                 <textarea class="field-line__input field-line__textarea" id="inquiryMessage" name="inquiryMessage"
                   placeholder="Filling machine model, estimated volume, or custom colors..." rows="2"></textarea>
               </div>
