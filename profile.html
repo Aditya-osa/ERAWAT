@@ -250,14 +250,33 @@
       color: #1e293b;
     }
 
-    @media (max-width: 991px) {
-      .exp-split,
+    @media (max-width: 1200px) {
       .phil-layout {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .phil-aside {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 991px) {
+      .exp-split {
         grid-template-columns: 1fr;
       }
 
       .phil-capsules {
         margin-left: 0;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .phil-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .phil-card__title {
+        white-space: normal;
       }
     }
 
