@@ -521,17 +521,43 @@
       margin: 1.25rem auto 0;
     }
 
-    #inquiryForm .field-line__label {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+    #inquiryForm .field-input-wrap {
+      position: relative;
+      display: block;
+      width: 100%;
     }
 
-    #inquiryForm .field-label-icon {
-      width: 15px;
-      height: 15px;
-      flex-shrink: 0;
+    #inquiryForm .field-input-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
       color: #1C552C !important;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    #inquiryForm .field-input-wrap--textarea .field-input-icon {
+      top: 13px;
+      transform: none;
+    }
+
+    #inquiryForm .field-input-wrap .field-line__input {
+      padding-left: 38px !important;
+    }
+
+    #inquiryForm .interest-minimal__group {
+      background: #eef6ea;
+      border: 1px solid #d5e8cb;
+      border-radius: 10px;
+      padding: 10px 14px;
+    }
+
+    #inquiryForm .interest-minimal__title {
+      color: #1C552C;
+      font-weight: 700;
     }
 
     .section-lead,
@@ -1744,7 +1770,7 @@
       border-radius: 16px !important;
       background: #ffffff !important;
       border: 1px solid #e2e8f0 !important;
-      box-shadow: none !important;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.09) !important;
       min-height: clamp(230px, 28vh, 268px) !important;
       height: auto !important;
       max-height: none !important;
@@ -1753,7 +1779,7 @@
       transform-style: preserve-3d;
       backface-visibility: hidden;
       will-change: transform, opacity;
-      transition: border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .ew-card.mfg-card::after {
@@ -1836,7 +1862,7 @@
     .mfg-card--orange:hover,
     .mfg-card--orange.is-spot {
       border-color: rgba(28, 85, 44, 0.28) !important;
-      box-shadow: none !important;
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.14) !important;
       background: #ffffff !important;
     }
 
@@ -2049,7 +2075,7 @@
        -------------------------------------------------------------------------- */
     .ww {
       position: relative;
-      height: 260vh;
+      height: 205vh;
       background: #ffffff;
       color: #000000;
       border-block-start: 1px solid #e2e8f0;
@@ -2065,12 +2091,12 @@
       position: sticky;
       top: var(--header-actual-h, 110px);
       height: calc(100vh - var(--header-actual-h, 110px));
-      min-height: 540px;
+      min-height: 500px;
       overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: clamp(20px, 3vh, 40px) 0;
+      padding: clamp(12px, 1.5vh, 24px) 0;
       contain: layout paint;
     }
 
@@ -2082,8 +2108,8 @@
     .ww-in {
       width: 100%;
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-      gap: clamp(1.5rem, 3vw, 3.25rem);
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+      gap: clamp(1rem, 1.8vw, 2rem);
       align-items: center;
     }
 
@@ -2197,7 +2223,7 @@
     .ww-grid {
       position: relative;
       width: 100%;
-      padding: 12px 26px;
+      padding: 8px 14px 8px 0;
       perspective: 1400px;
     }
 
@@ -4658,16 +4684,22 @@ font-size: clamp(17px, 1.0625vw, 17px);
               <!-- Row 1: Name* & Company Name* -->
               <div class="form-grid-row--2">
                 <div class="field-line">
-                  <label class="field-line__label" for="fullName"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Name<span class="required-star">*</span></label>
-                  <input class="field-line__input" type="text" id="fullName" name="fullName"
-                    placeholder="e.g. Rajesh Sharma" autocomplete="name" required>
+                  <label class="field-line__label" for="fullName">Name<span class="required-star">*</span></label>
+                  <span class="field-input-wrap">
+                    <svg class="field-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    <input class="field-line__input" type="text" id="fullName" name="fullName"
+                      placeholder="e.g. Rajesh Sharma" autocomplete="name" required>
+                  </span>
                   <span class="field__error" id="fullNameError" aria-live="polite"></span>
                 </div>
 
                 <div class="field-line">
-                  <label class="field-line__label" for="companyName"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4M10 18h4"/></svg>Company Name<span class="required-star">*</span></label>
-                  <input class="field-line__input" type="text" id="companyName" name="companyName"
-                    placeholder="e.g. Medilife Formulations" autocomplete="organization" required>
+                  <label class="field-line__label" for="companyName">Company Name<span class="required-star">*</span></label>
+                  <span class="field-input-wrap">
+                    <svg class="field-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4M10 18h4"/></svg>
+                    <input class="field-line__input" type="text" id="companyName" name="companyName"
+                      placeholder="e.g. Medilife Formulations" autocomplete="organization" required>
+                  </span>
                   <span class="field__error" id="companyNameError" aria-live="polite"></span>
                 </div>
               </div>
@@ -4675,16 +4707,22 @@ font-size: clamp(17px, 1.0625vw, 17px);
               <!-- Row 2: Official Email* & 10 Digit Contact Number* -->
               <div class="form-grid-row--2">
                 <div class="field-line">
-                  <label class="field-line__label" for="workEmail"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Official Email Id<span class="required-star">*</span></label>
-                  <input class="field-line__input" type="email" id="workEmail" name="workEmail"
-                    placeholder="e.g. name@company.com" autocomplete="email" required>
+                  <label class="field-line__label" for="workEmail">Official Email Id<span class="required-star">*</span></label>
+                  <span class="field-input-wrap">
+                    <svg class="field-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    <input class="field-line__input" type="email" id="workEmail" name="workEmail"
+                      placeholder="e.g. name@company.com" autocomplete="email" required>
+                  </span>
                   <span class="field__error" id="workEmailError" aria-live="polite"></span>
                 </div>
 
                 <div class="field-line">
-                  <label class="field-line__label" for="phoneNumber"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>10 Digit Contact Number<span class="required-star">*</span></label>
-                  <input class="field-line__input" type="tel" id="phoneNumber" name="phoneNumber"
-                    placeholder="e.g. 9876543210" autocomplete="tel" required>
+                  <label class="field-line__label" for="phoneNumber">10 Digit Contact Number<span class="required-star">*</span></label>
+                  <span class="field-input-wrap">
+                    <svg class="field-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <input class="field-line__input" type="tel" id="phoneNumber" name="phoneNumber"
+                      placeholder="e.g. 9876543210" autocomplete="tel" required>
+                  </span>
                   <span class="field__error" id="phoneNumberError" aria-live="polite"></span>
                 </div>
               </div>
@@ -4692,21 +4730,30 @@ font-size: clamp(17px, 1.0625vw, 17px);
               <!-- Row 3: Designation* & Location (Country* & City*) -->
               <div class="form-grid-row--2">
                 <div class="field-line">
-                  <label class="field-line__label" for="designation"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Designation<span class="required-star">*</span></label>
-                  <input class="field-line__input" type="text" id="designation" name="designation"
-                    placeholder="e.g. Procurement / Production Manager" required>
+                  <label class="field-line__label" for="designation">Designation<span class="required-star">*</span></label>
+                  <span class="field-input-wrap">
+                    <svg class="field-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    <input class="field-line__input" type="text" id="designation" name="designation"
+                      placeholder="e.g. Procurement / Production Manager" required>
+                  </span>
                   <span class="field__error" id="designationError" aria-live="polite"></span>
                 </div>
 
                 <div class="field-line-row">
                   <div class="field-line">
-                    <label class="field-line__label" for="country"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>Country<span class="required-star">*</span></label>
-                    <input class="field-line__input" type="text" id="country" name="country" placeholder="e.g. India" required>
+                    <label class="field-line__label" for="country">Country<span class="required-star">*</span></label>
+                    <span class="field-input-wrap">
+                      <svg class="field-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                      <input class="field-line__input" type="text" id="country" name="country" placeholder="e.g. India" required>
+                    </span>
                     <span class="field__error" id="countryError" aria-live="polite"></span>
                   </div>
                   <div class="field-line">
-                    <label class="field-line__label" for="city"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>City<span class="required-star">*</span></label>
-                    <input class="field-line__input" type="text" id="city" name="city" placeholder="e.g. Mumbai" required>
+                    <label class="field-line__label" for="city">City<span class="required-star">*</span></label>
+                    <span class="field-input-wrap">
+                      <svg class="field-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                      <input class="field-line__input" type="text" id="city" name="city" placeholder="e.g. Mumbai" required>
+                    </span>
                     <span class="field__error" id="cityError" aria-live="polite"></span>
                   </div>
                 </div>
@@ -4714,7 +4761,7 @@ font-size: clamp(17px, 1.0625vw, 17px);
 
               <!-- Row 4: Interest Area (Capsule Sizes) -->
               <div class="field-line interest-area-line" style="margin-block: 0.25rem 1rem;">
-                <label class="field-line__label"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="5" transform="rotate(35 12 12)"/><line x1="7.8" y1="9.1" x2="16.2" y2="14.9"/></svg>Interest Area<span class="required-star">*</span> <span class="field-line__hint">(Capsule sizes)</span></label>
+                <label class="field-line__label">Interest Area<span class="required-star">*</span> <span class="field-line__hint">(Capsule sizes)</span></label>
                 <div class="interest-minimal">
                   <div class="interest-minimal__group">
                     <span class="interest-minimal__title">Gelatin:</span>
@@ -4748,9 +4795,12 @@ font-size: clamp(17px, 1.0625vw, 17px);
 
               <!-- Row 5: Your Message -->
               <div class="field-line" style="margin-bottom: 1.25rem;">
-                <label class="field-line__label" for="inquiryMessage"><svg class="field-label-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Your message</label>
-                <textarea class="field-line__input field-line__textarea" id="inquiryMessage" name="inquiryMessage"
-                  placeholder="Filling machine model, estimated volume, or custom colors..." rows="2"></textarea>
+                <label class="field-line__label" for="inquiryMessage">Your message</label>
+                <span class="field-input-wrap field-input-wrap--textarea">
+                  <svg class="field-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  <textarea class="field-line__input field-line__textarea" id="inquiryMessage" name="inquiryMessage"
+                    placeholder="Filling machine model, estimated volume, or custom colors..." rows="2"></textarea>
+                </span>
               </div>
 
               <!-- Row 6: reCAPTCHA + Submit Button -->
