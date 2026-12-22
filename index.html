@@ -921,7 +921,7 @@
       right: 0;
       margin: auto;
       text-align: center;
-      top: clamp(20px, 6vh, 64px);
+      top: clamp(12px, 3vh, 32px);
       padding: 0 20px;
       background: none;
       border: none;
@@ -934,7 +934,8 @@
     }
 
     .ez-t.s h2 {
-      margin-bottom: 6px;
+      font-size: clamp(1.8rem, 3.4vw, 3.8rem);
+      margin-bottom: 4px;
     }
 
     .ez-t.s p {
@@ -952,14 +953,13 @@
       position: absolute;
       z-index: 1;
       left: 50%;
-      top: 52%;
-      width: 60vw;
-      height: min(38vh, 340px);
-      margin-top: calc(min(38vh, 340px) / -2);
-      margin-left: -30vw;
-      background: #9e2018;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      border-radius: 8px;
+      top: 0;
+      width: 62vw;
+      height: 320px;
+      margin-left: -31vw;
+      background: radial-gradient(ellipse at 50% 45%, #ffffff 42%, #e6f2ff 82%, #d4e8ff 100%);
+      border: 2px solid #0b5ed7;
+      border-radius: clamp(20px, 2.2vw, 30px);
       opacity: 0;
       will-change: opacity, transform;
     }
@@ -1155,6 +1155,7 @@
       .ez-panel {
         width: 92vw;
         margin-left: -46vw;
+        border-radius: 18px;
       }
 
       .ez-wheel {
@@ -3091,8 +3092,13 @@ font-size: clamp(17px, 1.0625vw, 17px);
           var l3 = cl(q - 2), allIn = qss(l3 * 2.5 - .46), halfH = 9 * Math.tan(18 * Math.PI / 180), fwid = nar ? .8 : .47;
           panel.style.opacity = cl(w[2] * (.75 + .25 * allIn), 0, 1).toFixed(4);
           panel.style.transform = 'translate3d(0,0,0) scaleX(' + qss(l3 * 2.2).toFixed(4) + ')';
-          var base = -.68, asp = W / H, halfW = halfH * asp, spacing = fwid / 7 * 2 * halfW, s0 = Math.min(.5, .62 * spacing);
+          var base = -.68, asp = W / H, halfW = halfH * asp, spacing = fwid / 7 * 2 * halfW, s0 = Math.min(.44, .62 * spacing);
           var lblTopBase = H / 2 * (1 - base / halfH) + 16;
+          var minPanelTop = (texts[2] ? texts[2].offsetTop + texts[2].offsetHeight : 140) + (nar ? 16 : 24);
+          var panelTop = Math.max(minPanelTop, H / 2 * (1 - (base + 3.45 * s0) / halfH) - (nar ? 14 : 20));
+          var panelBot = lblTopBase + (nar ? 38 : 46);
+          panel.style.top = panelTop.toFixed(1) + 'px';
+          panel.style.height = Math.max(170, panelBot - panelTop).toFixed(1) + 'px';
           for (k = 0; k < 8; k++) {
             var fx = -fwid / 2 + fwid * k / 7,
               ek = qss(l3 * 2.5 - k * .06 - .04),
