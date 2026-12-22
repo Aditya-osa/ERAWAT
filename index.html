@@ -1229,91 +1229,8 @@
     }
 
     /* --------------------------------------------------------------------------
-       PAGE LOADER, BUTTON POLISH & REFINED AOS MOTION CURVES (THIS PAGE ONLY)
+       REFINED AOS MOTION CURVES (THIS PAGE ONLY)
        -------------------------------------------------------------------------- */
-    .page-loader {
-      transition:
-        opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-        visibility 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) !important;
-    }
-
-    .page-loader.is-hidden {
-      transform: scale(1.02) !important;
-    }
-
-    /* Inline Erawat Loader Animation (Scoped to index-banner4.html only) */
-    .page-loader__icon .erawat-globe-spin {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: erawatGlobeRotate 3.6s linear infinite;
-    }
-
-    .page-loader__icon .erawat-outer-frame {
-      stroke-dasharray: 760;
-      stroke-dashoffset: 760;
-      animation: erawatDrawFrame 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
-    }
-
-    .page-loader__icon .erawat-bar-1 {
-      transform-box: view-box;
-      transform-origin: 146px 104px;
-      animation: erawatBarSlide 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-    }
-
-    .page-loader__icon .erawat-bar-2 {
-      transform-box: view-box;
-      transform-origin: 108px 142px;
-      animation: erawatBarSlide2 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-    }
-
-    .page-loader__icon .erawat-wordmark {
-      animation: erawatTextReveal 2.4s ease-in-out infinite;
-    }
-
-    @keyframes erawatGlobeRotate {
-      0% { transform: rotate(-25deg); }
-      100% { transform: rotate(335deg); }
-    }
-
-    @keyframes erawatDrawFrame {
-      0% { stroke-dashoffset: 760; opacity: 0.2; }
-      45% { stroke-dashoffset: 0; opacity: 1; }
-      80% { stroke-dashoffset: 0; opacity: 1; }
-      100% { stroke-dashoffset: -760; opacity: 0.2; }
-    }
-
-    @keyframes erawatBarSlide {
-      0%, 15% { opacity: 0; transform: translateX(-18px); }
-      42%, 82% { opacity: 1; transform: translateX(0); }
-      100% { opacity: 0; transform: translateX(14px); }
-    }
-
-    @keyframes erawatBarSlide2 {
-      0%, 24% { opacity: 0; transform: translateX(-18px); }
-      50%, 82% { opacity: 1; transform: translateX(0); }
-      100% { opacity: 0; transform: translateX(14px); }
-    }
-
-    @keyframes erawatTextReveal {
-      0%, 28% { opacity: 0; transform: translateY(4px); }
-      52%, 82% { opacity: 1; transform: translateY(0); }
-      100% { opacity: 0; transform: translateY(-2px); }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .page-loader__icon .erawat-globe-spin,
-      .page-loader__icon .erawat-outer-frame,
-      .page-loader__icon .erawat-bar-1,
-      .page-loader__icon .erawat-bar-2,
-      .page-loader__icon .erawat-wordmark {
-        animation: none;
-        stroke-dashoffset: 0;
-        opacity: 1;
-        transform: none;
-      }
-    }
-
     [data-aos^="fade"][data-aos^="fade"] {
       transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
       transition-duration: 0.85s !important;
@@ -3261,62 +3178,11 @@ font-size: clamp(17px, 1.0625vw, 17px);
 
 <body>
   <!-- ====================================================================
-       PAGE LOADER (ERAWAT ANIMATED SVG — INDEX-BANNER4 COLORS)
+       PAGE LOADER (ERAWAT ANIMATED SVG)
        ==================================================================== -->
   <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading Erawat Pharma Limited">
     <div class="page-loader__content">
-      <svg class="page-loader__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240" role="img" aria-label="Erawat Loading">
-        <defs>
-          <clipPath id="erawatGlobeClip">
-            <circle cx="66" cy="68" r="35.5" />
-          </clipPath>
-        </defs>
-
-        <!-- 1. Top-Left Tilted Wireframe Globe -->
-        <g class="erawat-globe-spin">
-          <circle cx="66" cy="68" r="36" fill="none" stroke="#000000" stroke-width="2.4" />
-          <g clip-path="url(#erawatGlobeClip)" fill="none" stroke="#000000" stroke-width="1.7">
-            <ellipse cx="66" cy="68" rx="12" ry="36" />
-            <ellipse cx="66" cy="68" rx="25" ry="36" />
-            <line x1="66" y1="32" x2="66" y2="104" />
-            <path d="M 30 53 Q 66 61 102 53" />
-            <line x1="30" y1="68" x2="102" y2="68" />
-            <path d="M 30 83 Q 66 75 102 83" />
-          </g>
-        </g>
-
-        <!-- 2. Stylized Geometric 'E' Outer Structure -->
-        <path class="erawat-outer-frame"
-          d="M 272 52 L 160 52 L 56 156 L 56 202 L 272 202"
-          fill="none"
-          stroke="#000000"
-          stroke-width="16"
-          stroke-linejoin="miter"
-          stroke-miterlimit="4" />
-        <!-- Solid Bottom Base Bar housing 'Erawat' -->
-        <rect x="48" y="182" width="224" height="32" fill="#000000" />
-
-        <!-- 3. Upper Inner Horizontal Bar (#202b3f) -->
-        <polygon class="erawat-bar-1"
-          points="154,96 272,96 272,112 138,112"
-          fill="#202b3f" />
-
-        <!-- 4. Lower Inner Horizontal Bar (#772d00) -->
-        <polygon class="erawat-bar-2"
-          points="116,138 272,138 272,154 100,154"
-          fill="#772d00" />
-
-        <!-- 5. 'Erawat' Wordmark inside Bottom Base Bar -->
-        <text class="erawat-wordmark"
-          x="166"
-          y="206"
-          text-anchor="middle"
-          font-family="Rubik, sans-serif"
-          font-size="25"
-          font-weight="600"
-          letter-spacing="2.2"
-          fill="#ffffff">Erawat</text>
-      </svg>
+      <img class="page-loader__icon" src="images/erawat-loader.svg" alt="Erawat Loading" width="300" height="240">
     </div>
   </div>
 
