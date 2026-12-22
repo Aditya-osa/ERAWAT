@@ -6945,7 +6945,7 @@ p {
 
 /* Top Utility Bar & White Header */
 .site-topbar {
-  background: #1C552C !important;
+  background: linear-gradient(50deg, #166801 0%, #089c2f 100%) !important;
 }
 
 .site-topbar__social {
@@ -7554,8 +7554,9 @@ main,
 }
 
 .site-topbar__link {
-  color: #e2e8f0 !important;
-  font-weight: 600 !important;
+  color: #ffffff !important;
+  font-weight: 400 !important;
+  font-size: 17px;
 }
 
 .site-topbar__link--highlight {
