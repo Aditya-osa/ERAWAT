@@ -397,16 +397,16 @@
       background: transparent !important;
       color: #1C552C !important;
       font-family: var(--font-body, "Rubik", sans-serif) !important;
-      font-size: 16px !important;
-      font-weight: 700 !important;
+      font-size: clamp(12px, 1.1vw, 17px) !important;
+      font-weight: 500 !important;
       text-transform: uppercase !important;
       line-height: 1 !important;
-      padding: 0.42rem 0.85rem !important;
-      border-radius: 6px !important;
-      margin-bottom: 0.85rem !important;
+      padding: clamp(0.45rem, 0.7vw, 0.7rem) clamp(0.75rem, 0.9vw, 0.9rem) !important;
+      border-radius: 69px !important;
+      margin-bottom: clamp(1rem, 1.8vw, 1.85rem) !important;
       width: fit-content !important;
       user-select: none !important;
-      border: 1px solid #1C552C !important;
+      border: 1px solid #c0c0c0 !important;
     }
 
     .section-tag--light {
@@ -856,9 +856,9 @@
       pointer-events: none;
       will-change: opacity, transform;
       backface-visibility: hidden;
-      padding: 32px 36px;
-      border-radius: 8px;
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: clamp(22px, 4vw, 57px) clamp(22px, 4vw, 56px);
+      border-radius: clamp(28px, 6vw, 88px);
+      border: none;
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
     }
@@ -886,8 +886,8 @@
     .ez-t.g,
     .ez-t.h,
     .ez-t.f {
-      background: rgba(255, 255, 255, 0.72);
-      border-color: rgba(28, 85, 44, 0.16);
+      background: rgb(255 255 255 / 98%);
+      border-color: transparent;
     }
 
     .ez-t:not(.s) h1,
@@ -901,7 +901,7 @@
 
     .ez-t:not(.s) .section-tag--light {
       color: #1C552C !important;
-      border-color: #1C552C !important;
+      border-color: #c0c0c0 !important;
     }
 
     .ez-t.s {
