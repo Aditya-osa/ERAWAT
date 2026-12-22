@@ -564,12 +564,363 @@
     }
 
     .site-footer {
-      background: #1C552C !important;
+      position: relative;
+      background: linear-gradient(135deg, #0b4420 0%, #135529 52%, #0a3c1c 100%) !important;
+      color: #ffffff;
+      padding: 0 !important;
+      overflow: hidden;
     }
 
     .site-footer .footer__link:hover,
     .site-footer a:hover {
+      color: #ff9c52 !important;
+    }
+
+    .footer__main {
+      position: relative;
+      padding: clamp(3.5rem, 5.5vw, 4.75rem) 0 clamp(6.5rem, 8.5vw, 8.25rem);
+      z-index: 2;
+    }
+
+    .site-footer .footer__top {
+      display: grid !important;
+      grid-template-columns: 1.25fr 2fr !important;
+      gap: clamp(1.5rem, 3vw, 2.75rem) !important;
+      padding-bottom: 0 !important;
+      align-items: start !important;
+    }
+
+    .footer__brand {
+      max-inline-size: none !important;
+      gap: 1rem !important;
+    }
+
+    .footer__brand-head {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer__brand-sep {
+      width: 1px;
+      height: 46px;
+      background: rgba(245, 158, 11, 0.75);
+      flex-shrink: 0;
+    }
+
+    .footer__brand-tag {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-size: 0.92rem;
+      line-height: 1.3;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: #ffffff;
+    }
+
+    .footer__brand-tag span:last-child {
+      font-weight: 500;
+      text-transform: lowercase;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .footer__desc {
+      margin: 0 !important;
+      font-size: 1rem !important;
+      line-height: 1.55 !important;
+      color: rgba(255, 255, 255, 0.88) !important;
+      max-width: 44ch;
+    }
+
+    .footer__badges {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      margin-top: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .footer__badge-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding-right: 0.9rem;
+      border-right: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .footer__badge-item:last-child {
+      border-right: 0;
+      padding-right: 0;
+    }
+
+    .footer__badge-icon {
+      width: 26px;
+      height: 26px;
+      flex: 0 0 26px;
+      color: #e59a1a !important;
+    }
+
+    .footer__badge-icon svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      color: #e59a1a !important;
+    }
+
+    .footer__badge-text {
+      font-size: 0.86rem;
+      line-height: 1.28;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .site-footer .footer__columns--3 {
+      display: grid !important;
+      grid-template-columns: 0.85fr 0.85fr 1.4fr !important;
+      gap: clamp(1rem, 2vw, 1.75rem) !important;
+    }
+
+    .footer__col {
+      border-left: 1px solid rgba(255, 255, 255, 0.16);
+      padding-left: clamp(1rem, 1.8vw, 1.65rem);
+    }
+
+    .footer__heading {
+      position: relative;
+      font-size: 1.28rem !important;
+      font-weight: 700 !important;
       color: #ffffff !important;
+      margin: 0 0 1.15rem !important;
+      padding-bottom: 0.65rem !important;
+    }
+
+    .footer__heading::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 34px;
+      height: 3px;
+      border-radius: 2px;
+      background: #f36f0b;
+    }
+
+    .footer__list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .footer__list .footer__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 1rem !important;
+      color: rgba(255, 255, 255, 0.9) !important;
+      text-decoration: none;
+      padding-block: 2px !important;
+    }
+
+    .footer__list .footer__link::after {
+      content: "\203A";
+      font-size: 1.05rem;
+      line-height: 1;
+      opacity: 0.85;
+      transition: transform 0.2s ease;
+    }
+
+    .footer__list .footer__link:hover::after {
+      transform: translateX(3px);
+    }
+
+    .footer__contact .footer__address {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      font-style: normal;
+    }
+
+    .footer__contact .footer__address-line,
+    .footer__contact .footer__link {
+      display: flex !important;
+      align-items: center !important;
+      gap: 0.65rem !important;
+      font-size: 0.98rem !important;
+      line-height: 1.42 !important;
+      color: rgba(255, 255, 255, 0.92) !important;
+      padding-block: 0 !important;
+      text-decoration: none;
+    }
+
+    .footer__contact .footer__address-line {
+      align-items: flex-start !important;
+    }
+
+    .footer__icon-pill {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 26px;
+    }
+
+    .footer__contact-icon {
+      width: 14px !important;
+      height: 14px !important;
+      margin-top: 0 !important;
+      color: #f36f0b !important;
+    }
+
+    .footer__wave {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      height: clamp(82px, 8.5vw, 118px);
+      display: block;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .footer__capsules {
+      position: absolute;
+      right: clamp(1rem, 4vw, 3.5rem);
+      bottom: 28px;
+      width: clamp(135px, 13vw, 192px);
+      height: auto;
+      pointer-events: none;
+      z-index: 5;
+      filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.18));
+    }
+
+    .footer__bottom-bar {
+      position: relative;
+      z-index: 4;
+      background: #ffffff;
+      color: #1e293b;
+      padding: 12px 0 22px;
+      margin-top: -1px;
+    }
+
+    /* Minimalistic footer reveal & hover transitions */
+    .site-footer .footer__brand,
+    .site-footer .footer__col,
+    .site-footer .footer__capsules {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .site-footer.is-in .footer__brand { opacity: 1; transform: none; transition-delay: 0.04s; }
+    .site-footer.is-in .footer__col:nth-child(1) { opacity: 1; transform: none; transition-delay: 0.12s; }
+    .site-footer.is-in .footer__col:nth-child(2) { opacity: 1; transform: none; transition-delay: 0.2s; }
+    .site-footer.is-in .footer__col:nth-child(3) { opacity: 1; transform: none; transition-delay: 0.28s; }
+    .site-footer.is-in .footer__capsules { opacity: 1; transform: none; transition-delay: 0.34s; }
+
+    .footer__list .footer__link {
+      transition: color 0.2s ease, transform 0.22s ease;
+    }
+
+    .footer__list .footer__link:hover {
+      transform: translateX(4px);
+    }
+
+    .footer__icon-pill {
+      transition: transform 0.22s ease;
+    }
+
+    .footer__contact .footer__link:hover .footer__icon-pill {
+      transform: scale(1.1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .site-footer .footer__brand,
+      .site-footer .footer__col,
+      .site-footer .footer__capsules {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    .footer__bottom {
+      display: flex !important;
+      flex-direction: row !important;
+      justify-content: center !important;
+      align-items: center !important;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem !important;
+      border-top: 0 !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      font-size: 0.96rem !important;
+      color: #1e293b !important;
+    }
+
+    .footer__bottom p {
+      margin: 0 !important;
+      color: #1e293b !important;
+    }
+
+    .footer__bottom-sep {
+      width: 1px;
+      height: 14px;
+      background: #cbd5e1;
+    }
+
+    .footer__bottom a {
+      color: #1C552C !important;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .footer__bottom a:hover {
+      color: #f36f0b !important;
+    }
+
+    @media (max-width: 991px) {
+      .site-footer .footer__top {
+        grid-template-columns: 1fr !important;
+      }
+
+      .site-footer .footer__columns--3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+      }
+
+      .footer__col {
+        border-left: 0;
+        padding-left: 0;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .site-footer .footer__columns--3 {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+      }
+
+      .footer__wave {
+        height: 50px;
+      }
+
+      .footer__capsules {
+        width: 96px;
+        bottom: 48px;
+        right: 12px;
+      }
+
+      .footer__bottom-sep {
+        display: none;
+      }
     }
 
     .btn-anim__text {
@@ -4313,62 +4664,150 @@ font-size: clamp(17px, 1.0625vw, 17px);
 
   <!-- Footer -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
-            <span class="brand__logo-wrap">
-              <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="180" height="48" loading="lazy" decoding="async">
-            </span>
-          </a>
-          <p class="footer__desc">
-            Erawat Pharma Limited, an Erawat Group Company, ranks among the top Capsule manufacturers in the world &amp; second largest in India. Founded in 1997.
-          </p>
-        </div>
-
-        <div class="footer__columns footer__columns--3">
-          <div>
-            <h2 class="footer__heading">Quick links</h2>
-            <ul class="footer__list">
-              <li><a class="footer__link" href="profile.html">About</a></li>
-              <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
-              <li><a class="footer__link" href="certification.html">Certification</a></li>
-              <li><a class="footer__link" href="epl-products.html">Products</a></li>
-              <li><a class="footer__link" href="contact.html">Contact</a></li>
-              <li><a class="footer__link" href="careers.html">Careers</a></li>
-              <li><a class="footer__link" href="#" data-open-modal="modalSendInquiry">Send Inquiry</a></li>
-            </ul>
+    <div class="footer__main">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <div class="footer__brand-head">
+              <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
+                <span class="brand__logo-wrap">
+                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
+                </span>
+              </a>
+              <span class="footer__brand-sep" aria-hidden="true"></span>
+              <div class="footer__brand-tag">
+                <span>HARD CAPSULES</span>
+                <span>HPMC/VEG &amp; GELATINE</span>
+                <span>www.erawat.com</span>
+              </div>
+            </div>
+            <p class="footer__desc">
+              Erawat Pharma Limited, an Erawat Group Company, ranks among the top Capsule manufacturers in the world &amp; second largest in India. Founded in 1997.
+            </p>
+            <div class="footer__badges" aria-label="Company highlights">
+              <div class="footer__badge-item">
+                <span class="footer__badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 2.1 3.1-.3 1 3 2.7 1.6-.8 3.1.8 3.1-2.7 1.6-1 3-3.1-.3L12 22l-2.4-2.1-3.1.3-1-3-2.7-1.6.8-3.1-.8-3.1 2.7-1.6 1-3 3.1.3L12 2z"/><path d="M9 12l2 2 4-4"/></svg>
+                </span>
+                <span class="footer__badge-text">Since<br>1997</span>
+              </div>
+              <div class="footer__badge-item">
+                <span class="footer__badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="5" transform="rotate(35 12 12)"/><line x1="7.8" y1="9.1" x2="16.2" y2="14.9"/></svg>
+                </span>
+                <span class="footer__badge-text">Gelatin &amp;<br>HPMC Capsules</span>
+              </div>
+              <div class="footer__badge-item">
+                <span class="footer__badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 13C12 8.5 8 5 4 5c0 4 3 8 8 8z"/><path d="M12 11c0-4.5 4-8 8-8 0 4-3 8-8 8z"/></svg>
+                </span>
+                <span class="footer__badge-text">Vegetarian<br>Formulations</span>
+              </div>
+            </div>
           </div>
 
-          <div>
-            <h2 class="footer__heading">Company</h2>
-            <ul class="footer__list">
-              <li><a class="footer__link" href="profile.html">About</a></li>
-              <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
-              <li><a class="footer__link" href="why-us.html">Why Choose Us</a></li>
-              <li><a class="footer__link" href="request-sample.html">Request Sample</a></li>
-              <li><a class="footer__link" href="careers.html">Careers</a></li>
-            </ul>
-          </div>
+          <div class="footer__columns footer__columns--3">
+            <div class="footer__col">
+              <h2 class="footer__heading">Quick Links</h2>
+              <ul class="footer__list">
+                <li><a class="footer__link" href="profile.html">About</a></li>
+                <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
+                <li><a class="footer__link" href="certification.html">Certification</a></li>
+                <li><a class="footer__link" href="epl-products.html">Products</a></li>
+                <li><a class="footer__link" href="contact.html">Contact</a></li>
+                <li><a class="footer__link" href="careers.html">Careers</a></li>
+                <li><a class="footer__link" href="#" data-open-modal="modalSendInquiry">Send Inquiry</a></li>
+              </ul>
+            </div>
 
-          <div class="footer__contact">
-            <h2 class="footer__heading">Contact Details</h2>
-            <address class="footer__address">
-              <span class="footer__address-line"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span></span>
-              <a class="footer__link" href="tel:+917316659100"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>+91 731 6659100</span></a>
-              <a class="footer__link" href="mailto:info@erawatgroup.com"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>info@erawatgroup.com</span></a>
-              <a class="footer__link" href="mailto:marketing@erawatgroup.com"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>marketing@erawatgroup.com</span></a>
-            </address>
+            <div class="footer__col">
+              <h2 class="footer__heading">Company</h2>
+              <ul class="footer__list">
+                <li><a class="footer__link" href="profile.html">About</a></li>
+                <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
+                <li><a class="footer__link" href="why-us.html">Why Choose Us</a></li>
+                <li><a class="footer__link" href="request-sample.html">Request Sample</a></li>
+                <li><a class="footer__link" href="careers.html">Careers</a></li>
+              </ul>
+            </div>
+
+            <div class="footer__col footer__contact">
+              <h2 class="footer__heading">Contact Details</h2>
+              <address class="footer__address">
+                <span class="footer__address-line">
+                  <span class="footer__icon-pill" aria-hidden="true"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                  <span>12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore &ndash; 452016, Madhya Pradesh, India</span>
+                </span>
+                <a class="footer__link" href="tel:+917316659100">
+                  <span class="footer__icon-pill" aria-hidden="true"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+                  <span>+91 731 6659100</span>
+                </a>
+                <a class="footer__link" href="mailto:info@erawatgroup.com">
+                  <span class="footer__icon-pill" aria-hidden="true"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+                  <span>info@erawatgroup.com</span>
+                </a>
+                <a class="footer__link" href="mailto:marketing@erawatgroup.com">
+                  <span class="footer__icon-pill" aria-hidden="true"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+                  <span>marketing@erawatgroup.com</span>
+                </a>
+              </address>
+            </div>
           </div>
         </div>
       </div>
 
-      <div class="footer__bottom">
-        <p>Copyright &copy; 2026 Erawat Pharma Limited. All Rights Reserved | <a class="footer__link" href="sitemap.html">SiteMap</a></p>
-        <p>Created and developed by <a href="https://www.10dumbs.com/" target="_blank" rel="noopener noreferrer">10dumbs</a></p>
+      <svg class="footer__wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,45 C420,92 1080,68 1440,0 L1440,90 L0,90 Z" fill="#f36f0b"/>
+        <path d="M0,56 C440,96 1100,78 1440,22 L1440,90 L0,90 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+
+    <svg class="footer__capsules" viewBox="0 0 220 120" fill="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="fcGreen" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#35b557"/>
+          <stop offset="55%" stop-color="#0f6b2f"/>
+          <stop offset="100%" stop-color="#073d19"/>
+        </linearGradient>
+        <linearGradient id="fcWhite" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="65%" stop-color="#e5ebe6"/>
+          <stop offset="100%" stop-color="#b8c4bc"/>
+        </linearGradient>
+      </defs>
+      <g transform="translate(88 4) rotate(36)">
+        <rect x="0" y="0" width="60" height="44" rx="22" fill="url(#fcGreen)"/>
+        <rect x="44" y="2" width="56" height="40" rx="20" fill="url(#fcWhite)"/>
+        <rect x="8" y="7" width="38" height="7" rx="3.5" fill="#ffffff" opacity="0.32"/>
+      </g>
+      <g transform="translate(12 44)">
+        <rect x="0" y="0" width="64" height="46" rx="23" fill="url(#fcGreen)"/>
+        <rect x="46" y="2" width="62" height="42" rx="21" fill="url(#fcWhite)"/>
+        <rect x="10" y="8" width="42" height="7" rx="3.5" fill="#ffffff" opacity="0.35"/>
+      </g>
+    </svg>
+
+    <div class="footer__bottom-bar">
+      <div class="container">
+        <div class="footer__bottom">
+          <p>Copyright &copy; 2026 Erawat Pharma Limited. All Rights Reserved</p>
+          <span class="footer__bottom-sep" aria-hidden="true"></span>
+          <p>Created and developed by <a href="https://www.10dumbs.com/" target="_blank" rel="noopener noreferrer">10dumbs</a></p>
+        </div>
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var ft = document.querySelector('.site-footer');
+      if (!ft) return;
+      if (!('IntersectionObserver' in window)) { ft.classList.add('is-in'); return; }
+      var io = new IntersectionObserver(function (en) {
+        if (en[0].isIntersecting) { ft.classList.add('is-in'); io.disconnect(); }
+      }, { threshold: 0.12 });
+      io.observe(ft);
+    })();
+  </script>
 
 
   <!-- ====================================================================

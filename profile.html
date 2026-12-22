@@ -47,6 +47,254 @@
     .about-narrative__text p:last-child {
       margin-bottom: 0 !important;
     }
+
+    /* Shared Eyebrow Pill + Orange Line */
+    .ew-pill-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+
+    .ew-pill-eyebrow__pill {
+      display: inline-block;
+      padding: 5px 16px;
+      border: 1.5px solid #67b922;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #1C552C;
+      background: #ffffff;
+    }
+
+    .ew-pill-eyebrow__line {
+      width: 56px;
+      height: 2.5px;
+      border-radius: 2px;
+      background: #f36f0b;
+    }
+
+    .accent-orange {
+      color: #f36f0b !important;
+      -webkit-text-fill-color: #f36f0b !important;
+    }
+
+    /* Image 1: Who are We and What's our Experience */
+    .exp-split {
+      display: grid;
+      grid-template-columns: 0.92fr 1.18fr;
+      gap: clamp(2rem, 4vw, 3.75rem);
+      align-items: center;
+    }
+
+    .exp-media-wrap {
+      position: relative;
+      padding: 12px 18px 14px 14px;
+    }
+
+    .exp-media-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 0 26px 0 0;
+      border-radius: 28px;
+      background: linear-gradient(155deg, #a7df6c 0%, #67b922 100%);
+      transform: skewX(-6deg);
+      z-index: 0;
+    }
+
+    .exp-media-frame {
+      position: relative;
+      z-index: 1;
+      border-radius: 24px;
+      border: 6px solid #ffffff;
+      overflow: hidden;
+      transform: skewX(-6deg);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+      aspect-ratio: 4 / 3;
+    }
+
+    .exp-media-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transform: skewX(6deg) scale(1.12);
+    }
+
+    .exp-stats {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin: 1.35rem 0 1.4rem;
+    }
+
+    .exp-stat {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding-right: 1.5rem;
+      border-right: 1px solid #cbd5e1;
+    }
+
+    .exp-stat:last-child {
+      border-right: 0;
+      padding-right: 0;
+    }
+
+    .exp-stat__icon {
+      width: 52px;
+      height: 52px;
+      flex: 0 0 52px;
+      color: #67b922 !important;
+    }
+
+    .exp-stat__icon svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      color: #67b922 !important;
+    }
+
+    .exp-stat__title {
+      display: block;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #1C552C;
+      line-height: 1.2;
+    }
+
+    .exp-stat__sub {
+      display: block;
+      font-size: 0.94rem;
+      color: #334155;
+      line-height: 1.25;
+    }
+
+    /* Image 2: Guiding Philosophy & Quality Policy */
+    .phil-section {
+      position: relative;
+      background: radial-gradient(circle at 92% 18%, rgba(187, 232, 148, 0.25) 0%, transparent 40%),
+                  radial-gradient(circle at 8% 88%, rgba(187, 232, 148, 0.22) 0%, transparent 38%);
+    }
+
+    .phil-layout {
+      display: grid;
+      grid-template-columns: 0.62fr 1fr 1fr;
+      gap: clamp(1rem, 1.6vw, 1.4rem);
+      align-items: center;
+    }
+
+    .phil-aside__heading {
+      line-height: 1.15 !important;
+      margin: 0 0 1.25rem !important;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
+    }
+
+    .phil-capsules {
+      width: 130px;
+      height: auto;
+      display: block;
+      margin-left: 1.5rem;
+      filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.14));
+    }
+
+    .phil-card {
+      position: relative;
+      background: #ffffff;
+      border-radius: 18px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 8px 26px rgba(15, 23, 42, 0.06);
+      padding: 1.5rem 1.25rem 1.85rem;
+      overflow: hidden;
+      height: 100%;
+    }
+
+    .phil-card::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 48px;
+      height: 48px;
+      background: #67b922;
+      border-top-left-radius: 100%;
+      pointer-events: none;
+    }
+
+    .phil-card__head {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+    }
+
+    .phil-card__icon-box {
+      width: 54px;
+      height: 54px;
+      border-radius: 12px;
+      background: #eef6ea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 54px;
+      color: #1C552C !important;
+    }
+
+    .phil-card__icon-box svg {
+      width: 32px;
+      height: 32px;
+      color: #1C552C !important;
+    }
+
+    .phil-card__sep {
+      width: 2px;
+      height: 40px;
+      background: #f36f0b;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .phil-card__title {
+      margin: 0 0 2px;
+      font-weight: 700;
+      color: #1C552C !important;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .phil-card__sub {
+      display: block;
+      color: #334155;
+      line-height: 1.25;
+    }
+
+    .phil-card__text {
+      margin: 0;
+      line-height: 1.55;
+      color: #1e293b;
+    }
+
+    @media (max-width: 991px) {
+      .exp-split,
+      .phil-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .phil-capsules {
+        margin-left: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .exp-stat {
+        border-right: 0;
+        padding-right: 0;
+      }
+    }
   </style>
 </head>
 <body>
@@ -263,44 +511,59 @@
           </div>
         </div>
 
-        <!-- 3. Stat Strip -->
-        <div class="stat-strip" data-aos="fade-up">
-          <div class="stat-strip__item">
-            <span class="stat-strip__num">#2</span>
-            <span class="stat-strip__label">Largest Capsule Manufacturer in India</span>
-          </div>
-          <div class="stat-strip__item">
-            <span class="stat-strip__num">1997</span>
-            <span class="stat-strip__label">Year Founded</span>
-          </div>
-          <div class="stat-strip__item">
-            <span class="stat-strip__num">20 Yrs</span>
-            <span class="stat-strip__label">Hard Capsule Experience</span>
-          </div>
-          <div class="stat-strip__item">
-            <span class="stat-strip__num">30 Yrs</span>
-            <span class="stat-strip__label">Total Group Experience</span>
-          </div>
-        </div>
-
         <!-- 3c. Detailed Company Story, Philosophy & Quality Policy -->
         <div class="about-narrative" data-aos="fade-up" data-aos-delay="150">
           <div class="about-narrative__item">
-            <div class="experience-split">
-              <div class="experience-split__media">
-                <img src="images/experience-capsules.jpg" alt="Empty hard gelatin and HPMC capsules in multiple colors" loading="lazy" width="540" height="405">
+            <div class="exp-split">
+              <div class="exp-media-wrap">
+                <div class="exp-media-frame">
+                  <img src="images/experience-capsules.jpg" alt="Empty hard gelatin and HPMC capsules in multiple colors" loading="lazy" width="540" height="405">
+                </div>
               </div>
               <div class="experience-split__content">
-                <h2 class="about-narrative__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Who are We and What's our Experience</h2>
+                <h2 class="about-narrative__heading" style="color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;">Who are We and What's our <span class="accent-orange">Experience</span></h2>
                 <div class="about-narrative__text">
                   <p>
-                    Erawat Pharma Limited, an Erawat Group Company, ranks among the <strong>top Capsule manufacturers</strong> in the world &amp; second largest in India.
+                    Erawat Pharma Limited, an Erawat Group Company, ranks among the <strong style="color: #1C552C;">top Capsule manufacturers</strong> in the world &amp; second largest in India.
+                  </p>
+                </div>
+
+                <div class="exp-stats" aria-label="Experience highlights">
+                  <div class="exp-stat">
+                    <span class="exp-stat__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>
+                    </span>
+                    <div>
+                      <span class="exp-stat__title">Since</span>
+                      <span class="exp-stat__title">1997</span>
+                    </div>
+                  </div>
+                  <div class="exp-stat">
+                    <span class="exp-stat__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 12 12 17 22 12"/><polyline points="2 17 12 22 22 17"/></svg>
+                    </span>
+                    <div>
+                      <span class="exp-stat__title">20+ Years</span>
+                      <span class="exp-stat__sub">in Hard Capsules</span>
+                    </div>
+                  </div>
+                  <div class="exp-stat">
+                    <span class="exp-stat__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </span>
+                    <div>
+                      <span class="exp-stat__title">30+ Years</span>
+                      <span class="exp-stat__sub">Total Group Experience</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="about-narrative__text">
+                  <p>
+                    Founded in 1997, we have a very rich experience of 20 years in manufacturing of hard capsules; and a 30 years of total group experience in the capsules manufacturing technologies. Our high technical competence and strong <strong style="color: #1C552C;">R&amp;D</strong> support have enabled us to achieve excellence in the manufacturing of Gelatin Capsules, and we have also developed the capability to manufacture <strong style="color: #1C552C;">HPMC Capsules</strong> or the <strong style="color: #1C552C;">Vegetarian Capsules</strong>.
                   </p>
                   <p>
-                    Founded in 1997, we have a very rich experience of 20 years in manufacturing of hard capsules; and a 30 years of total group experience in the capsules manufacturing technologies. Because of our high technical competence and very strong R &amp; D support, besides having achieved excellence in the manufacturing of Gelatin Capsules, we have also developed capability of manufacturing HPMC Capsules or the Vegetarian Capsules.
-                  </p>
-                  <p>
-                    As is known well, manufacturing of <strong>HPMC Capsules</strong> is a very special capability, which only a very few Companies worldwide have been able to achieve and Erawat Pharma is one of them. With our strong R &amp; D capability &amp; with our very high emphasis on process controls and through our strong engineering back up, we have been able to successfully develop Capsules best suited for running on the high speed Capsule filling machines. With our excellence in quality and consistency in deliveries, we can easily boast of supplying Capsules to most of the top ranking Companies within India and to a wide range of customers Internationally, including European &amp; US Customers.
+                    Our strong R&amp;D capability, stringent process controls and robust engineering backup have helped us develop capsules best suited for high-speed capsule filling machines. With our excellence in quality and consistency in deliveries, we supply capsules to top-ranking companies in India and a wide range of international customers, including European &amp; US customers.
                   </p>
                 </div>
               </div>
@@ -335,32 +598,70 @@
     </section>
 
     <!-- 6. Guiding Philosophy & Quality Policy -->
-    <section class="section">
+    <section class="section phil-section">
       <div class="container">
-        <div class="about-narrative__item philosophy-section-split" data-aos="fade-up" data-aos-delay="100">
-          <div class="philosophy-aside">
+        <div class="phil-layout" data-aos="fade-up" data-aos-delay="100">
+          <div class="phil-aside">
             <span class="philosophy-eyebrow">Standards &amp; GMP</span>
-            <h2 class="about-narrative__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Our Guiding Philosophy and Quality Policy</h2>
+            <h2 class="about-narrative__heading phil-aside__heading">Our Guiding Philosophy &amp; <span class="accent-orange">Quality Policy</span></h2>
+            <svg class="phil-capsules" viewBox="0 0 180 100" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="pgGreen" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#35b557"/>
+                  <stop offset="55%" stop-color="#0f6b2f"/>
+                  <stop offset="100%" stop-color="#073d19"/>
+                </linearGradient>
+                <linearGradient id="pgWhite" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#ffffff"/>
+                  <stop offset="65%" stop-color="#e5ebe6"/>
+                  <stop offset="100%" stop-color="#b8c4bc"/>
+                </linearGradient>
+              </defs>
+              <path d="M90 54 Q138 50 172 34 Q142 56 96 62 Z" fill="#67b922"/>
+              <g transform="translate(88 4) rotate(36)">
+                <rect x="0" y="0" width="48" height="36" rx="18" fill="url(#pgGreen)"/>
+                <rect x="35" y="1.5" width="44" height="33" rx="16.5" fill="url(#pgWhite)"/>
+                <rect x="6" y="6" width="30" height="5" rx="2.5" fill="#ffffff" opacity="0.32"/>
+              </g>
+              <g transform="translate(12 42)">
+                <rect x="0" y="0" width="52" height="38" rx="19" fill="url(#pgGreen)"/>
+                <rect x="37" y="1.5" width="50" height="35" rx="17.5" fill="url(#pgWhite)"/>
+                <rect x="8" y="7" width="34" height="5" rx="2.5" fill="#ffffff" opacity="0.35"/>
+              </g>
+            </svg>
           </div>
-          <div class="philosophy-main">
-            <div class="philosophy-grid">
-              <article class="philosophy-card">
-                <h3 class="philosophy-card__title">Our Guiding Philosophy</h3>
-                <span class="philosophy-card__sub">Building an Ever &ndash; Growing Relationship</span>
-                <p class="philosophy-card__text">
-                  Erawat Pharma strongly believes in &ldquo;Building an Ever &ndash; Growing Relationship&rdquo; with our associates, whether a customer or a supplier or any other stake holder in any form. When it comes to serving our customers, we make it sure to step beyond quality and serve the customers&rsquo; requirements with CONSISTENCY .
-                </p>
-              </article>
 
-              <article class="philosophy-card">
-                <h3 class="philosophy-card__title">Our Group's Quality Policy clearly states that:</h3>
-                <span class="philosophy-card__sub">GMP &amp; Documented Systems</span>
-                <p class="philosophy-card__text">
-                  We are committed to meet the customer and regulatory requirement, in order to ensure total customer satisfaction. We believe in achieving this by collecting and critically working on customer&rsquo;s feedback, continuous improvement in product quality, continuous improvement in productivity and following GMP with active implementation of documented systems and procedures.
-                </p>
-              </article>
+          <article class="phil-card">
+            <div class="phil-card__head">
+              <div class="phil-card__icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M19 5l-7 7"/></svg>
+              </div>
+              <span class="phil-card__sep" aria-hidden="true"></span>
+              <div>
+                <h3 class="phil-card__title">Our Guiding Philosophy</h3>
+                <span class="phil-card__sub">Building an Ever-Growing Relationship</span>
+              </div>
             </div>
-          </div>
+            <p class="phil-card__text">
+              We believe in building long-term relationships with our customers and partners. We go beyond just quality to understand and meet their requirements with consistency and reliability.
+            </p>
+          </article>
+
+          <article class="phil-card">
+            <div class="phil-card__head">
+              <div class="phil-card__icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.1 1.9 2.8-.3.9 2.7 2.4 1.4-.7 2.8.7 2.8-2.4 1.4-.9 2.7-2.8-.3L12 19l-2.1-1.9-2.8.3-.9-2.7-2.4-1.4.7-2.8-.7-2.8 2.4-1.4.9-2.7 2.8.3L12 2z"/><path d="M9 10.5l2 2 4-4"/><path d="M9 17.5V22l3-1.5L15 22v-4.5"/></svg>
+              </div>
+              <span class="phil-card__sep" aria-hidden="true"></span>
+              <div>
+                <h3 class="phil-card__title">Our Group's Quality Policy</h3>
+                <span class="phil-card__sub">GMP &amp; Documented Systems</span>
+              </div>
+            </div>
+            <p class="phil-card__text">
+              We are committed to meeting customer and regulatory requirements, ensuring total customer satisfaction through continuous improvement in product quality, productivity, and compliance with GMP, supported by robust documented systems and procedures.
+            </p>
+          </article>
         </div>
       </div>
     </section>

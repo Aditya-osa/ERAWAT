@@ -62,6 +62,252 @@
         grid-template-columns: 1fr !important;
       }
     }
+
+    /* Image 3: Our Manufacturing Setup */
+    .mfg-setup-split {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: clamp(2rem, 4vw, 3.5rem);
+      align-items: center;
+      padding: clamp(1.5rem, 3vw, 2.75rem) 0;
+    }
+
+    .ew-pill-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
+    .ew-pill-eyebrow__pill {
+      display: inline-block;
+      padding: 5px 16px;
+      border: 1.5px solid #67b922;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #1C552C;
+      background: #ffffff;
+    }
+
+    .ew-pill-eyebrow__line {
+      width: 56px;
+      height: 2.5px;
+      border-radius: 2px;
+      background: #f36f0b;
+    }
+
+    .mfg-setup-heading {
+      line-height: 1.15 !important;
+      margin: 0 0 10px !important;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
+    }
+
+    .mfg-setup-heading span {
+      color: #f36f0b !important;
+      -webkit-text-fill-color: #f36f0b !important;
+    }
+
+    .mfg-setup-lead {
+      line-height: 1.5;
+      color: #1e293b;
+      margin: 0 0 1.25rem;
+    }
+
+    .mfg-setup-stats {
+      display: grid;
+      grid-template-columns: repeat(4, max-content);
+      gap: 0.95rem;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .mfg-setup-stat {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding-right: 0.95rem;
+      border-right: 1px solid #e2e8f0;
+    }
+
+    .mfg-setup-stat:last-child {
+      border-right: 0;
+      padding-right: 0;
+    }
+
+    .mfg-setup-stat__icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background: #eef6ea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 48px;
+      color: #1C552C !important;
+    }
+
+    .mfg-setup-stat__icon svg {
+      width: 28px;
+      height: 28px;
+      color: #1C552C !important;
+    }
+
+    .mfg-setup-stat__label {
+      font-size: 0.8rem;
+      line-height: 1.25;
+      font-weight: 700;
+      color: #1e293b;
+    }
+
+    .mfg-machinery-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
+    .mfg-machinery-tag__pill {
+      display: inline-block;
+      padding: 6px 20px;
+      border-radius: 999px;
+      background: #1C552C;
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .mfg-machinery-list {
+      list-style: none;
+      margin: 0.85rem 0 1.25rem;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .mfg-machinery-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      line-height: 1.45;
+      color: #1e293b;
+    }
+
+    .mfg-machinery-check {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #f36f0b;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 20px;
+      margin-top: 2px;
+      color: #ffffff !important;
+    }
+
+    .mfg-machinery-check svg {
+      width: 12px;
+      height: 12px;
+      color: #ffffff !important;
+    }
+
+    .mfg-machinery-list strong {
+      color: #1C552C;
+    }
+
+    .mfg-setup-callout {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      background: #eef6ea;
+      border-radius: 14px;
+      padding: 0.9rem 1.15rem;
+    }
+
+    .mfg-setup-callout__icon {
+      width: 36px;
+      height: 36px;
+      flex: 0 0 36px;
+      color: #1C552C !important;
+    }
+
+    .mfg-setup-callout__icon svg {
+      width: 100%;
+      height: 100%;
+      color: #1C552C !important;
+    }
+
+    .mfg-setup-callout__sep {
+      width: 2px;
+      height: 34px;
+      background: #f36f0b;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .mfg-setup-callout p {
+      margin: 0;
+      line-height: 1.45;
+      color: #1e293b;
+    }
+
+    .mfg-setup-callout strong {
+      color: #1C552C;
+    }
+
+    .mfg-setup-media {
+      position: relative;
+      padding: 16px 18px 18px 16px;
+    }
+
+    .mfg-setup-media::before {
+      content: "";
+      position: absolute;
+      inset: 4px 0 0 8px;
+      border-radius: 28px;
+      background: linear-gradient(145deg, #a7df6c 0%, #67b922 100%);
+      transform: rotate(3deg) skewX(-2deg);
+      z-index: 0;
+    }
+
+    .mfg-setup-media__frame {
+      position: relative;
+      z-index: 1;
+      border-radius: 24px;
+      border: 6px solid #ffffff;
+      overflow: hidden;
+      box-shadow: 0 14px 32px rgba(15, 23, 42, 0.14);
+      aspect-ratio: 4 / 3;
+    }
+
+    .mfg-setup-media__frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    @media (max-width: 1080px) {
+      .mfg-setup-stats {
+        grid-template-columns: repeat(2, max-content);
+      }
+
+      .mfg-setup-stat {
+        border-right: 0;
+        padding-right: 0;
+      }
+    }
+
+    @media (max-width: 991px) {
+      .mfg-setup-split {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
@@ -246,70 +492,79 @@
     </section>
 
     <!-- 2. Intro + Facility Facts -->
-    <section class="section" style="padding-block: 1rem 1.25rem !important;">
+    <section class="section" style="padding-block: 1.5rem 2.25rem !important;">
       <div class="container">
-        <div class="split-layout">
-           <!-- Manufacturing Setup & Machinery Detailed Information -->
-        <div class="about-narrative" data-aos="fade-up" data-aos-delay="150">
-          <div class="about-narrative__item">
-            <h2 class="about-narrative__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Manufacturing Setup</h2>
-            <div class="about-narrative__text">
-              <p>
-                With fully automated &amp; state of the art manufacturing facility, we are manufacturing more than 6.5 billion capsules in a wide range of sizes &amp; varities.
-              </p>
+        <div class="mfg-setup-split">
+          <div class="mfg-setup-left" data-aos="fade-right">
+            <h2 class="about-narrative__heading mfg-setup-heading">Our Manufacturing <span>Setup</span></h2>
+            <p class="mfg-setup-lead">
+              With a fully automated and state-of-the-art manufacturing facility, we manufacture more than 6.5 billion capsules in a wide range of sizes and varieties.
+            </p>
+
+            <div class="mfg-setup-stats" aria-label="Facility highlights">
+              <div class="mfg-setup-stat">
+                <span class="mfg-setup-stat__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1.02 1.4 1.1.07.01.14.01.21.01H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                </span>
+                <span class="mfg-setup-stat__label">Fully<br>Automated</span>
+              </div>
+              <div class="mfg-setup-stat">
+                <span class="mfg-setup-stat__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="5" transform="rotate(35 12 12)"/><line x1="7.8" y1="9.1" x2="16.2" y2="14.9"/></svg>
+                </span>
+                <span class="mfg-setup-stat__label">6.5+ Billion<br>Capsules</span>
+              </div>
+              <div class="mfg-setup-stat">
+                <span class="mfg-setup-stat__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 12 12 17 22 12"/><polyline points="2 17 12 22 22 17"/></svg>
+                </span>
+                <span class="mfg-setup-stat__label">Multiple<br>Sizes &amp; Varieties</span>
+              </div>
+              <div class="mfg-setup-stat">
+                <span class="mfg-setup-stat__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.1 1.9 2.8-.3.9 2.7 2.4 1.4-.7 2.8.7 2.8-2.4 1.4-.9 2.7-2.8-.3L12 19l-2.1-1.9-2.8.3-.9-2.7-2.4-1.4.7-2.8-.7-2.8 2.4-1.4.9-2.7 2.8.3L12 2z"/><path d="M9 10.5l2 2 4-4"/></svg>
+                </span>
+                <span class="mfg-setup-stat__label">High-Quality<br>&amp; Consistent</span>
+              </div>
+            </div>
+
+            <div class="mfg-machinery-tag">
+              <span class="mfg-machinery-tag__pill">Machinery</span>
+              <span class="ew-pill-eyebrow__line" aria-hidden="true"></span>
+            </div>
+            <p class="mfg-setup-lead" style="margin-bottom: 0.4rem;">
+              Our high-speed capsule manufacturing plants and printing machines are manufactured at the highly sophisticated engineering facility of Erawat Engineering Pvt. Ltd. Key features include:
+            </p>
+            <ul class="mfg-machinery-list">
+              <li>
+                <span class="mfg-machinery-check" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.2l2.3 2.3 4.7-4.8"/></svg></span>
+                <span>Usage of <strong>indigenous and superior technology.</strong></span>
+              </li>
+              <li>
+                <span class="mfg-machinery-check" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.2l2.3 2.3 4.7-4.8"/></svg></span>
+                <span><strong>Pneumatic drives,</strong> programmable logic controls, and dedicated drives.</span>
+              </li>
+              <li>
+                <span class="mfg-machinery-check" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.2l2.3 2.3 4.7-4.8"/></svg></span>
+                <span><strong>Linear Motion Bearing</strong> for superior product quality, matching international standards.</span>
+              </li>
+            </ul>
+
+            <div class="mfg-setup-callout">
+              <span class="mfg-setup-callout__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-4.5 7.8A2 2 0 0 0 7.2 20h9.6a2 2 0 0 0 1.7-3.2L14 9V3"/><path d="M7.5 15h9"/></svg>
+              </span>
+              <span class="mfg-setup-callout__sep" aria-hidden="true"></span>
+              <p>Backed by our strong engineering strength, ongoing <strong>R&amp;D</strong> and continuous improvements, we deliver quality, consistency and a distinct market advantage.</p>
             </div>
           </div>
 
-          <div class="about-narrative__item">
-            <h2 class="about-narrative__heading">Machinery</h2>
-            <div class="about-narrative__text">
-              <p>
-                Our Highspeed <strong>capsule manufacturing</strong> plants and the printing machines are manufactured at highly Sophisticated Engineering facility of the group, Erawat Engineering Pvt. Ltd. Some of the distinct features of our capsule manufacturing plant are:-
-              </p>
-              <ul class="about-narrative__list">
-                <li>
-                  <svg class="about-narrative__list-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
-                  </svg>
-                  <span>Usage of indigenous and superior technology.</span>
-                </li>
-                <li>
-                  <svg class="about-narrative__list-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
-                  </svg>
-                  <span>Possesses pneumatic drives, Programmable logic controls, dedicated drives.</span>
-                </li>
-                <li>
-                  <svg class="about-narrative__list-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
-                  </svg>
-                  <span>Linear Motion Bearing that makes the product superior and matching the International Standard. Due to this Engineering strength next door, we have an on going R&amp;D and continuous improvements in our plants and process, which gives us a unique position in the market for providing quality and consistency.</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        
-          <!-- <div class="about-narrative__item">
-            <h2 class="about-narrative__heading">Product Packaging</h2>
-            <div class="packaging-showcase">
-              <div class="packaging-card">
-                <img src="images/packaging-box1.png" alt="Erawat Pharma Limited Corrugated Export Packaging Carton - Front" loading="lazy" width="280" height="372">
-              </div>
-              <div class="packaging-card">
-                <img src="images/packaging-box2.png" alt="Erawat Pharma Limited Corrugated Export Packaging Carton - Side" loading="lazy" width="280" height="372">
-              </div>
-            </div>
-          </div> -->
-        </div>
-          <div class="split-layout__media" data-aos="fade-left" data-aos-delay="150">
-            <div class="ph" data-ratio="4:3">
+          <div class="mfg-setup-media" data-aos="fade-left" data-aos-delay="150">
+            <div class="mfg-setup-media__frame">
               <img src="images/mansetup-new.jpg" alt="Cleanroom automated capsule production line">
-              <!-- <span class="ph__tag">Automated cleanroom, 4:3</span> -->
             </div>
           </div>
         </div>
-
-     
       </div>
     </section>
 
