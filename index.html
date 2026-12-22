@@ -693,7 +693,7 @@
 
     .site-footer {
       position: relative;
-      background: linear-gradient(135deg, #0b4420 0%, #135529 52%, #0a3c1c 100%) !important;
+      background: #06421d url('images/footer-bg.jpg') center bottom / 100% 100% no-repeat !important;
       color: #ffffff;
       padding: 0 !important;
       overflow: hidden;
@@ -907,36 +907,12 @@
       color: #f36f0b !important;
     }
 
-    .footer__wave {
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      width: 100%;
-      height: clamp(82px, 8.5vw, 118px);
-      display: block;
-      pointer-events: none;
-      z-index: 3;
-    }
-
-    .footer__capsules {
-      position: absolute;
-      right: clamp(1rem, 4vw, 3.5rem);
-      bottom: 28px;
-      width: clamp(135px, 13vw, 192px);
-      height: auto;
-      pointer-events: none;
-      z-index: 5;
-      filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.18));
-    }
-
     .footer__bottom-bar {
       position: relative;
       z-index: 4;
-      background: #ffffff;
+      background: transparent;
       color: #1e293b;
-      padding: 12px 0 22px;
-      margin-top: -1px;
+      padding: 14px 0 24px;
     }
 
     /* Minimalistic footer reveal & hover transitions */
@@ -1033,20 +1009,31 @@
     }
 
     @media (max-width: 767px) {
+      .site-footer {
+        background: #06421d !important;
+      }
+
+      .footer__main {
+        padding: 2.25rem 0 2rem;
+      }
+
       .site-footer .footer__top,
       .site-footer .footer__columns--3 {
         grid-template-columns: 1fr !important;
         gap: 1.5rem !important;
       }
 
-      .footer__wave {
-        height: 50px;
+      .footer__bottom-bar {
+        background: #ffffff;
+        border-top: 3px solid #f36f0b;
+        padding: 14px 12px 18px;
       }
 
-      .footer__capsules {
-        width: 96px;
-        bottom: 48px;
-        right: 12px;
+      .footer__bottom {
+        flex-direction: column !important;
+        text-align: center !important;
+        gap: 0.35rem !important;
+        font-size: 0.85rem !important;
       }
 
       .footer__bottom-sep {
@@ -1056,7 +1043,7 @@
 
     @media (max-width: 374px) {
       .footer__main {
-        padding: 2.25rem 0 4.75rem;
+        padding: 2rem 0 1.75rem;
       }
 
       .footer__brand-sep {
@@ -1066,6 +1053,16 @@
       .footer__badge-item {
         border-right: 0;
         padding-right: 0;
+      }
+
+      .footer__heading {
+        font-size: 1.12rem !important;
+      }
+
+      .footer__list .footer__link,
+      .footer__contact .footer__address-line,
+      .footer__contact .footer__link {
+        font-size: 0.9rem !important;
       }
     }
 
@@ -5181,37 +5178,7 @@ font-size: clamp(17px, 1.0625vw, 17px);
           </div>
         </div>
       </div>
-
-      <svg class="footer__wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0,45 C420,92 1080,68 1440,0 L1440,90 L0,90 Z" fill="#f36f0b"/>
-        <path d="M0,56 C440,96 1100,78 1440,22 L1440,90 L0,90 Z" fill="#ffffff"/>
-      </svg>
     </div>
-
-    <svg class="footer__capsules" viewBox="0 0 220 120" fill="none" aria-hidden="true">
-      <defs>
-        <linearGradient id="fcGreen" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#35b557"/>
-          <stop offset="55%" stop-color="#0f6b2f"/>
-          <stop offset="100%" stop-color="#073d19"/>
-        </linearGradient>
-        <linearGradient id="fcWhite" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#ffffff"/>
-          <stop offset="65%" stop-color="#e5ebe6"/>
-          <stop offset="100%" stop-color="#b8c4bc"/>
-        </linearGradient>
-      </defs>
-      <g transform="translate(88 4) rotate(36)">
-        <rect x="0" y="0" width="60" height="44" rx="22" fill="url(#fcGreen)"/>
-        <rect x="44" y="2" width="56" height="40" rx="20" fill="url(#fcWhite)"/>
-        <rect x="8" y="7" width="38" height="7" rx="3.5" fill="#ffffff" opacity="0.32"/>
-      </g>
-      <g transform="translate(12 44)">
-        <rect x="0" y="0" width="64" height="46" rx="23" fill="url(#fcGreen)"/>
-        <rect x="46" y="2" width="62" height="42" rx="21" fill="url(#fcWhite)"/>
-        <rect x="10" y="8" width="42" height="7" rx="3.5" fill="#ffffff" opacity="0.35"/>
-      </g>
-    </svg>
 
     <div class="footer__bottom-bar">
       <div class="container">

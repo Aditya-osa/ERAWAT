@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -18,6 +18,137 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/styles.css?v=2.5">
   <link rel="stylesheet" href="css/aos.css">
+  <style>
+    .join-role-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.15rem;
+      align-items: end;
+    }
+
+    .join-role-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .join-role-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: #eef6ea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 44px;
+      color: #1C552C !important;
+    }
+
+    .join-role-icon svg {
+      width: 22px;
+      height: 22px;
+      color: #1C552C !important;
+    }
+
+    .join-role-item .join-field-group {
+      flex: 1 1 auto;
+      min-width: 0;
+      margin: 0 !important;
+    }
+
+    #joinUsForm .join-section-legend {
+      display: block !important;
+      width: 100% !important;
+      background: #e1eed9 !important;
+      border-left: 5px solid #f36f0b !important;
+      border-radius: 6px !important;
+      padding: 7px 14px !important;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
+      font-weight: 700 !important;
+      margin: 0 0 1rem !important;
+    }
+
+    .join-submit-bar {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 1.25rem;
+      align-items: center;
+      background: #f4faf1;
+      border: 1.5px dashed #a7cfa0;
+      border-radius: 12px;
+      padding: 1.15rem 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .join-submit-bar .join-file-upload-wrap {
+      border: 0 !important;
+      background: transparent !important;
+      padding: 0.25rem 0 !important;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .join-submit-bar__upload-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      color: #1C552C;
+      font-size: 1rem;
+    }
+
+    .join-submit-bar__upload-title svg {
+      width: 24px;
+      height: 24px;
+      color: #1C552C !important;
+    }
+
+    .join-submit-bar__actions {
+      border-left: 1px solid #d5e8cb;
+      padding-left: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .join-submit-bar__btn.btn-gradient-pill {
+      background: #b91c1c !important;
+      border-color: #b91c1c !important;
+      color: #ffffff !important;
+      text-transform: uppercase;
+      padding: 0.85rem 2rem !important;
+      width: 100%;
+      max-width: 280px;
+      justify-content: center;
+    }
+
+    .join-submit-bar__btn.btn-gradient-pill:hover {
+      background: #991b1b !important;
+      border-color: #991b1b !important;
+    }
+
+    @media (max-width: 991px) {
+      .join-role-row {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .join-role-row,
+      .join-submit-bar {
+        grid-template-columns: 1fr;
+      }
+
+      .join-submit-bar__actions {
+        border-left: 0;
+        border-top: 1px solid #d5e8cb;
+        padding-left: 0;
+        padding-top: 1rem;
+      }
+    }
+  </style>
 </head>
 <body>
   <!-- ====================================================================
@@ -63,12 +194,10 @@
 
         <div class="site-topbar__right">
           <div class="site-topbar__item">
-            <svg class="site-topbar__icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            <svg class="site-topbar__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
               stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M14 2v4a2 2 0 0 0 2 2h4" />
-              <path d="M4 15V4a2 2 0 0 1 2-2h8.5L20 7.5V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1" />
-              <path d="M2 15h10" />
-              <path d="m9 18 3-3-3-3" />
+              <path d="M9 3h6M10 3v6l-4.5 7.8A2 2 0 0 0 7.2 20h9.6a2 2 0 0 0 1.7-3.2L14 9V3" />
+              <path d="M7.5 15h9" />
             </svg>
             <a href="request-sample.html" class="site-topbar__link site-topbar__link--highlight">Request Sample</a>
           </div>
@@ -133,7 +262,7 @@
               <a class="nav__mobile-social" href="https://www.linkedin.com/company/erawat-pharma-limited" target="_blank" rel="noopener noreferrer"><svg class="nav__mobile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.7a1.64 1.64 0 0 0-1.64 1.64c0 .91.73 1.64 1.64 1.64s1.64-.73 1.64-1.64A1.64 1.64 0 0 0 7.83 6.7Z"/></svg><span>LinkedIn</span></a>
             </div>
           </div>
-          <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
+          <a class="btn-gradient-pill" href="index.html#getStartedSection">
             <span class="btn-anim__text">
               <span class="btn-anim__text-track">
                 <span class="btn-anim__text-item">Send Inquiry</span>
@@ -159,7 +288,7 @@
       </nav>
 
       <div class="header__actions" data-aos="fade-down" data-aos-duration="600" data-aos-delay="200">
-        <a class="btn-gradient-pill" href="#" data-open-modal="modalSendInquiry">
+        <a class="btn-gradient-pill" href="index.html#getStartedSection">
           <span class="btn-anim__text">
             <span class="btn-anim__text-track">
               <span class="btn-anim__text-item">Send Inquiry</span>
@@ -223,11 +352,13 @@
 
         <!-- 3. Current Openings Accordion -->
         <div id="openPositions" class="career-openings-section" data-aos="fade-up">
-          <span class="section-tag"><span class="section-tag__dot"></span>Opportunities</span>
-          <h2 class="section-heading" style="margin-bottom: 0.5rem; color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Current Openings</h2>
-          <p style="color: var(--ink-600); font-size: 0.95rem; margin-bottom: 1.5rem;">
-            Explore our open positions across engineering, quality assurance, chemical formulation, and operations. Click on any role to view detailed responsibilities and qualifications.
-          </p>
+          <div style="text-align: center;">
+            <span class="section-tag" style="margin-inline: auto;"><span class="section-tag__dot"></span>Opportunities</span>
+            <h2 class="section-heading" style="margin-bottom: 0.5rem; color: #1C552C !important; -webkit-text-fill-color: #1C552C !important; text-align: center;">Current <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">Openings</span></h2>
+            <p style="color: var(--ink-600); font-size: 0.95rem; margin: 0 auto 1.5rem; max-width: 62ch; text-align: center;">
+              Explore our open positions across engineering, quality assurance, chemical formulation, and operations. Click on any role to view detailed responsibilities and qualifications.
+            </p>
+          </div>
 
           <div class="career-accordion-wrap" id="careersAccordion">
             <!-- 1. Machine Operator -->
@@ -579,53 +710,68 @@
       <div class="container">
         <div class="join-us-card" id="joinUsCard">
           <div class="join-us-header">
-            <h2 class="join-us-title" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Join Us</h2>
-            <p class="join-us-lead">We are hiring! Erawat Group is always in search of good talent. Reach us &amp; be a part of our team</p>
+            <h2 class="join-us-title" style="color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;">Join <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">Us</span></h2>
+            <p class="join-us-lead" style="max-width: none;">We are hiring! Erawat Group is always in search of good talent.<br>Reach us &amp; be a part of our team.</p>
           </div>
 
           <form id="joinUsForm" novalidate>
             <!-- Top Role Selectors -->
             <div class="join-section-block">
-              <div class="join-form-grid-2">
-                <div class="join-field-group">
-                  <label class="join-label" for="joinFunctionalArea">Select Functional Area<span class="required-star">*</span></label>
-                  <select class="join-select" id="joinFunctionalArea" name="functional_area" required>
-                    <option value="" disabled selected>Select Functional Area</option>
-                    <option value="Production / Machine Operations">Production / Machine Operations</option>
-                    <option value="Quality Control (QC)">Quality Control (QC)</option>
-                    <option value="Chemistry / Gel Room">Chemistry / Gel Room</option>
-                    <option value="Quality Assurance (QA)">Quality Assurance (QA)</option>
-                    <option value="Engineering &amp; Automation">Engineering &amp; Automation</option>
-                    <option value="In-Process &amp; Final QC">In-Process &amp; Final QC</option>
-                    <option value="IT &amp; Systems / ERP">IT &amp; Systems / ERP</option>
-                    <option value="Export &amp; Logistics">Export &amp; Logistics</option>
-                    <option value="Other">Other Functional Area</option>
-                  </select>
+              <div class="join-role-row">
+                <div class="join-role-item">
+                  <span class="join-role-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                  </span>
+                  <div class="join-field-group">
+                    <label class="join-label" for="joinFunctionalArea">Select Functional Area<span class="required-star">*</span></label>
+                    <select class="join-select" id="joinFunctionalArea" name="functional_area" required>
+                      <option value="" disabled selected>Select Functional Area</option>
+                      <option value="Production / Machine Operations">Production / Machine Operations</option>
+                      <option value="Quality Control (QC)">Quality Control (QC)</option>
+                      <option value="Chemistry / Gel Room">Chemistry / Gel Room</option>
+                      <option value="Quality Assurance (QA)">Quality Assurance (QA)</option>
+                      <option value="Engineering &amp; Automation">Engineering &amp; Automation</option>
+                      <option value="In-Process &amp; Final QC">In-Process &amp; Final QC</option>
+                      <option value="IT &amp; Systems / ERP">IT &amp; Systems / ERP</option>
+                      <option value="Export &amp; Logistics">Export &amp; Logistics</option>
+                      <option value="Other">Other Functional Area</option>
+                    </select>
+                  </div>
                 </div>
 
-                <div class="join-field-group">
-                  <label class="join-label" for="joinFunctionalAreaOther">If others, please specify</label>
-                  <input class="join-input" type="text" id="joinFunctionalAreaOther" name="functional_area_other" placeholder="Specify functional area if not listed above">
+                <div class="join-role-item">
+                  <span class="join-role-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </span>
+                  <div class="join-field-group">
+                    <label class="join-label" for="joinLevelApplied">Level Applicable For<span class="required-star">*</span></label>
+                    <select class="join-select" id="joinLevelApplied" name="level_applied" required>
+                      <option value="" disabled selected>Select Level Applied For</option>
+                      <option value="Machine Operator">Machine Operator</option>
+                      <option value="Lab In charge-QC">Lab In charge-QC</option>
+                      <option value="Chemist Gel Room">Chemist Gel Room</option>
+                      <option value="QA Officer">QA Officer</option>
+                      <option value="PLC &amp; Servo Engineer">PLC &amp; Servo Engineer</option>
+                      <option value="IPI/FQC Officer">IPI/FQC Officer</option>
+                      <option value="Data Solutions Developer">Data Solutions Developer</option>
+                      <option value="Jr. Exim Executive">Jr. Exim Executive</option>
+                      <option value="Manager / Team Lead">Manager / Team Lead</option>
+                      <option value="Senior Executive">Senior Executive</option>
+                      <option value="Executive / Officer">Executive / Officer</option>
+                      <option value="Operator / Technician">Operator / Technician</option>
+                    </select>
+                  </div>
                 </div>
-              </div>
 
-              <div class="join-field-group" style="max-width: 480px;">
-                <label class="join-label" for="joinLevelApplied">Level applied for<span class="required-star">*</span></label>
-                <select class="join-select" id="joinLevelApplied" name="level_applied" required>
-                  <option value="" disabled selected>Select Level Applied For</option>
-                  <option value="Machine Operator">Machine Operator</option>
-                  <option value="Lab In charge-QC">Lab In charge-QC</option>
-                  <option value="Chemist Gel Room">Chemist Gel Room</option>
-                  <option value="QA Officer">QA Officer</option>
-                  <option value="PLC &amp; Servo Engineer">PLC &amp; Servo Engineer</option>
-                  <option value="IPI/FQC Officer">IPI/FQC Officer</option>
-                  <option value="Data Solutions Developer">Data Solutions Developer</option>
-                  <option value="Jr. Exim Executive">Jr. Exim Executive</option>
-                  <option value="Manager / Team Lead">Manager / Team Lead</option>
-                  <option value="Senior Executive">Senior Executive</option>
-                  <option value="Executive / Officer">Executive / Officer</option>
-                  <option value="Operator / Technician">Operator / Technician</option>
-                </select>
+                <div class="join-role-item">
+                  <span class="join-role-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  </span>
+                  <div class="join-field-group">
+                    <label class="join-label" for="joinFunctionalAreaOther">If others, please specify</label>
+                    <input class="join-input" type="text" id="joinFunctionalAreaOther" name="functional_area_other" placeholder="Specify functional area / level">
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -900,27 +1046,30 @@
                 <input class="join-input" type="text" id="joinCountriesVisited" name="countries_visited" placeholder="e.g. UAE, Germany, Kenya (or leave blank if none)">
               </div>
 
-              <!-- Resume Upload -->
-              <div class="join-field-group" style="margin-top: 1.5rem;">
-                <label class="join-label">Upload resume<span class="required-star">*</span></label>
-                <label for="joinResumeFile" class="join-file-upload-wrap" style="display: block;">
-                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto 0.5rem; display: block;" aria-hidden="true">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                    <polyline points="17 8 12 3 7 8"/>
-                    <line x1="12" y1="3" x2="12" y2="15"/>
-                  </svg>
-                  <span style="font-weight: 600; color: var(--ink-900); font-size: 0.95rem; display: block;">Click to browse and upload resume</span>
-                  <span style="font-size: 0.8rem; color: var(--ink-500); display: block; margin-top: 0.25rem;">Supported formats: PDF, DOC, DOCX (Max 10MB)</span>
-                  <input class="join-file-input" type="file" id="joinResumeFile" name="resume" accept=".pdf,.doc,.docx" required>
-                </label>
-                <div id="selectedFileName" style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--green-800);"></div>
-              </div>
-            </div>
+              <!-- Resume Upload + Submit Bar -->
+              <div class="join-submit-bar">
+                <div>
+                  <label for="joinResumeFile" class="join-file-upload-wrap" style="display: block;">
+                    <span class="join-submit-bar__upload-title">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/>
+                        <path d="M12 12v9"/>
+                        <path d="m16 16-4-4-4 4"/>
+                      </svg>
+                      <span>Upload Resume<span class="required-star">*</span></span>
+                    </span>
+                    <span style="font-weight: 500; color: var(--ink-700, #334155); font-size: 0.88rem; display: block; margin-top: 0.2rem;">Click to browse and upload your resume</span>
+                    <span style="font-size: 0.78rem; color: var(--ink-500, #64748b); display: block; margin-top: 0.15rem;">Supported formats: PDF, DOC, DOCX (Max 10MB)</span>
+                    <input class="join-file-input" type="file" id="joinResumeFile" name="resume" accept=".pdf,.doc,.docx" required>
+                  </label>
+                  <div id="selectedFileName" style="margin-top: 0.35rem; font-size: 0.85rem; color: var(--green-800); text-align: center;"></div>
+                </div>
 
-            <!-- Submit Button & Status -->
-            <div style="margin-top: 2rem;">
-              <button type="submit" class="btn-gradient-pill" style="padding: 0.85rem 2.5rem; font-size: 1rem; width: 100%; max-width: 320px;"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Submit Application</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Submit Application</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
-              <div class="form-status is-hidden" id="joinUsFormStatus" style="margin-top: 1.25rem;" role="status"></div>
+                <div class="join-submit-bar__actions">
+                  <button type="submit" class="btn-gradient-pill join-submit-bar__btn"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Submit Application</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Submit Application</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
+                </div>
+              </div>
+              <div class="form-status is-hidden" id="joinUsFormStatus" style="margin-top: 1rem;" role="status"></div>
             </div>
           </form>
         </div>
@@ -941,62 +1090,120 @@
 
   <!-- Footer -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
-            <span class="brand__logo-wrap">
-              <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="180" height="48">
-            </span>
-          </a>
-          <p class="footer__desc">
-            Erawat Pharma Limited, an Erawat Group Company, ranks among the top Capsule manufacturers in the world &amp; second largest in India. Founded in 1997.
-          </p>
-        </div>
-
-        <div class="footer__columns footer__columns--3">
-          <div>
-            <h2 class="footer__heading">Quick links</h2>
-            <ul class="footer__list">
-              <li><a class="footer__link" href="profile.html">About</a></li>
-              <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
-              <li><a class="footer__link" href="certification.html">Certification</a></li>
-              <li><a class="footer__link" href="epl-products.html">Products</a></li>
-              <li><a class="footer__link" href="contact.html">Contact</a></li>
-              <li><a class="footer__link" href="careers.html">Careers</a></li>
-              <li><a class="footer__link" href="#" data-open-modal="modalSendInquiry">Send Inquiry</a></li>
-            </ul>
+    <div class="footer__main">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <div class="footer__brand-head">
+              <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
+                <span class="brand__logo-wrap">
+                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
+                </span>
+              </a>
+              <span class="footer__brand-sep" aria-hidden="true"></span>
+              <div class="footer__brand-tag">
+                <span>HARD CAPSULES</span>
+                <span>HPMC/VEG &amp; GELATINE</span>
+                <span>www.erawat.com</span>
+              </div>
+            </div>
+            <p class="footer__desc">
+              Erawat Pharma Limited, an Erawat Group Company, ranks among the top Capsule manufacturers in the world &amp; second largest in India. Founded in 1997.
+            </p>
+            <div class="footer__badges" aria-label="Company highlights">
+              <div class="footer__badge-item">
+                <span class="footer__badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 2.1 3.1-.3 1 3 2.7 1.6-.8 3.1.8 3.1-2.7 1.6-1 3-3.1-.3L12 22l-2.4-2.1-3.1.3-1-3-2.7-1.6.8-3.1-.8-3.1 2.7-1.6 1-3 3.1.3L12 2z"/><path d="M9 12l2 2 4-4"/></svg>
+                </span>
+                <span class="footer__badge-text">Since<br>1997</span>
+              </div>
+              <div class="footer__badge-item">
+                <span class="footer__badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="5" transform="rotate(35 12 12)"/><line x1="7.8" y1="9.1" x2="16.2" y2="14.9"/></svg>
+                </span>
+                <span class="footer__badge-text">Gelatin &amp;<br>HPMC Capsules</span>
+              </div>
+              <div class="footer__badge-item">
+                <span class="footer__badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 13C12 8.5 8 5 4 5c0 4 3 8 8 8z"/><path d="M12 11c0-4.5 4-8 8-8 0 4-3 8-8 8z"/></svg>
+                </span>
+                <span class="footer__badge-text">Vegetarian<br>Formulations</span>
+              </div>
+            </div>
           </div>
 
-          <div>
-            <h2 class="footer__heading">Company</h2>
-            <ul class="footer__list">
-              <li><a class="footer__link" href="profile.html">About</a></li>
-              <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
-              <li><a class="footer__link" href="why-us.html">Why Choose Us</a></li>
-              <li><a class="footer__link" href="request-sample.html">Request Sample</a></li>
-              <li><a class="footer__link" href="careers.html">Careers</a></li>
-            </ul>
-          </div>
+          <div class="footer__columns footer__columns--3">
+            <div class="footer__col">
+              <h2 class="footer__heading">Quick Links</h2>
+              <ul class="footer__list">
+                <li><a class="footer__link" href="profile.html">About</a></li>
+                <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
+                <li><a class="footer__link" href="certification.html">Certification</a></li>
+                <li><a class="footer__link" href="epl-products.html">Products</a></li>
+                <li><a class="footer__link" href="contact.html">Contact</a></li>
+                <li><a class="footer__link" href="careers.html">Careers</a></li>
+                <li><a class="footer__link" href="#" data-open-modal="modalSendInquiry">Send Inquiry</a></li>
+              </ul>
+            </div>
 
-          <div class="footer__contact">
-            <h2 class="footer__heading">Contact Details</h2>
-            <address class="footer__address">
-              <span class="footer__address-line"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore - 452016, Madhya Pradesh, India</span></span>
-              <a class="footer__link" href="tel:+917316659100"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>+91 731 6659100</span></a>
-              <a class="footer__link" href="mailto:info@erawatgroup.com"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>info@erawatgroup.com</span></a>
-              <a class="footer__link" href="mailto:marketing@erawatgroup.com"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>marketing@erawatgroup.com</span></a>
-            </address>
+            <div class="footer__col">
+              <h2 class="footer__heading">Company</h2>
+              <ul class="footer__list">
+                <li><a class="footer__link" href="profile.html">About</a></li>
+                <li><a class="footer__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
+                <li><a class="footer__link" href="why-us.html">Why Choose Us</a></li>
+                <li><a class="footer__link" href="request-sample.html">Request Sample</a></li>
+                <li><a class="footer__link" href="careers.html">Careers</a></li>
+              </ul>
+            </div>
+
+            <div class="footer__col footer__contact">
+              <h2 class="footer__heading">Contact Details</h2>
+              <address class="footer__address">
+                <span class="footer__address-line">
+                  <span class="footer__icon-pill" aria-hidden="true"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                  <span>12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square, Indore &ndash; 452016, Madhya Pradesh, India</span>
+                </span>
+                <a class="footer__link" href="tel:+917316659100">
+                  <span class="footer__icon-pill" aria-hidden="true"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+                  <span>+91 731 6659100</span>
+                </a>
+                <a class="footer__link" href="mailto:info@erawatgroup.com">
+                  <span class="footer__icon-pill" aria-hidden="true"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+                  <span>info@erawatgroup.com</span>
+                </a>
+                <a class="footer__link" href="mailto:marketing@erawatgroup.com">
+                  <span class="footer__icon-pill" aria-hidden="true"><svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+                  <span>marketing@erawatgroup.com</span>
+                </a>
+              </address>
+            </div>
           </div>
         </div>
       </div>
+    </div>
 
-      <div class="footer__bottom">
-        <p>Copyright &copy; 2026 Erawat Pharma Limited. All Rights Reserved | <a class="footer__link" href="sitemap.html">SiteMap</a></p>
-        <p>Created and developed by <a href="https://www.10dumbs.com/" target="_blank" rel="noopener noreferrer">10dumbs</a></p>
+    <div class="footer__bottom-bar">
+      <div class="container">
+        <div class="footer__bottom">
+          <p>Copyright &copy; 2026 Erawat Pharma Limited. All Rights Reserved</p>
+          <span class="footer__bottom-sep" aria-hidden="true"></span>
+          <p>Created and developed by <a href="https://www.10dumbs.com/" target="_blank" rel="noopener noreferrer">10dumbs</a></p>
+        </div>
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var ft = document.querySelector('.site-footer');
+      if (!ft) return;
+      if (!('IntersectionObserver' in window)) { ft.classList.add('is-in'); return; }
+      var io = new IntersectionObserver(function (en) {
+        if (en[0].isIntersecting) { ft.classList.add('is-in'); io.disconnect(); }
+      }, { threshold: 0.12 });
+      io.observe(ft);
+    })();
+  </script>
 
   <!-- Modal P3: Job Apply -->
   <div class="modal-backdrop" id="modalJobApply" role="dialog" aria-modal="true" aria-labelledby="jobModalTitle" aria-hidden="true">
