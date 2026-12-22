@@ -99,10 +99,11 @@
        TOP UTILITY BAR (MATCHING INDEX.HTML)
        -------------------------------------------------------------------------- */
     .site-topbar {
-      background: #1C552C !important;
-      color: #94a3b8;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      font-size: 1rem;
+      background: #0a4620 !important;
+      background-image: linear-gradient(112deg, #09411d 0%, #0d5227 52%, #3b9928 65%, #196b27 76%, #09411d 90%) !important;
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.86rem !important;
       line-height: 1;
       position: relative;
       z-index: 1001;
@@ -110,7 +111,7 @@
 
     .site-topbar__inner {
       margin-inline: auto !important;
-      padding: 14px 0;
+      padding: 8px 0 !important;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -122,19 +123,20 @@
     .site-topbar__right {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 14px;
       flex-shrink: 0;
     }
 
     .site-topbar__item {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
     }
 
     .site-topbar__icon {
-          WIDTH: 20PX;
-      color: #fff;
+      width: 16px;
+      height: 16px;
+      color: #ffffff;
       flex-shrink: 0;
       transition: color 0.2s ease, transform 0.2s ease;
     }
@@ -145,22 +147,22 @@
     }
 
     .site-topbar__muted {
-      color: #fff;
+      color: rgba(255, 255, 255, 0.92);
       font-weight: 500;
     }
 
     .site-topbar__link {
-      color: #e2e8f0;
+      color: #ffffff !important;
       text-decoration: none;
       font-weight: 600;
-      transition: color 0.2s ease;
+      transition: opacity 0.2s ease;
       display: inline-flex;
       align-items: center;
       gap: 5px;
     }
 
     .site-topbar__link:hover {
-      color: #ffffff;
+      opacity: 0.86;
     }
 
     .site-topbar__link--highlight {
@@ -171,8 +173,8 @@
     .site-topbar__divider {
       display: inline-block;
       width: 1px;
-      height: 11px;
-      background: rgba(255, 255, 255, 0.15);
+      height: 14px;
+      background: rgba(255, 255, 255, 0.28);
       flex-shrink: 0;
     }
 
@@ -183,7 +185,8 @@
       color: #ffffff;
       text-decoration: none;
       font-weight: 600;
-      padding: 3px 10px;
+      font-size: 0.82rem;
+      padding: 4px 12px !important;
       border-radius: 9999px;
       background: #0077b5;
       border: 1px solid #0077b5;
@@ -2996,12 +2999,10 @@ font-size: clamp(17px, 1.0625vw, 17px);
 
         <div class="site-topbar__right">
           <div class="site-topbar__item">
-            <svg class="site-topbar__icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            <svg class="site-topbar__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
               stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M14 2v4a2 2 0 0 0 2 2h4" />
-              <path d="M4 15V4a2 2 0 0 1 2-2h8.5L20 7.5V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1" />
-              <path d="M2 15h10" />
-              <path d="m9 18 3-3-3-3" />
+              <path d="M9 3h6M10 3v6l-4.5 7.8A2 2 0 0 0 7.2 20h9.6a2 2 0 0 0 1.7-3.2L14 9V3" />
+              <path d="M7.5 15h9" />
             </svg>
             <a href="request-sample.html" class="site-topbar__link site-topbar__link--highlight">Request Sample</a>
           </div>
