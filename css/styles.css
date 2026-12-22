@@ -6970,7 +6970,10 @@ p {
 }
 
 .site-header .nav__link {
-  color: #1a1e24 !important;
+  color: #000000 !important;
+  font-weight: 400 !important;
+  font-size: clamp(15px, 1.15vw, 21px) !important;
+  letter-spacing: 0px;
 }
 
 .site-header .nav__link::after {
@@ -7089,9 +7092,11 @@ main svg:not([class*="btn"] svg):not(.ez-wheel svg) {
 .btn-editorial-send,
 .site-header .btn-gradient-pill,
 .site-header .nav__mobile-cta .btn-gradient-pill {
-  background: #ff701b !important;
+  background: #bd2920 !important;
   color: #ffffff !important;
-  border-color: #ff701b !important;
+  border-color: #bd2920 !important;
+  font-weight: 500 !important;
+  font-size: clamp(0.88rem, 1vw, 1.1rem) !important;
   letter-spacing: 0.04em;
 }
 
@@ -7100,7 +7105,7 @@ main svg:not([class*="btn"] svg):not(.ez-wheel svg) {
 .btn-editorial-send::before,
 .site-header .btn-gradient-pill::before,
 .site-header .nav__mobile-cta .btn-gradient-pill::before {
-  background: #e05b0d !important;
+  background: #9e2018 !important;
 }
 
 .btn:hover,
@@ -7111,8 +7116,8 @@ main svg:not([class*="btn"] svg):not(.ez-wheel svg) {
 .btn-editorial-send:hover,
 .site-header .btn-gradient-pill:hover,
 .site-header .nav__mobile-cta .btn-gradient-pill:hover {
-  background: #e05b0d !important;
-  border-color: #e05b0d !important;
+  background: #9e2018 !important;
+  border-color: #9e2018 !important;
   color: #ffffff !important;
 }
 
@@ -7830,8 +7835,8 @@ body {
 }
 
 .cta-band .btn-gradient-pill:hover {
-  background: #ff701b !important;
-  border-color: #ff701b !important;
+  background: #bd2920 !important;
+  border-color: #bd2920 !important;
   color: #ffffff !important;
 }
 
