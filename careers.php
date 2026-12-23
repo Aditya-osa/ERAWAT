@@ -193,7 +193,6 @@
         <div class="page-banner__overlay"></div>
       </div>
       <div class="container page-banner__inner">
-        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Join Our Team</span>
         <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Careers at Erawat</h1>
       </div>
     </section>
@@ -204,7 +203,7 @@
         <div class="split-layout">
           <div class="split-layout__content" data-aos="fade-right">
             <span class="section-tag"><span class="section-tag__dot"></span>Engineering Culture</span>
-            <h2 class="split-layout__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Work on something that goes into every tablet and capsule line.</h2>
+            <h2 class="split-layout__heading" style="color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;">Work on something that goes into <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">every tablet and capsule line.</span></h2>
             <p class="split-layout__lead">
               Erawat has been making capsules since 1997. You will work with experienced engineers, a technical R&amp;D team and a plant that runs every day. We train people on the job and promote from within.
             </p>

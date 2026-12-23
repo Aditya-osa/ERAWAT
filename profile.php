@@ -207,7 +207,6 @@
         <div class="page-banner__overlay"></div>
       </div>
       <div class="container page-banner__inner">
-        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>About</span>
         <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">About Erawat Pharma</h1>
       </div>
     </section>
@@ -218,7 +217,7 @@
         <div class="split-layout">
           <div class="split-layout__content" data-aos="fade-right">
             <span class="section-tag"><span class="section-tag__dot"></span>Company Overview</span>
-            <h2 class="split-layout__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Empty capsules, made in Indore since 1997.</h2>
+            <h2 class="split-layout__heading" style="color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;">Empty capsules, made in <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">Indore since 1997.</span></h2>
             <p class="split-layout__lead">
               Erawat Pharma Limited is part of the Erawat Group. We make empty hard capsules in gelatin and in HPMC for vegetarian formulations, and we are the second largest capsule manufacturer in India.
             </p>

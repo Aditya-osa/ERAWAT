@@ -122,23 +122,28 @@
     /* Image 1: Who are We and What's our Experience */
     .exp-split {
       display: grid;
-      grid-template-columns: 0.92fr 1.18fr;
-      gap: clamp(2rem, 4vw, 3.75rem);
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.18fr);
+      gap: clamp(1rem, 1.5vw, 1.4rem);
       align-items: center;
+    }
+
+    .experience-split__content {
+      min-width: 0;
     }
 
     .exp-media-wrap {
       position: relative;
-      padding: 12px 18px 14px 14px;
+      padding: 20px 14px 20px 14px;
+      min-width: 0;
     }
 
     .exp-media-wrap::before {
       content: "";
       position: absolute;
-      inset: 0 26px 0 0;
-      border-radius: 28px;
-      background: linear-gradient(155deg, #a7df6c 0%, #67b922 100%);
-      transform: skewX(-6deg);
+      inset: 14px 8px 10px 6px;
+      border-radius: 26px;
+      background: #77c025;
+      transform: rotate(-5.5deg);
       z-index: 0;
     }
 
@@ -148,7 +153,6 @@
       border-radius: 24px;
       border: 6px solid #ffffff;
       overflow: hidden;
-      transform: skewX(-6deg);
       box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
       aspect-ratio: 4 / 3;
     }
@@ -158,22 +162,22 @@
       height: 100%;
       object-fit: cover;
       display: block;
-      transform: skewX(6deg) scale(1.12);
     }
 
     .exp-stats {
       display: flex;
       align-items: center;
       flex-wrap: wrap;
-      gap: 1.5rem;
-      margin: 1.35rem 0 1.4rem;
+      gap: 0.5rem 0.65rem;
+      margin: 1rem 0 1.1rem;
+      max-width: 100%;
     }
 
     .exp-stat {
       display: flex;
       align-items: center;
-      gap: 0.85rem;
-      padding-right: 1.5rem;
+      gap: 0.45rem;
+      padding-right: 0.65rem;
       border-right: 1px solid #cbd5e1;
     }
 
@@ -183,9 +187,9 @@
     }
 
     .exp-stat__icon {
-      width: 52px;
-      height: 52px;
-      flex: 0 0 52px;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
       color: #67b922 !important;
     }
 
@@ -246,9 +250,11 @@
       border-radius: 18px;
       border: 1px solid #e2e8f0;
       box-shadow: 0 8px 26px rgba(15, 23, 42, 0.06);
-      padding: 1.5rem 1.25rem 1.85rem;
+      padding: 1.35rem 1.25rem 1.5rem;
       overflow: hidden;
-      height: 100%;
+      min-height: 255px;
+      display: flex;
+      flex-direction: column;
     }
 
     .phil-card::after {
@@ -256,8 +262,8 @@
       position: absolute;
       right: 0;
       bottom: 0;
-      width: 48px;
-      height: 48px;
+      width: 36px;
+      height: 36px;
       background: #67b922;
       border-top-left-radius: 100%;
       pointer-events: none;
@@ -267,30 +273,30 @@
       display: flex;
       align-items: center;
       gap: 0.65rem;
-      margin-bottom: 1rem;
+      margin-bottom: 0.65rem;
     }
 
     .phil-card__icon-box {
-      width: 54px;
-      height: 54px;
+      width: 60px;
+      height: 60px;
       border-radius: 12px;
       background: #eef6ea;
       display: flex;
       align-items: center;
       justify-content: center;
-      flex: 0 0 54px;
+      flex: 0 0 60px;
       color: #1C552C !important;
     }
 
     .phil-card__icon-box svg {
-      width: 32px;
-      height: 32px;
+      width: 36px;
+      height: 36px;
       color: #1C552C !important;
     }
 
     .phil-card__sep {
       width: 2px;
-      height: 40px;
+      height: 44px;
       background: #f36f0b;
       border-radius: 2px;
       flex-shrink: 0;
@@ -312,7 +318,7 @@
 
     .phil-card__text {
       margin: 0;
-      line-height: 1.55;
+      line-height: 1.45;
       color: #1e293b;
     }
 
@@ -550,7 +556,6 @@
     <!-- 1. Page Banner -->
     <section class="page-banner page-banner--about" aria-label="Page Header">
       <div class="container page-banner__inner">
-        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>About</span>
         <div class="page-banner__box" data-aos="fade-up" data-aos-delay="100">
           <h1 class="page-banner__title">About <span>Erawat Pharma</span></h1>
           <p class="page-banner__desc">A commitment to quality, innovation and better health.</p>
@@ -565,7 +570,7 @@
         <div class="split-layout">
           <div class="split-layout__content" data-aos="fade-right">
             <span class="section-tag"><span class="section-tag__dot"></span>Company Overview</span>
-            <h2 class="split-layout__heading" style="color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Empty capsules, made in Indore since 1997.</h2>
+            <h2 class="split-layout__heading" style="color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;">Empty capsules, made in <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">Indore since 1997.</span></h2>
             <p class="split-layout__lead">
               Erawat Pharma Limited is part of the Erawat Group. We make empty hard capsules in gelatin and in HPMC for vegetarian formulations, and we are the second largest capsule manufacturer in India.
             </p>
@@ -815,12 +820,44 @@
     </section> -->
 
     <!-- 7. CTA Band -->
-    <section class="cta-band" aria-label="Call to Action">
-      <div class="container cta-band__inner">
-        <h2 class="cta-band__text">Want to see our capsules on your machine?</h2>
-        <div class="cta-band__actions">
-          <a class="btn-outline-white" href="request-sample.html">Request Sample</a>
-          <button type="button" class="btn-gradient-pill" data-open-modal="modalSendInquiry"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Send Inquiry</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
+    <section class="cta-band cta-band--about" aria-label="Call to Action">
+      <div class="container cta-band__inner cta-about__inner">
+        <div class="cta-about__left">
+          <div class="cta-about__eyebrow-row">
+            <span class="section-tag"><span class="section-tag__dot"></span>Let's Collaborate</span>
+          </div>
+          <h2 class="cta-band__text cta-about__heading">
+            Want to see our capsules<br>
+            <span class="cta-about__heading-accent">on your machine?</span>
+          </h2>
+        </div>
+
+        <div class="cta-about__right">
+          <div class="cta-about__features" aria-label="Collaboration benefits">
+            <div class="cta-about__feat">
+              <span class="cta-about__feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 2.1 3.1-.3 1 3 2.7 1.6-.8 3.1.8 3.1-2.7 1.6-1 3-3.1-.3L12 22l-2.4-2.1-3.1.3-1-3-2.7-1.6.8-3.1-.8-3.1 2.7-1.6 1-3 3.1.3L12 2z"/><path d="M9 12l2 2 4-4"/></svg>
+              </span>
+              <span class="cta-about__feat-text">Evaluate<br>Quality</span>
+            </div>
+            <div class="cta-about__feat">
+              <span class="cta-about__feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.79 1 1.45 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              </span>
+              <span class="cta-about__feat-text">Test<br>Compatibility</span>
+            </div>
+            <div class="cta-about__feat">
+              <span class="cta-about__feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+              </span>
+              <span class="cta-about__feat-text">Get Expert<br>Support</span>
+            </div>
+          </div>
+
+          <div class="cta-band__actions cta-about__actions">
+            <a class="btn-outline-white" href="request-sample.html">Request Sample</a>
+            <button type="button" class="btn-gradient-pill cta-about__btn-orange" data-open-modal="modalSendInquiry"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Send Inquiry</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
+          </div>
         </div>
       </div>
     </section>

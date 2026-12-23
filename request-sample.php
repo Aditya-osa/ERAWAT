@@ -193,7 +193,6 @@
         <div class="page-banner__overlay"></div>
       </div>
       <div class="container page-banner__inner">
-        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Free Trial Evaluation</span>
         <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Request a Sample</h1>
         <p class="page-banner__subline" data-aos="fade-up" data-aos-delay="150">Tell us what you fill and on which machine. We will send the right capsule.</p>
       </div>

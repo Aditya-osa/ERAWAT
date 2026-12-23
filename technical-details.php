@@ -193,7 +193,6 @@
         <div class="page-banner__overlay"></div>
       </div>
       <div class="container page-banner__inner">
-        <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>Data for QA &amp; Formulation</span>
         <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Technical Specs</h1>
       </div>
     </section>

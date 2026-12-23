@@ -157,6 +157,7 @@
       loader.setAttribute("aria-hidden", "true");
       document.documentElement.classList.remove("is-loading");
       document.body.classList.remove("is-loading");
+      if (lenisInstance) lenisInstance.start();
       if (typeof AOS !== "undefined") {
         AOS.refresh();
       }
@@ -476,6 +477,7 @@
   /* ------------------------------------------------------------------------
      9. REUSABLE MODAL & POPUP SYSTEM (P1–P9)
      ------------------------------------------------------------------------ */
+  let lenisInstance = null;
   let activeModal = null;
   let lastActiveElement = null;
 
@@ -492,6 +494,7 @@
     modal.setAttribute("aria-hidden", "false");
     document.body.classList.add("modal-open");
     document.body.style.overflow = "hidden";
+    if (lenisInstance) lenisInstance.stop();
     activeModal = modal;
 
     // Focus first interactive element or close button
@@ -509,6 +512,7 @@
     modal.setAttribute("aria-hidden", "true");
     document.body.classList.remove("modal-open");
     document.body.style.overflow = "";
+    if (lenisInstance) lenisInstance.start();
 
     // Stop video if video modal
     const videoIframe = modal.querySelector("iframe");
@@ -996,10 +1000,42 @@
 
 
   /* ------------------------------------------------------------------------
+     12b. LENIS SMOOTH SCROLL
+     ------------------------------------------------------------------------ */
+  function initLenis() {
+    if (
+      typeof window.matchMedia === "function" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return;
+    }
+
+    function startLenis() {
+      if (typeof Lenis === "undefined") return;
+      lenisInstance = new Lenis({ autoRaf: true, anchors: true });
+      if (document.documentElement.classList.contains("is-loading") || activeModal) {
+        lenisInstance.stop();
+      }
+    }
+
+    if (typeof Lenis !== "undefined") {
+      startLenis();
+      return;
+    }
+
+    const script = document.createElement("script");
+    script.src = "js/lenis.min.js";
+    script.defer = true;
+    script.onload = startLenis;
+    document.head.appendChild(script);
+  }
+
+  /* ------------------------------------------------------------------------
      13. INITIALIZATION
      ------------------------------------------------------------------------ */
   document.addEventListener("DOMContentLoaded", function () {
     initPageLoader();
+    initLenis();
     initStickyHeader();
     initHeroSlider();
     initFacilityVideo();

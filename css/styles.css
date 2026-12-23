@@ -33,7 +33,6 @@ html, body, button, input, optgroup, select, textarea {
 }
 
 html {
-  scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
   overflow-x: clip;
 }
@@ -7217,10 +7216,11 @@ textarea:focus {
   display: flex;
   flex-direction: column;
   height: 100%;
+  min-height: 240px;
   background: #fdf6f5;
   border: 1px solid rgba(28, 85, 44, 0.1);
   border-radius: 14px;
-  padding: clamp(26px, 2.8vw, 36px);
+  padding: clamp(22px, 2.3vw, 28px);
   box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05) !important;
   transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
 }
@@ -7351,7 +7351,12 @@ textarea:focus {
 }
 
 .cta-band {
-  background: #eaf7ee url('../images/cta-bg.jpg') center center / 100% 100% no-repeat !important;
+  background: #eaf7ee url('../images/cta-bg.jpg?v=2') center center / 100% 100% no-repeat !important;
+  min-height: 251px !important;
+  padding-block: 1.5rem !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
 }
 
 .cta-band .cta-band__inner {
@@ -7360,6 +7365,8 @@ textarea:focus {
 
 @media (max-width: 767px) {
   .cta-band {
+    min-height: auto !important;
+    padding-block: 2.5rem !important;
     background-size: cover !important;
     background-position: left center !important;
   }
@@ -7372,6 +7379,197 @@ textarea:focus {
 .cta-band__text {
   color: #0f172a !important;
   -webkit-text-fill-color: #0f172a !important;
+}
+
+/* About Page Custom CTA Band (.cta-band--about) */
+.cta-band--about .cta-about__inner {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-inline: 0 !important;
+  padding-left: clamp(2rem, 21vw, 25rem) !important;
+  padding-right: clamp(1.5rem, 4vw, 4.5rem) !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr) !important;
+  align-items: center !important;
+  gap: 0 !important;
+}
+
+.cta-about__left {
+  border-left: 1px solid rgba(15, 23, 42, 0.16);
+  border-right: 1px solid rgba(15, 23, 42, 0.16);
+  padding: 0.35rem clamp(1.25rem, 2.4vw, 2.5rem);
+}
+
+.cta-about__eyebrow-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 4px;
+}
+
+.cta-band--about .section-tag {
+  margin-bottom: 0 !important;
+}
+
+.cta-about__pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 16px;
+  border: 1.5px solid #1C552C;
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #1C552C;
+  background: rgba(255, 255, 255, 0.65);
+  white-space: nowrap;
+}
+
+.cta-about__heading {
+  font-size: clamp(1.5rem, 1.2rem + 1.15vw, 2.3rem) !important;
+  line-height: 1.16 !important;
+  font-weight: 800 !important;
+  color: #083d19 !important;
+  -webkit-text-fill-color: #083d19 !important;
+  max-width: none !important;
+  margin: 0 !important;
+}
+
+.cta-about__heading-accent {
+  color: #ff6600 !important;
+  -webkit-text-fill-color: #ff6600 !important;
+}
+
+.cta-about__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding-left: clamp(1.25rem, 2.4vw, 2.5rem);
+}
+
+.cta-about__features {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.85rem, 1.4vw, 1.4rem);
+  flex-wrap: nowrap;
+}
+
+.cta-about__feat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-right: clamp(0.85rem, 1.4vw, 1.4rem);
+  border-right: 1px solid rgba(15, 23, 42, 0.16);
+}
+
+.cta-about__feat:last-child {
+  border-right: 0;
+  padding-right: 0;
+}
+
+.cta-about__feat-icon {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  color: #1C552C !important;
+}
+
+.cta-about__feat-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  color: #1C552C !important;
+  stroke: #1C552C !important;
+}
+
+.cta-about__feat-text {
+  font-size: 0.88rem;
+  line-height: 1.25;
+  font-weight: 600;
+  color: #1e293b;
+  white-space: nowrap;
+}
+
+.cta-about__actions {
+  justify-content: flex-start !important;
+}
+
+.cta-band--about .cta-about__btn-orange {
+  background: #ff6600 !important;
+  color: #ffffff !important;
+}
+
+.cta-band--about .cta-about__btn-orange:hover {
+  background: #e05500 !important;
+  color: #ffffff !important;
+}
+
+@media (min-width: 1200px) {
+  .cta-band--mfg .cta-about__heading {
+    white-space: nowrap !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cta-band--careers .cta-about__inner {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr) !important;
+    padding-right: calc(clamp(1.5rem, 4vw, 4.5rem) + 36px) !important;
+  }
+}
+
+@media (max-width: 1199px) {
+  .cta-band--about .cta-about__inner {
+    padding-left: clamp(1.5rem, 13vw, 11rem) !important;
+    padding-right: var(--gutter) !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  .cta-band--about .cta-about__inner {
+    grid-template-columns: 1fr !important;
+    padding-inline: var(--gutter) !important;
+    gap: 1.75rem !important;
+  }
+
+  .cta-about__left {
+    border-left: 0;
+    border-right: 0;
+    padding: 0;
+  }
+
+  .cta-about__right {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .cta-band--about .cta-about__inner {
+    text-align: center !important;
+  }
+
+  .cta-about__eyebrow-row {
+    justify-content: center;
+  }
+
+  .cta-about__right {
+    align-items: center;
+  }
+
+  .cta-about__features {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 1.25rem;
+  }
+
+  .cta-about__feat {
+    border-right: 0;
+    padding-right: 0;
+  }
+
+  .cta-about__actions {
+    justify-content: center !important;
+  }
 }
 
 /* Intro 3-Image Auto Crossfade in .split-layout__media */
@@ -7843,6 +8041,90 @@ body {
   color: #ffffff;
 }
 
+:is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) {
+  background: #ffffff url('../images/banners/about-banner.webp') right center / 100% 100% no-repeat !important;
+  min-height: clamp(360px, 33vw, 520px) !important;
+  padding-block: clamp(3.5rem, 6vw, 5.5rem) !important;
+  border-block-end: 1px solid #e2e8f0 !important;
+}
+
+.page-banner--cert {
+  background-image: url('../images/banners/cert-banner.jpg') !important;
+}
+
+.page-banner--mfg {
+  background-image: url('../images/banners/mfg-banner.webp') !important;
+}
+
+.page-banner--products {
+  background-image: url('../images/banners/products-banner.webp') !important;
+}
+
+@media (max-width: 1023px) {
+  :is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) {
+    background-size: cover !important;
+    min-height: clamp(300px, 42vh, 420px) !important;
+  }
+}
+
+:is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) .page-banner__video-wrap {
+  display: none !important;
+}
+
+:is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) .page-banner__inner {
+  align-items: flex-start !important;
+  text-align: left !important;
+}
+
+:is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) .page-banner__title {
+  text-align: left !important;
+  margin-inline: 0 !important;
+  color: #1C552C !important;
+  -webkit-text-fill-color: #1C552C !important;
+  font-size: clamp(2.25rem, 4.5vw, 3.8rem) !important;
+  white-space: nowrap;
+  margin-bottom: 0.45rem !important;
+}
+
+@media (max-width: 480px) {
+  :is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) .page-banner__title {
+    white-space: normal;
+  }
+}
+
+:is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) .page-banner__title span {
+  color: #f36f0b !important;
+  -webkit-text-fill-color: #f36f0b !important;
+}
+
+:is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) .page-banner__box {
+  border-left: 4px solid #f36f0b;
+  padding-left: 1.15rem;
+  margin-bottom: 1.25rem;
+  max-width: 520px;
+}
+
+:is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) .page-banner__desc {
+  margin: 0 !important;
+  font-size: clamp(1rem, 1.15vw, 1.18rem) !important;
+  line-height: 1.45 !important;
+  color: #1e293b !important;
+  font-weight: 500;
+}
+
+:is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) .page-banner__cta.btn-gradient-pill {
+  background: #b91c1c !important;
+  border-color: #b91c1c !important;
+  color: #ffffff !important;
+  text-transform: uppercase;
+  padding: 0.78rem 1.75rem !important;
+}
+
+:is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) .page-banner__cta.btn-gradient-pill:hover {
+  background: #991b1b !important;
+  border-color: #991b1b !important;
+}
+
 /* Disable Hover Color Change on CTA Band Buttons */
 .cta-band .btn-outline-white,
 .cta-band .btn-gradient-pill {
@@ -8258,7 +8540,7 @@ body {
     .footer__brand-tag span:last-child {
       font-weight: 500;
       text-transform: lowercase;
-      color: rgba(255, 255, 255, 0.88);
+      color: white;
     }
 
     .footer__desc {
@@ -8581,4 +8863,15 @@ body {
         font-size: 0.9rem !important;
       }
     }
+
+/* Larger Request Sample icon in topbar and mobile nav */
+.site-topbar__item:has(a[href*="request-sample"]) .site-topbar__icon {
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.nav__mobile-sample-link .nav__mobile-icon {
+  width: 20px;
+  height: 20px;
+}
 
