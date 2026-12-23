@@ -75,7 +75,15 @@
     .page-banner--about .page-banner__title {
       color: #1C552C !important;
       -webkit-text-fill-color: #1C552C !important;
+      font-size: clamp(2.25rem, 4.5vw, 3.8rem) !important;
+      white-space: nowrap;
       margin-bottom: 0.45rem !important;
+    }
+
+    @media (max-width: 480px) {
+      .page-banner--about .page-banner__title {
+        white-space: normal;
+      }
     }
 
     .page-banner--about .page-banner__title span {
@@ -465,7 +473,7 @@
           <li><a class="nav__link" href="manufacturing-setup.html">Manufacturing Setup</a></li>
           <li><a class="nav__link" href="certification.html">Certification</a></li>
           <li><a class="nav__link" href="epl-products.html">Products</a></li>
-          <li><a class="nav__link" href="export.html">Export</a></li>
+         
           <li><a class="nav__link" href="contact.html">Contact</a></li>
           <li><a class="nav__link" href="careers.html">Careers</a></li>
         </ul>
@@ -830,12 +838,6 @@
                   <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
                 </span>
               </a>
-              <span class="footer__brand-sep" aria-hidden="true"></span>
-              <div class="footer__brand-tag">
-                <span>HARD CAPSULES</span>
-                <span>HPMC/VEG &amp; GELATINE</span>
-                <span>www.erawat.com</span>
-              </div>
             </div>
             <p class="footer__desc">
               Erawat Pharma Limited, an Erawat Group Company, ranks among the top Capsule manufacturers in the world &amp; second largest in India. Founded in 1997.
