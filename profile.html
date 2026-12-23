@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -51,6 +51,64 @@
     .accent-orange {
       color: #f36f0b !important;
       -webkit-text-fill-color: #f36f0b !important;
+    }
+
+    .page-banner--about {
+      background: #ffffff url('images/banners/about-banner.webp') right center / 100% 100% no-repeat !important;
+      min-height: clamp(360px, 33vw, 520px) !important;
+      padding-block: clamp(3.5rem, 6vw, 5.5rem) !important;
+      border-block-end: 1px solid #e2e8f0 !important;
+    }
+
+    @media (max-width: 1023px) {
+      .page-banner--about {
+        background-size: cover !important;
+        min-height: clamp(300px, 42vh, 420px) !important;
+      }
+    }
+
+    .page-banner--about .page-banner__inner {
+      align-items: flex-start !important;
+      text-align: left !important;
+    }
+
+    .page-banner--about .page-banner__title {
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
+      margin-bottom: 0.45rem !important;
+    }
+
+    .page-banner--about .page-banner__title span {
+      color: #f36f0b !important;
+      -webkit-text-fill-color: #f36f0b !important;
+    }
+
+    .page-banner__box {
+      border-left: 4px solid #f36f0b;
+      padding-left: 1.15rem;
+      margin-bottom: 1.25rem;
+      max-width: 520px;
+    }
+
+    .page-banner__desc {
+      margin: 0 !important;
+      font-size: clamp(1rem, 1.15vw, 1.18rem) !important;
+      line-height: 1.45 !important;
+      color: #1e293b !important;
+      font-weight: 500;
+    }
+
+    .page-banner__cta.btn-gradient-pill {
+      background: #b91c1c !important;
+      border-color: #b91c1c !important;
+      color: #ffffff !important;
+      text-transform: uppercase;
+      padding: 0.78rem 1.75rem !important;
+    }
+
+    .page-banner__cta.btn-gradient-pill:hover {
+      background: #991b1b !important;
+      border-color: #991b1b !important;
     }
 
     /* Image 1: Who are We and What's our Experience */
@@ -482,22 +540,19 @@
 
   <main id="mainContent">
     <!-- 1. Page Banner -->
-    <section class="page-banner" aria-label="Page Header">
-      <div class="page-banner__video-wrap" aria-hidden="true">
-        <video class="page-banner__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/banners/innerbanner-poster.jpg" src="images/banners/innerbanner.mp4">
-          <source src="images/banners/innerbanner.mp4" type="video/mp4">
-        </video>
-        <div class="page-banner__overlay"></div>
-      </div>
+    <section class="page-banner page-banner--about" aria-label="Page Header">
       <div class="container page-banner__inner">
         <span class="section-tag page-banner__label" data-aos="fade-down"><span class="section-tag__dot"></span>About</span>
-        <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">About Erawat Pharma</h1>
-      
+        <div class="page-banner__box" data-aos="fade-up" data-aos-delay="100">
+          <h1 class="page-banner__title">About <span>Erawat Pharma</span></h1>
+          <p class="page-banner__desc">A commitment to quality, innovation and better health.</p>
+        </div>
+        <a class="btn-gradient-pill page-banner__cta" href="#aboutIntro" data-aos="fade-up" data-aos-delay="150"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Know More</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Know More</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
       </div>
     </section>
 
     <!-- 2. Intro Section (Split, Text Left, Image Right Offset 24px) -->
-    <section class="section">
+    <section class="section" id="aboutIntro">
       <div class="container">
         <div class="split-layout">
           <div class="split-layout__content" data-aos="fade-right">
