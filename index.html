@@ -1350,8 +1350,7 @@
     }
 
     .ez-t h1,
-    .ez-t h2,
-    .ez-t.s h2 {
+    .ez-t h2 {
       margin: 0 0 12px;
       font-family: var(--font-heading, "Rubik", sans-serif);
       font-size: clamp(2.1rem, 4.2vw, 5.2rem);
@@ -1377,7 +1376,8 @@
     }
 
     .ez-t.f {
-      max-width: min(500px, 39vw);
+      left: clamp(6vw, 11vw, 13.5vw);
+      max-width: min(500px, 38vw);
     }
 
     .ez-t.f h2 {
@@ -1422,8 +1422,13 @@
     }
 
     .ez-t.s h2 {
-      font-size: clamp(1.8rem, 3.4vw, 3.8rem);
-      margin-bottom: 4px;
+      margin: 0 0 4px;
+      font-family: var(--font-heading, "Rubik", sans-serif);
+      font-size: clamp(2rem, 1.8rem + 1.2vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: #ffffff;
     }
 
     .ez-t.s p {
@@ -1483,11 +1488,11 @@
     .ez-wheel {
       position: absolute;
       z-index: 4;
-      right: clamp(48px, 6vw, 9vw);
+      right: clamp(72px, 8vw, 11vw);
       top: 50%;
-      width: min(70vh, 42vw, 560px);
+      width: min(78vh, 45vw, 660px);
       aspect-ratio: 1;
-      margin-top: calc(min(70vh, 42vw, 560px) / -2);
+      margin-top: calc(min(78vh, 45vw, 660px) / -2);
       opacity: 0;
       pointer-events: none;
       will-change: transform, opacity;
@@ -1617,13 +1622,14 @@
       }
 
       .ez-t.f {
+        left: clamp(3rem, 6vw, 5.5rem);
         max-width: min(440px, 40vw);
       }
 
       .ez-wheel {
-        right: 52px;
-        width: min(64vh, 40vw, 450px);
-        margin-top: calc(min(64vh, 40vw, 450px) / -2);
+        right: clamp(52px, 5.5vw, 72px);
+        width: min(70vh, 44vw, 520px);
+        margin-top: calc(min(70vh, 44vw, 520px) / -2);
       }
     }
 
@@ -1649,8 +1655,7 @@
       }
 
       .ez-t h1,
-      .ez-t h2,
-      .ez-t.s h2 {
+      .ez-t h2 {
         font-size: clamp(1.65rem, 5.5vw, 2.2rem);
         margin-bottom: 8px;
       }
@@ -1677,10 +1682,10 @@
       .ez-wheel {
         right: auto;
         left: 50%;
-        width: min(78vw, 42vh, 400px);
-        margin-left: calc(min(78vw, 42vh, 400px) / -2);
-        top: 29%;
-        margin-top: calc(min(78vw, 42vh, 400px) / -2);
+        width: min(82vw, 46vh, 440px);
+        margin-left: calc(min(82vw, 46vh, 440px) / -2);
+        top: 28%;
+        margin-top: calc(min(82vw, 46vh, 440px) / -2);
       }
 
       .ez-dots span {
@@ -1713,10 +1718,10 @@
       }
 
       .ez-wheel {
-        width: min(74vw, 34vh, 300px);
-        margin-left: calc(min(74vw, 34vh, 300px) / -2);
+        width: min(80vw, 38vh, 340px);
+        margin-left: calc(min(80vw, 38vh, 340px) / -2);
         top: 26%;
-        margin-top: calc(min(74vw, 34vh, 300px) / -2);
+        margin-top: calc(min(80vw, 38vh, 340px) / -2);
       }
     }
 
@@ -1726,10 +1731,10 @@
       }
 
       .ez-wheel {
-        width: min(68vw, 28vh);
-        margin-left: calc(min(68vw, 28vh) / -2);
+        width: min(74vw, 32vh);
+        margin-left: calc(min(74vw, 32vh) / -2);
         top: 25%;
-        margin-top: calc(min(68vw, 28vh) / -2);
+        margin-top: calc(min(74vw, 32vh) / -2);
       }
 
       .ez-t {
@@ -1738,8 +1743,7 @@
       }
 
       .ez-t h1,
-      .ez-t h2,
-      .ez-t.s h2 {
+      .ez-t h2 {
         font-size: clamp(1.4rem, 6vw, 1.8rem);
       }
     }
