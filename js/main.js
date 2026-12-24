@@ -572,7 +572,74 @@
     activeModal = null;
   }
 
+  function initGlobalInquiryModalForm() {
+    const form = document.getElementById("globalInquiryForm");
+    if (!form) return;
+
+    const sizes = ["00", "0EL", "0", "1", "2", "3", "4", "5"];
+    const chips = (name) => sizes.map((s) =>
+      '<label class="minimal-chip"><input type="checkbox" name="' + name + '" value="' + s + '"><span>' + s + '</span></label>'
+    ).join("");
+
+    form.innerHTML =
+      '<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.75rem;">' +
+        '<div class="field-line"><label class="field-line__label" for="modalInqName">Name<span class="required-star">*</span></label><input class="field-line__input" type="text" id="modalInqName" name="name" placeholder="e.g. Rajesh Sharma" required></div>' +
+        '<div class="field-line"><label class="field-line__label" for="modalInqCompany">Company Name<span class="required-star">*</span></label><input class="field-line__input" type="text" id="modalInqCompany" name="company" placeholder="e.g. Medilife Formulations" required></div>' +
+      '</div>' +
+      '<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.75rem;">' +
+        '<div class="field-line"><label class="field-line__label" for="modalInqDesignation">Designation<span class="required-star">*</span></label><input class="field-line__input" type="text" id="modalInqDesignation" name="designation" placeholder="e.g. Production Manager" required></div>' +
+        '<div class="field-line"><label class="field-line__label" for="modalInqEmail">Official Email Id<span class="required-star">*</span></label><input class="field-line__input" type="email" id="modalInqEmail" name="email" placeholder="name@company.com" required></div>' +
+      '</div>' +
+      '<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.75rem;">' +
+        '<div class="field-line"><label class="field-line__label" for="modalInqCountry">Country<span class="required-star">*</span></label><input class="field-line__input" type="text" id="modalInqCountry" name="country" placeholder="e.g. India" required></div>' +
+        '<div class="field-line"><label class="field-line__label" for="modalInqCity">City<span class="required-star">*</span></label><input class="field-line__input" type="text" id="modalInqCity" name="city" placeholder="e.g. Mumbai" required></div>' +
+      '</div>' +
+      '<div class="field-line" style="margin-bottom: 0.75rem;">' +
+        '<label class="field-line__label" for="modalInqPhone">10 Digit Contact Number<span class="required-star">*</span></label>' +
+        '<input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">' +
+      '</div>' +
+      '<div class="field-line interest-area-line" style="margin-bottom: 0.75rem;">' +
+        '<label class="field-line__label">Interest Area<span class="required-star">*</span></label>' +
+        '<div class="interest-minimal" style="margin-top: 0.35rem;">' +
+          '<div class="interest-minimal__group"><span class="interest-minimal__title">Gelatin Capsules :</span><div class="interest-minimal__chips">' + chips("gelatin_size") + '</div></div>' +
+          '<div class="interest-minimal__group"><span class="interest-minimal__title">HPMC Capsules :</span><div class="interest-minimal__chips">' + chips("hpmc_size") + '</div></div>' +
+        '</div>' +
+        '<span class="field__error" id="modalInterestError" aria-live="polite"></span>' +
+      '</div>' +
+      '<div class="field-line" style="margin-bottom: 0.85rem;">' +
+        '<label class="field-line__label" for="modalInqMessage">How we can help?</label>' +
+        '<textarea class="field-line__input field-line__textarea" id="modalInqMessage" name="message" rows="2" placeholder="Specify filling speed, formulations, or trial requirements..."></textarea>' +
+      '</div>' +
+      '<div class="field-line" style="margin-bottom: 1rem;">' +
+        '<div class="recaptcha-card" id="modalRecaptchaWidget">' +
+          '<label class="recaptcha-box" for="modalRecaptchaCheck">' +
+            '<input type="checkbox" id="modalRecaptchaCheck" class="recaptcha-box__input" required>' +
+            '<span class="recaptcha-box__checkbox" aria-hidden="true"><svg class="recaptcha-box__check-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg></span>' +
+            '<span class="recaptcha-box__label">I\'m not a robot</span>' +
+          '</label>' +
+          '<div class="recaptcha-brand"><div class="recaptcha-logo" aria-hidden="true"><svg viewBox="0 0 48 48" width="24" height="24"><path fill="#4285F4" d="M24 4.5c5 0 9.5 1.9 12.9 5l-4.5 4.5C30.2 12.1 27.3 11 24 11c-6.8 0-12.4 4.9-13.8 11.3l-6.3-4.9C7.4 9.6 15 4.5 24 4.5z" /><path fill="#34A853" d="M43.5 24c0 10.8-8.7 19.5-19.5 19.5-5 0-9.5-1.9-12.9-5l4.5-4.5c2.2 1.9 5.1 3 8.4 3 6.8 0 12.4-4.9 13.8-11.3l6.3 4.9c-.4 2.3-1.6 4.4-3.2 6.1z" /><path fill="#4A90E2" d="M24 18c3.3 0 6 2.7 6 6s-2.7 6-6 6-6-2.7-6-6 2.7-6 6-6z" /></svg></div><span class="recaptcha-brand__text">reCAPTCHA</span></div>' +
+        '</div>' +
+        '<span class="field__error" id="modalRecaptchaCheckError" aria-live="polite"></span>' +
+      '</div>' +
+      '<button type="submit" class="btn-black-pill" style="width: 100%; justify-content: center;">' +
+        '<span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Send Inquiry</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Inquiry</span></span></span>' +
+        '<span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span>' +
+      '</button>';
+
+    const recaptchaWidget = document.getElementById("modalRecaptchaWidget");
+    const recaptchaCheck = document.getElementById("modalRecaptchaCheck");
+    if (recaptchaWidget && recaptchaCheck) {
+      recaptchaWidget.addEventListener("click", function (e) {
+        if (e.target !== recaptchaCheck && !e.target.closest("label")) {
+          recaptchaCheck.checked = !recaptchaCheck.checked;
+        }
+        setFieldValidity(recaptchaCheck, recaptchaCheck.checked, "Please confirm you are not a robot.");
+      });
+    }
+  }
+
   function initModals() {
+    initGlobalInquiryModalForm();
     // Open triggers
     document.addEventListener("click", function (e) {
       const trigger = e.target.closest("[data-open-modal]");
@@ -658,8 +725,14 @@
         e.preventDefault();
         const statusBox = form.parentElement.querySelector(".modal-success");
         const res = validateFormFields(form);
+        let interestOk = true;
+        if (form.id === "globalInquiryForm") {
+          const interestErr = document.getElementById("modalInterestError");
+          interestOk = form.querySelectorAll('input[name="gelatin_size"]:checked, input[name="hpmc_size"]:checked').length > 0;
+          if (interestErr) interestErr.textContent = interestOk ? "" : "Please select at least one capsule size.";
+        }
 
-        if (!res.allValid) {
+        if (!res.allValid || !interestOk) {
           if (res.firstInvalid) res.firstInvalid.focus();
           return;
         }
