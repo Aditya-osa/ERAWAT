@@ -122,24 +122,14 @@
 
     #missionSection {
       position: relative;
-      background: #ffffff !important;
-      min-height: 0 !important;
+      background: #0b111e !important;
       padding: clamp(3.25rem, 5.5vw, 4.75rem) 0 !important;
       overflow: hidden;
     }
 
-    #missionSection .mission-bg-waves {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 0;
-    }
-
     #missionSection .mission-parallax__container {
       position: relative;
-      z-index: 1;
+      z-index: 3;
       max-width: 1140px;
     }
 
@@ -153,12 +143,12 @@
 
     #missionSection .section-tag,
     .section--mission .section-tag {
-      color: #1C552C !important;
+      color: #ffffff !important;
       font-size: clamp(12px, 1.1vw, 17px) !important;
       font-weight: 500 !important;
       padding: clamp(0.45rem, 0.7vw, 0.7rem) clamp(0.75rem, 0.9vw, 0.9rem) !important;
       border-radius: 69px !important;
-      border: 1px solid #c0c0c0 !important;
+      border: 1px solid rgba(255, 255, 255, 0.85) !important;
       margin-bottom: 1.25rem !important;
     }
 
@@ -169,8 +159,8 @@
       font-size: clamp(1.25rem, 2.3vw, 34.4px) !important;
       line-height: 1.38 !important;
       font-weight: 500;
-      color: #111827 !important;
-      -webkit-text-fill-color: #111827 !important;
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff !important;
       text-align: center;
     }
 
@@ -196,8 +186,8 @@
     }
 
     #missionSection .mission-hl-green {
-      color: #1C552C !important;
-      -webkit-text-fill-color: #1C552C !important;
+      color: #86cf43 !important;
+      -webkit-text-fill-color: #86cf43 !important;
       font-weight: 700;
     }
 
@@ -218,7 +208,7 @@
     .exp-split {
       display: grid;
       grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.18fr);
-      gap: clamp(1rem, 1.5vw, 1.4rem);
+      gap: clamp(2rem, 4vw, 3.75rem);
       align-items: center;
     }
 
@@ -313,6 +303,7 @@
     /* Image 2: Guiding Philosophy & Quality Policy */
     .phil-section {
       position: relative;
+      padding: clamp(3.25rem, 5.5vw, 4.75rem) 0;
       background: radial-gradient(circle at 92% 18%, rgba(187, 232, 148, 0.25) 0%, transparent 40%),
                   radial-gradient(circle at 8% 88%, rgba(187, 232, 148, 0.22) 0%, transparent 38%);
     }
@@ -444,7 +435,7 @@
     @media (max-width: 1023px) {
       .exp-split {
         grid-template-columns: 0.85fr 1fr;
-        gap: 1.25rem;
+        gap: clamp(1.75rem, 3vw, 2.5rem);
       }
 
       .phil-capsules {
@@ -1308,7 +1299,7 @@
       </div>
     </section>
 
-    <section class="section" style="padding-top: 0;">
+    <section class="section" style="padding-top: 0; padding-bottom: clamp(3.25rem, 5.5vw, 4.75rem);">
       <div class="container">
         <!-- 3c. Detailed Company Story, Philosophy & Quality Policy -->
         <div class="about-narrative" data-aos="fade-up" data-aos-delay="150">
@@ -1373,23 +1364,16 @@
       </div>
     </section>
 
-    <!-- 5. Our Mission Section (Matching Home) -->
+    <!-- 5. Our Mission Section (Full-Width Parallax, Matching Home) -->
     <section class="section--mission" id="missionSection" aria-label="Our Mission">
-      <svg class="mission-bg-waves" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true">
-        <defs>
-          <linearGradient id="mbWaveL" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#d7eec2" stop-opacity="0.7"/>
-            <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-          </linearGradient>
-          <linearGradient id="mbWaveR" x1="1" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#d4ecc0" stop-opacity="0.65"/>
-            <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-          </linearGradient>
-        </defs>
-        <path d="M0,190 C90,205 165,285 290,360 L0,360 Z" fill="url(#mbWaveL)"/>
-        <path d="M1440,35 C1355,105 1300,220 1160,360 L1440,360 Z" fill="url(#mbWaveR)"/>
-        <path d="M1440,95 C1315,120 1235,235 1290,360 L1440,360 Z" fill="url(#mbWaveR)"/>
-      </svg>
+      <div class="mission-parallax__bg" aria-hidden="true">
+        <video class="mission-parallax__video" autoplay muted loop playsinline preload="auto" poster="images/banners/bannerawat2.png">
+          <source src="images/banners/paralexvideo.mp4" type="video/mp4">
+          <source src="images/banners/paralexvideo.mov" type="video/quicktime">
+          <source src="images/banners/paralexvideo.mov" type="video/mp4">
+        </video>
+      </div>
+      <div class="mission-parallax__overlay" aria-hidden="true"></div>
       <div class="container mission-parallax__container">
         <div class="mission-parallax__content">
           <span class="section-tag" data-aos="fade-down" data-aos-duration="600"><span class="section-tag__dot"></span>Our Mission</span>

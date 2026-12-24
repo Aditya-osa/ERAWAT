@@ -371,8 +371,9 @@
     .facility-video__heading,
     .inquiry-heading {
       font-family: var(--font-heading, "Rubik", sans-serif) !important;
-      font-size: clamp(2.1rem, 1.8rem + 1.4vw, 2.85rem) !important;
+      font-size: clamp(2rem, 1.8rem + 1.2vw, 2.75rem) !important;
       font-weight: 700 !important;
+      letter-spacing: -0.02em !important;
       color: #1C552C !important;
       -webkit-text-fill-color: #1C552C !important;
       line-height: 1.15 !important;
@@ -675,6 +676,18 @@
       border-color: #9e2018 !important;
       color: #FFFFFF !important;
       transform: translateY(-2px) !important;
+    }
+
+    .site-header .btn-gradient-pill::before,
+    .site-header .nav__mobile-cta .btn-gradient-pill::before {
+      background: #ff6600 !important;
+    }
+
+    .site-header .btn-gradient-pill:hover,
+    .site-header .nav__mobile-cta .btn-gradient-pill:hover {
+      background: #ff6600 !important;
+      border-color: #ff6600 !important;
+      color: #FFFFFF !important;
     }
 
     .btn-secondary,
@@ -1786,10 +1799,13 @@
 
     .ew h2 {
       margin: 0 !important;
-      font-size: clamp(1.85rem, 1.5rem + 1.15vw, 2.65rem) !important;
-      line-height: 1.12 !important;
+      font-family: var(--font-heading, "Rubik", sans-serif) !important;
+      font-size: clamp(2rem, 1.8rem + 1.2vw, 2.75rem) !important;
+      line-height: 1.15 !important;
       font-weight: 700 !important;
-      color: #000000 !important;
+      letter-spacing: -0.02em !important;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
     }
 
     .ew h2 .w {
@@ -1804,6 +1820,13 @@
     .ew h2 .w > span {
       display: inline-block;
       will-change: transform;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
+    }
+
+    .ew h2 .w:nth-child(n+4) > span {
+      color: #f36f0b !important;
+      -webkit-text-fill-color: #f36f0b !important;
     }
 
     .ew-sub {
@@ -2226,9 +2249,11 @@
 
     .ww h2 {
       margin: 0 0 14px !important;
-      font-size: clamp(2.1rem, 1.9rem + 1.35vw, 3rem) !important;
-      line-height: 1.12 !important;
+      font-family: var(--font-heading, "Rubik", sans-serif) !important;
+      font-size: clamp(2rem, 1.8rem + 1.2vw, 2.75rem) !important;
+      line-height: 1.15 !important;
       font-weight: 700 !important;
+      letter-spacing: -0.02em !important;
       color: #1C552C !important;
       -webkit-text-fill-color: #1C552C !important;
     }
@@ -2751,10 +2776,13 @@
 
     .pv h2 {
       margin: 0 !important;
-      font-size: clamp(1.75rem, 1.4rem + 1.25vw, 2.5rem) !important;
+      font-family: var(--font-heading, "Rubik", sans-serif) !important;
+      font-size: clamp(2rem, 1.8rem + 1.2vw, 2.75rem) !important;
       line-height: 1.15 !important;
       font-weight: 700 !important;
-      color: #000000 !important;
+      letter-spacing: -0.02em !important;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
       max-width: 20em;
     }
 
@@ -3152,7 +3180,9 @@
       font-family: var(--font-heading, "Rubik", sans-serif) !important;
       font-size: clamp(2rem, 1.8rem + 1.2vw, 2.75rem) !important;
       font-weight: 700 !important;
-      color: #000000 !important;
+      letter-spacing: -0.02em !important;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
       line-height: 1.15 !important;
       margin: 0 !important;
       max-width: 100% !important;
@@ -4277,7 +4307,7 @@
                   <span class="ww-feat__icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 2.1 3.1-.3 1 3 2.7 1.6-.8 3.1.8 3.1-2.7 1.6-1 3-3.1-.3L12 22l-2.4-2.1-3.1.3-1-3-2.7-1.6.8-3.1-.8-3.1 2.7-1.6 1-3 3.1.3L12 2z"/><path d="M9 12l2 2 4-4"/></svg>
                   </span>
-                  <span class="ww-feat__text">30+<br>Years of<br>Experience</span>
+                  <span class="ww-feat__text">30+ Years of<br>Experience</span>
                 </div>
                 <div class="ww-feat">
                   <span class="ww-feat__icon" aria-hidden="true">

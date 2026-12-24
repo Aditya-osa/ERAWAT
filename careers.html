@@ -348,8 +348,6 @@
     }
 
     #careersAccordion .career-responsibilities-title {
-      border-left: 4px solid #f36f0b;
-      padding-left: 0.65rem;
       color: #1C552C !important;
       -webkit-text-fill-color: #1C552C !important;
       font-size: 1.08rem;
@@ -395,6 +393,115 @@
       #careersAccordion .career-job-meta-item {
         border-right: 0;
         padding-right: 0;
+      }
+    }
+
+    /* Engineering Culture Section & Slanted Frame */
+    .career-intro {
+      position: relative;
+      background: #ffffff;
+      padding-top: clamp(1.75rem, 3vw, 2.5rem) !important;
+      padding-bottom: clamp(3.5rem, 6vw, 5.5rem) !important;
+      overflow: hidden;
+    }
+
+    .career-intro__bg-tr {
+      position: absolute;
+      top: -50px;
+      right: -70px;
+      width: clamp(300px, 38vw, 560px);
+      height: auto;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.9;
+    }
+
+    .career-intro > .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .career-intro__media {
+      position: relative;
+      padding: 14px 4px 10px 18px;
+    }
+
+    .career-intro__stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10.8;
+    }
+
+    .career-intro__accent {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .career-intro__accent svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      overflow: visible;
+    }
+
+    .career-intro__frame {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 16px 36px rgba(15, 23, 42, 0.14));
+    }
+
+    .career-intro__border {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      clip-path: url(#careerHeroClip);
+      -webkit-clip-path: url(#careerHeroClip);
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    .career-intro__inner {
+      width: 100%;
+      height: 100%;
+      clip-path: url(#careerHeroClip);
+      -webkit-clip-path: url(#careerHeroClip);
+      overflow: hidden;
+      background: #EAF5E8;
+    }
+
+    .career-intro__inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    @media (max-width: 767px) {
+      .career-intro__media {
+        padding: 0;
+      }
+
+      .career-intro__accent {
+        display: none;
+      }
+
+      .career-intro__border {
+        clip-path: none;
+        -webkit-clip-path: none;
+        border-radius: 22px;
+        padding: 6px;
+        border: 2px solid #EAF5E8;
+      }
+
+      .career-intro__inner {
+        clip-path: none;
+        -webkit-clip-path: none;
+        border-radius: 16px;
       }
     }
   </style>
@@ -576,7 +683,18 @@
     </section>
 
     <!-- 2. Why Join (Split) -->
-    <section class="section">
+    <section class="section career-intro">
+      <svg class="career-intro__bg-tr" viewBox="0 0 600 420" fill="none" aria-hidden="true">
+        <path d="M160,0 C220,110 340,150 470,120 C540,104 585,130 600,180 L600,0 Z" fill="#EAF5E8"/>
+        <path d="M290,0 C330,75 425,115 540,95 C575,89 595,98 600,120 L600,0 Z" fill="#dff0dc" opacity="0.65"/>
+      </svg>
+      <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+        <defs>
+          <clipPath id="careerHeroClip" clipPathUnits="objectBoundingBox">
+            <path d="M 0.16,0.035 C 0.185,0.005 0.215,0 0.26,0 L 0.91,0 C 0.965,0 1,0.045 1,0.11 L 1,0.89 C 1,0.955 0.965,1 0.91,1 L 0.095,1 C 0.035,1 0,0.95 0.015,0.875 L 0.12,0.135 C 0.128,0.085 0.14,0.058 0.16,0.035 Z" />
+          </clipPath>
+        </defs>
+      </svg>
       <div class="container">
         <div class="split-layout">
           <div class="split-layout__content" data-aos="fade-right">
@@ -589,9 +707,28 @@
               <a class="btn-gradient-pill" href="#openPositions"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">View Open Positions</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">View Open Positions</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
             </div>
           </div>
-          <div class="split-layout__media" data-aos="fade-left" data-aos-delay="150">
-            <div class="ph" data-ratio="3:2">
-              <img src="images/careers-capsules.jpg" alt="Erawat blue and white hard capsules">
+          <div class="split-layout__media career-intro__media" data-aos="fade-left" data-aos-delay="150">
+            <div class="career-intro__stage">
+              <div class="career-intro__accent" aria-hidden="true">
+                <svg viewBox="0 0 1000 660" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="careerGreenArc" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#9ad84b" />
+                      <stop offset="100%" stop-color="#60b624" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M 118,38 C 148,4 185,-2 245,-2 L 580,-2 C 420,40 215,105 148,255 L 48,605 C 25,648 -14,625 -4,565 L 86,115 C 94,78 104,54 118,38 Z" fill="#EAF5E8" />
+                  <path d="M 135,28 C 165,-4 205,-10 265,-10 L 420,-10 C 310,10 198,68 156,160 L 54,595 C 36,650 -10,640 -2,580 L 92,112 C 102,70 116,48 135,28 Z" fill="url(#careerGreenArc)" />
+                  <path d="M 0,585 C 12,642 62,654 128,654 L 395,654 L 115,654 C 45,654 -6,635 0,585 Z" fill="#67ba27" />
+                </svg>
+              </div>
+              <div class="career-intro__frame">
+                <div class="career-intro__border">
+                  <div class="career-intro__inner">
+                    <img src="images/careers-capsules.jpg" alt="Erawat blue and white hard capsules">
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -600,7 +737,7 @@
         <div id="openPositions" class="career-openings-section" data-aos="fade-up">
           <div style="text-align: left; margin-bottom: 1.5rem;">
             <span class="section-tag"><span class="section-tag__dot"></span>Opportunities</span>
-            <div style="border-left: 4px solid #f36f0b; padding-left: 1rem;">
+            <div>
               <h2 class="section-heading" style="margin-bottom: 0.4rem; color: #1C552C !important; -webkit-text-fill-color: #1C552C !important; text-align: left;">Current <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">Openings</span></h2>
               <p style="color: var(--ink-600); font-size: 0.95rem; margin: 0; max-width: 62ch; text-align: left;">
                 Explore our open positions across engineering, quality assurance, chemical formulation, and operations. Click on any role to view detailed responsibilities and qualifications.
@@ -957,7 +1094,7 @@
     <section class="join-us-section" id="joinUsSection" aria-label="Join Us Application Form">
       <div class="container">
         <div class="join-us-card" id="joinUsCard">
-          <div class="join-us-header" style="text-align: left !important; border-left: 4px solid #f36f0b; padding-left: 1rem;">
+          <div class="join-us-header" style="text-align: left !important;">
             <h2 class="join-us-title" style="color: #1C552C !important; -webkit-text-fill-color: #1C552C !important; text-align: left !important; margin-bottom: 0.35rem;">Join <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">Us</span></h2>
             <p class="join-us-lead" style="max-width: none; text-align: left !important; margin: 0;">We are hiring! Erawat Group is always in search of good talent.<br>Reach us &amp; be a part of our team.</p>
           </div>
@@ -1338,8 +1475,8 @@
 
         <div class="cta-about__right">
           <div class="cta-band__actions cta-about__actions">
-          <a class="btn-outline-white" href="mailto:careers@erawatgroup.com">Email HR: careers@erawatgroup.com</a>
-          <a class="btn-gradient-pill cta-about__btn-orange" href="contact.html"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Contact Headquarters</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Contact Headquarters</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
+          <a class="btn-outline-white" href="mailto:hrd@erawatgroup.com" style="text-transform: none !important;">Email HR: hrd@erawatgroup.com</a>
+          <a class="btn-gradient-pill cta-about__btn-orange" href="contact.html" style="text-transform: none !important;"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Contact Headquarters</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Contact Headquarters</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
         </div>
         </div>
       </div>

@@ -3790,6 +3790,10 @@ body.is-loading {
   border-color: rgba(255, 255, 255, 0.85) !important;
 }
 
+.cta-band--about .cta-about__eyebrow-row .section-tag {
+  margin-bottom: 0 !important;
+}
+
 /* 8. UNIFIED BODY & LEAD TYPOGRAPHY */
 .section-lead,
 .mfg-header__desc,
@@ -7118,6 +7122,23 @@ main svg:not([class*="btn"] svg):not(.ez-wheel svg) {
   color: #ffffff !important;
 }
 
+.site-header .btn-gradient-pill,
+.site-header .nav__mobile-cta .btn-gradient-pill {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, transform 0.25s ease !important;
+}
+
+.site-header .btn-gradient-pill::before,
+.site-header .nav__mobile-cta .btn-gradient-pill::before {
+  background: #ff6600 !important;
+}
+
+.site-header .btn-gradient-pill:hover,
+.site-header .nav__mobile-cta .btn-gradient-pill:hover {
+  background: #ff6600 !important;
+  border-color: #ff6600 !important;
+  color: #ffffff !important;
+}
+
 .btn-secondary,
 .btn--secondary,
 .btn-outline {
@@ -7495,19 +7516,6 @@ textarea:focus {
 .cta-band--about .cta-about__btn-orange:hover {
   background: #e05500 !important;
   color: #ffffff !important;
-}
-
-@media (min-width: 1200px) {
-  .cta-band--mfg .cta-about__heading {
-    white-space: nowrap !important;
-  }
-}
-
-@media (min-width: 1024px) {
-  .cta-band--careers .cta-about__inner {
-    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr) !important;
-    padding-right: calc(clamp(1.5rem, 4vw, 4.5rem) + 36px) !important;
-  }
 }
 
 @media (max-width: 1199px) {
@@ -7901,6 +7909,10 @@ main,
 .section--mission:has(.mission-parallax__bg) .section-tag {
   color: #ffffff !important;
   border-color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.cta-band--about .cta-about__eyebrow-row .section-tag {
+  margin-bottom: 0 !important;
 }
 
 .product-tree-overline {
@@ -8943,5 +8955,69 @@ body {
     grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
     gap: 0.85rem 1rem;
   }
+}
+
+/* ==========================================================================
+   GLOBAL HEADING TYPOGRAPHY SYSTEM
+   Reference: Home Page #getStartedHeading ("Send A Technical Inquiry")
+   Excludes: .page-banner / hero banners, .cta-band, .site-footer, .cf-card__header
+   ========================================================================== */
+:root {
+  --heading-font: var(--font-heading, "Rubik", system-ui, -apple-system, sans-serif);
+  --heading-size: clamp(2rem, 1.8rem + 1.2vw, 2.75rem);
+  --heading-weight: 700;
+  --heading-leading: 1.15;
+  --heading-tracking: -0.02em;
+  --heading-color: #1C552C;
+  --heading-accent: #f36f0b;
+  --heading-gap: 0.65rem;
+}
+
+main .section:not(.page-banner):not(.cta-band):not(.section--mission) .section-heading,
+main .section:not(.page-banner):not(.cta-band) .split-layout__heading,
+main .section:not(.page-banner):not(.cta-band) .about-narrative__heading,
+main .section:not(.page-banner):not(.cta-band) .mfg-header__heading,
+main .section:not(.page-banner):not(.cta-band) .facility-video__heading,
+main .section:not(.page-banner):not(.cta-band) .inquiry-heading,
+main .product-tree-section .section-heading,
+main .co-overview__heading,
+main .join-us-title {
+  font-family: var(--heading-font) !important;
+  font-size: var(--heading-size) !important;
+  font-weight: var(--heading-weight) !important;
+  line-height: var(--heading-leading) !important;
+  letter-spacing: var(--heading-tracking) !important;
+  color: var(--heading-color) !important;
+  -webkit-text-fill-color: var(--heading-color) !important;
+  margin-top: 0;
+  margin-bottom: var(--heading-gap);
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+main .section:not(.page-banner):not(.cta-band):not(.section--mission) .section-heading span:not(.w),
+main .section:not(.page-banner):not(.cta-band) .split-layout__heading span:not(.w),
+main .section:not(.page-banner):not(.cta-band) .about-narrative__heading span:not(.w),
+main .section:not(.page-banner):not(.cta-band) .mfg-header__heading span:not(.w),
+main .section:not(.page-banner):not(.cta-band) .facility-video__heading span:not(.w),
+main .section:not(.page-banner):not(.cta-band) .inquiry-heading span:not(.w),
+main .product-tree-section .section-heading span,
+main .co-overview__heading span,
+main .join-us-title span {
+  color: var(--heading-accent) !important;
+  -webkit-text-fill-color: var(--heading-accent) !important;
+}
+
+main .section:not(.page-banner):not(.cta-band) h3:not(.cf-card__title):not(.cc-info__title),
+main .mfg-card__headline,
+main .cert-card__title,
+main .tree-card__title,
+main .join-section-legend {
+  font-family: var(--heading-font) !important;
+  font-weight: var(--heading-weight);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--heading-color);
+  -webkit-text-fill-color: var(--heading-color);
 }
 
