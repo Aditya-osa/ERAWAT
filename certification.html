@@ -90,7 +90,7 @@
       <a class="brand" href="index.html" aria-label="Erawat Pharma Limited Home" data-aos="fade-down"
         data-aos-duration="600">
         <span class="brand__logo-wrap">
-          <img class="brand__logo" src="images/logo_1.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine"
+          <img class="brand__logo" src="images/logo_1.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine"
             width="180" height="48">
         </span>
       </a>
@@ -202,18 +202,20 @@
     </section>
 
     <!-- 2. Intro -->
-    <section class="section" id="certGrid">
+    <section class="section" id="certGrid" style="padding-top: clamp(3.75rem, 6vw, 5.5rem) !important; padding-bottom: clamp(3.75rem, 6vw, 5.5rem) !important;">
       <div class="container">
-        <div style="max-width: 48rem;" data-aos="fade-up">
+        <div style="max-width: 52rem; margin-bottom: 2.5rem;" data-aos="fade-up">
           <span class="section-tag"><span class="section-tag__dot"></span>Audit Proof</span>
-          <h2 class="section-heading" style="margin-top: 0.5rem; color: #ff701b !important; -webkit-text-fill-color: #ff701b !important;">Verified quality standards for global filings.</h2>
-          <p class="section-lead">
-            Pharmaceutical buyers need paperwork they can file. Here are our current certificates and the documents we share with customers on request.
-          </p>
+          <div style="border-left: 4px solid #f36f0b; padding-left: 1.15rem; margin-top: 0.65rem;">
+            <h2 class="section-heading" style="margin-top: 0; margin-bottom: 0.75rem; color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;">Verified quality standards <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">for global filings.</span></h2>
+            <p class="section-lead" style="margin: 0;">
+              Pharmaceutical buyers need paperwork they can file. Here are our current certificates and the documents we share with customers on request.
+            </p>
+          </div>
         </div>
 
                 <!-- 3. Certificate Grid (6 Cards, 3 Columns Desktop, 2 Tablet, 1 Mobile) -->
-        <div class="cert-grid">
+        <div class="cert-grid" style="margin-top: 0 !important;">
           <!-- Card 1: WHO-GMP -->
           <article class="cert-card" data-aos="fade-up" data-aos-delay="100" data-open-modal="modalCertLightbox" data-cert-title="WHO-GMP Certification" data-cert-issuer="Food and Drugs Administration, Madhya Pradesh (Form 28)" data-cert-img="images/cert/ecert5.jpg">
             <div class="cert-card__preview">
@@ -365,7 +367,7 @@
             <div class="footer__brand-head">
               <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
                 <span class="brand__logo-wrap">
-                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
+                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
                 </span>
               </a>
             </div>
@@ -494,7 +496,7 @@
       <button type="button" class="modal-close-btn" data-close-modal aria-label="Close modal">&times;</button>
       <h3 class="modal-title" id="inquiryModalTitle">Send Inquiry</h3>
       <p class="modal-lead">Connect directly with EPL India technical engineering specialists for formulation and machine support.</p>
-      <form class="modal-form" id="globalInquiryForm" novalidate>
+      <form class="modal-form" id="globalInquiryForm">
         <div class="field-line" style="margin-bottom: 0.85rem;">
           <label class="field-line__label" for="modalInqName">Full Name<span class="required-star">*</span></label>
           <input class="field-line__input" type="text" id="modalInqName" name="name" placeholder="e.g. Rajesh Sharma" required>
@@ -510,7 +512,7 @@
           </div>
           <div class="field-line">
             <label class="field-line__label" for="modalInqPhone">Phone Number<span class="required-star">*</span></label>
-            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required>
+            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
           </div>
         </div>
         <div class="field-line" style="margin-bottom: 0.85rem;">

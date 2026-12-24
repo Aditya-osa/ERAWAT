@@ -78,6 +78,7 @@
       color: #ffffff !important;
       text-transform: uppercase;
       padding: 0.78rem 1.75rem !important;
+      margin-left: calc(4px + 1.15rem);
     }
 
     .page-banner__cta.btn-gradient-pill:hover {
@@ -223,7 +224,7 @@
       }
     }
 
-    /* Current Openings Accordion — Expanded Card Layout */
+    /* Current Openings Accordion â€” Expanded Card Layout */
     #careersAccordion {
       border: 0;
       box-shadow: none;
@@ -469,7 +470,7 @@
       <a class="brand" href="index.html" aria-label="Erawat Pharma Limited Home" data-aos="fade-down"
         data-aos-duration="600">
         <span class="brand__logo-wrap">
-          <img class="brand__logo" src="images/logo_1.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine"
+          <img class="brand__logo" src="images/logo_1.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine"
             width="180" height="48">
         </span>
       </a>
@@ -961,7 +962,7 @@
             <p class="join-us-lead" style="max-width: none; text-align: left !important; margin: 0;">We are hiring! Erawat Group is always in search of good talent.<br>Reach us &amp; be a part of our team.</p>
           </div>
 
-          <form id="joinUsForm" novalidate>
+          <form id="joinUsForm">
             <!-- Top Role Selectors -->
             <div class="join-section-block">
               <div class="join-role-row">
@@ -1043,11 +1044,11 @@
               <div class="join-form-grid-3">
                 <div class="join-field-group">
                   <label class="join-label" for="joinTelRes">Tel. (Res.)</label>
-                  <input class="join-input" type="tel" id="joinTelRes" name="tel_res" placeholder="Residential phone">
+                  <input class="join-input" type="tel" id="joinTelRes" name="tel_res" placeholder="Residential phone" pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
                 </div>
                 <div class="join-field-group">
                   <label class="join-label" for="joinMobile">Mobile<span class="required-star">*</span></label>
-                  <input class="join-input" type="tel" id="joinMobile" name="mobile" placeholder="Mobile Number" required>
+                  <input class="join-input" type="tel" id="joinMobile" name="mobile" placeholder="Mobile Number" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
                 </div>
                 <div class="join-field-group">
                   <label class="join-label" for="joinEmail">E-mail<span class="required-star">*</span></label>
@@ -1354,7 +1355,7 @@
             <div class="footer__brand-head">
               <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
                 <span class="brand__logo-wrap">
-                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
+                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
                 </span>
               </a>
             </div>
@@ -1463,7 +1464,7 @@
       <button type="button" class="modal-close-btn" data-close-modal aria-label="Close modal">&times;</button>
       <h3 class="modal-title" id="jobModalTitle">Apply for <span class="modal-role-title">Production Executive</span></h3>
       <p class="modal-lead">Submit your credentials directly to our HR recruitment panel in Indore.</p>
-      <form class="modal-form" id="jobApplyForm" novalidate>
+      <form class="modal-form" id="jobApplyForm">
         <input type="hidden" name="role" value="Production Executive">
         <div class="field-line" style="margin-bottom: 0.85rem;">
           <label class="field-line__label" for="jobName">Full Name<span class="required-star">*</span></label>
@@ -1476,7 +1477,7 @@
           </div>
           <div class="field-line">
             <label class="field-line__label" for="jobPhone">Phone Number<span class="required-star">*</span></label>
-            <input class="field-line__input" type="tel" id="jobPhone" name="phone" placeholder="e.g. 9876543210" required>
+            <input class="field-line__input" type="tel" id="jobPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
           </div>
         </div>
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.85rem;">
@@ -1514,7 +1515,7 @@
       <button type="button" class="modal-close-btn" data-close-modal aria-label="Close modal">&times;</button>
       <h3 class="modal-title" id="inquiryModalTitle">Send Inquiry</h3>
       <p class="modal-lead">Connect directly with EPL India technical engineering specialists for formulation and machine support.</p>
-      <form class="modal-form" id="globalInquiryForm" novalidate>
+      <form class="modal-form" id="globalInquiryForm">
         <div class="field-line" style="margin-bottom: 0.85rem;">
           <label class="field-line__label" for="modalInqName">Full Name<span class="required-star">*</span></label>
           <input class="field-line__input" type="text" id="modalInqName" name="name" placeholder="e.g. Rajesh Sharma" required>
@@ -1530,7 +1531,7 @@
           </div>
           <div class="field-line">
             <label class="field-line__label" for="modalInqPhone">Phone Number<span class="required-star">*</span></label>
-            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required>
+            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
           </div>
         </div>
         <div class="field-line" style="margin-bottom: 0.85rem;">

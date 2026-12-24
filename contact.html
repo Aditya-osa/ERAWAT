@@ -18,6 +18,482 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/styles.css?v=2.5">
   <link rel="stylesheet" href="css/aos.css">
+  <style>
+    /* Contact Page Form Card */
+    .cf-card {
+      background: #ffffff;
+      border-radius: 20px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+
+    .cf-card__header {
+      position: relative;
+      background: linear-gradient(135deg, #114520 0%, #1C552C 62%, #246a37 100%);
+      padding: 1.65rem clamp(1.35rem, 2.8vw, 2.15rem) 2.25rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      color: #ffffff;
+      overflow: hidden;
+    }
+
+    .cf-card__header::after {
+      content: "";
+      position: absolute;
+      right: -35px;
+      top: -35px;
+      width: 240px;
+      height: 180px;
+      background: radial-gradient(circle at center, rgba(154, 216, 75, 0.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .cf-card__icon-box {
+      width: 52px;
+      height: 52px;
+      flex: 0 0 52px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cf-card__icon-box svg {
+      width: 26px !important;
+      height: 26px !important;
+      inline-size: 26px !important;
+      block-size: 26px !important;
+      display: block;
+      stroke: #ffffff !important;
+    }
+
+    .cf-card__header-sep {
+      width: 3px;
+      align-self: stretch;
+      min-height: 48px;
+      background: #F36B16;
+      border-radius: 3px;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cf-card__header-text {
+      min-width: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cf-card__header .cf-card__title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.35rem, 2vw, 1.65rem);
+      font-weight: 800;
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff !important;
+      margin: 0 0 0.25rem;
+      line-height: 1.15;
+    }
+
+    .cf-card__header .cf-card__subtitle {
+      font-size: 0.875rem;
+      line-height: 1.45;
+      color: rgba(255, 255, 255, 0.92) !important;
+      -webkit-text-fill-color: rgba(255, 255, 255, 0.92) !important;
+      margin: 0;
+    }
+
+    .cf-card__body {
+      position: relative;
+      margin-top: -16px;
+      background: #ffffff;
+      border-radius: 20px 20px 0 0;
+      padding: clamp(1.4rem, 2.6vw, 2rem) clamp(1.35rem, 2.8vw, 2.15rem) clamp(1.5rem, 2.8vw, 2.15rem);
+    }
+
+    .cf-field {
+      margin-bottom: 1rem;
+    }
+
+    .cf-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .cf-label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #18181b;
+      margin-bottom: 0.4rem;
+    }
+
+    .cf-label .required-star {
+      color: #dc2626;
+      margin-left: 2px;
+    }
+
+    .cf-input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .cf-input-icon {
+      position: absolute;
+      left: 0.9rem;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 18px;
+      height: 18px;
+      color: #1C552C !important;
+      pointer-events: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    .cf-input-icon svg {
+      width: 18px !important;
+      height: 18px !important;
+      inline-size: 18px !important;
+      block-size: 18px !important;
+      display: block;
+      stroke: #1C552C !important;
+    }
+
+    .cf-input-wrap--textarea .cf-input-icon {
+      top: 0.85rem;
+      transform: none;
+    }
+
+    .cf-input-chevron {
+      position: absolute;
+      right: 0.9rem;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px !important;
+      height: 16px !important;
+      inline-size: 16px !important;
+      block-size: 16px !important;
+      color: #64748b !important;
+      stroke: #64748b !important;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .cf-input {
+      width: 100%;
+      height: 44px;
+      padding: 0.55rem 0.9rem 0.55rem 2.65rem !important;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      background: #ffffff;
+      font-size: 0.9rem;
+      color: #111827;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      box-sizing: border-box;
+    }
+
+    .cf-input--country {
+      padding-right: 2.35rem !important;
+    }
+
+    .cf-textarea {
+      height: auto;
+      min-height: 92px;
+      padding: 0.72rem 0.9rem 0.72rem 2.65rem !important;
+      resize: vertical;
+      line-height: 1.5;
+    }
+
+    .cf-input::placeholder {
+      color: #94a3b8;
+    }
+
+    .cf-input:focus {
+      outline: none;
+      border-color: #1C552C;
+      box-shadow: 0 0 0 3px rgba(28, 85, 44, 0.12);
+    }
+
+    .cf-interest {
+      margin: 1.15rem 0 1.2rem;
+    }
+
+    .cf-interest__title {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #1C552C;
+      margin-bottom: 0.85rem;
+    }
+
+    .cf-interest__title::before {
+      content: "";
+      display: inline-block;
+      width: 3px;
+      height: 16px;
+      border-radius: 2px;
+      background: #1C552C;
+    }
+
+    .cf-size-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem 0.65rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .cf-size-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .cf-size-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #18181b;
+      margin-right: 0.2rem;
+    }
+
+    .cf-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .cf-chip {
+      position: relative;
+      display: inline-flex;
+      cursor: pointer;
+    }
+
+    .cf-chip input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .cf-chip span {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 36px;
+      height: 32px;
+      padding: 0 0.65rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #1e293b;
+      transition: all 0.18s ease;
+      user-select: none;
+    }
+
+    .cf-chip:hover span {
+      border-color: #1C552C;
+    }
+
+    .cf-chip input:checked + span {
+      background: #1C552C;
+      border-color: #1C552C;
+      color: #ffffff;
+    }
+
+    .cf-submit {
+      width: 100%;
+      height: 50px;
+      border: 0;
+      border-radius: 999px;
+      background: #b91c1c;
+      color: #ffffff;
+      font-family: var(--font-heading);
+      font-size: 0.94rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(185, 28, 28, 0.28);
+      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cf-submit:hover {
+      background: #991b1b;
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px rgba(185, 28, 28, 0.35);
+    }
+
+    @media (max-width: 600px) {
+      .cf-row-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .cf-card__header {
+        align-items: flex-start;
+      }
+    }
+
+    /* Contact Left Column */
+    .cc-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cc-info__head {
+      padding-bottom: 1.25rem;
+    }
+
+    .cc-info__title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.65rem, 2.4vw, 2.05rem);
+      font-weight: 800;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
+      margin: 0.35rem 0 0.6rem;
+      line-height: 1.15;
+    }
+
+    .cc-info__bar {
+      display: block;
+      width: 56px;
+      height: 3px;
+      border-radius: 3px;
+      background: #F36B16;
+    }
+
+    .cc-info__item {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+      padding: 1.3rem 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .cc-info__item:first-of-type {
+      padding-top: 0.25rem;
+    }
+
+    .cc-info__item:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+      align-items: flex-start;
+    }
+
+    .cc-info__item:last-child .cc-info__icon {
+      margin-top: 2px;
+    }
+
+    .cc-info__icon {
+      width: 54px;
+      height: 54px;
+      flex: 0 0 54px;
+      border-radius: 12px;
+      background: #EAF5E8;
+      color: #1C552C;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cc-info__icon svg {
+      width: 28px !important;
+      height: 28px !important;
+      inline-size: 28px !important;
+      block-size: 28px !important;
+      display: block;
+    }
+
+    .cc-info__body {
+      min-width: 0;
+    }
+
+    .cc-info__label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #475569;
+      margin-bottom: 0.25rem;
+    }
+
+    .cc-info__text {
+      font-size: 0.94rem;
+      line-height: 1.55;
+      color: #1e293b;
+      margin: 0;
+    }
+
+    .cc-info__phone {
+      display: inline-block;
+      font-family: var(--font-heading);
+      font-size: clamp(1.3rem, 1.8vw, 1.55rem);
+      font-weight: 800;
+      color: #1C552C !important;
+      text-decoration: none;
+      line-height: 1.2;
+    }
+
+    .cc-info__sub {
+      display: block;
+      font-size: 0.84rem;
+      color: #475569;
+      margin-top: 0.25rem;
+    }
+
+    .cc-info__link {
+      color: #111827 !important;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .cc-info__link:hover {
+      color: #1C552C !important;
+      text-decoration: underline;
+    }
+
+    .cc-info__btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      margin-top: 0.9rem;
+      padding: 0.65rem 1.35rem;
+      border: 1.5px solid #c2410c;
+      border-radius: 999px;
+      background: #ffffff;
+      color: #c2410c !important;
+      font-family: var(--font-heading);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .cc-info__btn:hover {
+      background: #c2410c;
+      color: #ffffff !important;
+      transform: translateY(-1px);
+    }
+  </style>
 </head>
 <body>
   <!-- ====================================================================
@@ -90,7 +566,7 @@
       <a class="brand" href="index.html" aria-label="Erawat Pharma Limited Home" data-aos="fade-down"
         data-aos-duration="600">
         <span class="brand__logo-wrap">
-          <img class="brand__logo" src="images/logo_1.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine"
+          <img class="brand__logo" src="images/logo_1.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine"
             width="180" height="48">
         </span>
       </a>
@@ -205,111 +681,228 @@
     <section class="section" id="contactFormSection">
       <div class="container">
         <div class="split-layout" style="align-items: flex-start;">
-          <!-- Left: Direct Contact Details (Thin Dividers, No Icon Circles) -->
-          <div class="contact-sticky-col" data-aos="fade-right" style="display: flex; flex-direction: column; gap: 1.75rem;">
-            <div style="border-bottom: 1px solid #e2e8f0; padding-bottom: 1.5rem;">
+          <!-- Left: Direct Contact Details -->
+          <div class="contact-sticky-col cc-info" data-aos="fade-right">
+            <div class="cc-info__head">
               <span class="section-tag"><span class="section-tag__dot"></span>Corporate Headquarters</span>
-              <h3 style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--ink-950); margin: 0.5rem 0;">Erawat Pharma Limited</h3>
-              <p style="font-size: 0.95rem; color: var(--ink-700); line-height: 1.6; margin: 0;">
-                12-C/FA, Scheme No. 94, Ring Road,<br>
-                Near Pipliyahana Square, Indore &ndash; 452016,<br>
-                Madhya Pradesh, India
-              </p>
+              <h3 class="cc-info__title">Erawat Pharma Limited</h3>
+              <span class="cc-info__bar" aria-hidden="true"></span>
             </div>
 
-            <div style="border-bottom: 1px solid #e2e8f0; padding-bottom: 1.5rem;">
-              <span style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--ink-500); margin-bottom: 0.35rem;">Direct Phone</span>
-              <a href="tel:+917316659100" style="font-family: var(--font-heading); font-size: 1.35rem; font-weight: 800; color: var(--green-900); text-decoration: none;">+91 731 6659100</a>
-              <span style="display: block; font-size: 0.825rem; color: var(--ink-500); margin-top: 0.25rem;">Monday to Saturday &bull; 9:30 AM &ndash; 6:30 PM IST</span>
+            <div class="cc-info__item">
+              <span class="cc-info__icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#1C552C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </span>
+              <div class="cc-info__body">
+                <p class="cc-info__text">
+                  12-C/FA, Scheme No. 94, Ring Road,<br>
+                  Near Pipliyahana Square, Indore &ndash; 452016,<br>
+                  Madhya Pradesh, India
+                </p>
+              </div>
             </div>
 
-            <div style="border-bottom: 1px solid #e2e8f0; padding-bottom: 1.5rem;">
-              <span style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--ink-500); margin-bottom: 0.35rem;">Email Communication</span>
-              <p style="margin: 0; line-height: 1.6;">
-                General: <a href="mailto:info@erawatgroup.com" style="color: var(--green-700); font-weight: 600; text-decoration: none;">info@erawatgroup.com</a><br>
-                Marketing &amp; Export: <a href="mailto:marketing@erawatgroup.com" style="color: var(--green-700); font-weight: 600; text-decoration: none;">marketing@erawatgroup.com</a>
-              </p>
+            <div class="cc-info__item">
+              <span class="cc-info__icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#1C552C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </span>
+              <div class="cc-info__body">
+                <span class="cc-info__label">Direct Phone</span>
+                <a href="tel:+917316659100" class="cc-info__phone">+91 731 6659100</a>
+                <span class="cc-info__sub">Monday to Saturday &bull; 9:30 AM &ndash; 6:30 PM IST</span>
+              </div>
             </div>
 
-            <div>
-              <span style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--ink-500); margin-bottom: 0.35rem;">Sampling &amp; Trials</span>
-              <p style="font-size: 0.95rem; color: var(--ink-700); line-height: 1.6; margin: 0 0 0.75rem;">
-                Need machine-test quantities dispatched to your manufacturing facility?
-              </p>
-              <a href="request-sample.html" class="btn-outline-white" style="color: var(--green-900); border-color: #cbd5e1;"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Request Sample Dispatch</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Request Sample Dispatch</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
+            <div class="cc-info__item">
+              <span class="cc-info__icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#1C552C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </span>
+              <div class="cc-info__body">
+                <span class="cc-info__label">Email Communication</span>
+                <p class="cc-info__text">
+                  General: <a href="mailto:info@erawatgroup.com" class="cc-info__link">info@erawatgroup.com</a><br>
+                  Marketing &amp; Export: <a href="mailto:marketing@erawatgroup.com" class="cc-info__link">marketing@erawatgroup.com</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="cc-info__item">
+              <span class="cc-info__icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#1C552C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 3h6M10 3v6l-4.5 7.8A2 2 0 0 0 7.2 20h9.6a2 2 0 0 0 1.7-3.2L14 9V3" />
+                  <path d="M7.5 15h9" />
+                </svg>
+              </span>
+              <div class="cc-info__body">
+                <span class="cc-info__label">Sampling &amp; Trials</span>
+                <p class="cc-info__text">Need machine-test quantities dispatched to your manufacturing facility?</p>
+                <a href="request-sample.html" class="cc-info__btn">
+                  <span>Request Sample Dispatch</span>
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 2L8 6L4 10" />
+                  </svg>
+                </a>
+              </div>
             </div>
           </div>
 
           <!-- Right: Direct Inquiry Form -->
-          <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: clamp(1.5rem, 3vw, 2.5rem); box-shadow: 0 4px 16px rgba(0,0,0,0.04);" data-aos="fade-left" data-aos-delay="150">
-            <h2 style="font-family: var(--font-heading); font-size: 1.65rem; font-weight: 800; color: var(--ink-950); margin: 0 0 0.5rem;">Send A Message</h2>
-            <p style="font-size: 0.95rem; color: var(--ink-500); margin: 0 0 1.5rem;">Fill out your technical requirements below. Our engineering and sales team will respond within 24 hours.</p>
-
-            <form id="contactPageForm" novalidate>
-              <div class="field-line" style="margin-bottom: 1rem;">
-                <label class="field-line__label" for="contactFullName">Full Name<span class="required-star">*</span></label>
-                <input class="field-line__input" type="text" id="contactFullName" name="fullName" placeholder="e.g. Rajesh Sharma" required>
+          <div class="cf-card" data-aos="fade-left" data-aos-delay="150">
+            <div class="cf-card__header">
+              <span class="cf-card__icon-box" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </span>
+              <span class="cf-card__header-sep" aria-hidden="true"></span>
+              <div class="cf-card__header-text">
+                <h2 class="cf-card__title" style="color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;">Send A Message</h2>
+                <p class="cf-card__subtitle">Fill out your technical requirements below. Our engineering and sales team will respond within 24 hours.</p>
               </div>
+            </div>
 
-              <div class="field-line" style="margin-bottom: 1rem;">
-                <label class="field-line__label" for="contactCompany">Company Name<span class="required-star">*</span></label>
-                <input class="field-line__input" type="text" id="contactCompany" name="company" placeholder="e.g. Medilife Formulations" required>
-              </div>
-
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
-                <div class="field-line">
-                  <label class="field-line__label" for="contactEmail">Work Email<span class="required-star">*</span></label>
-                  <input class="field-line__input" type="email" id="contactEmail" name="email" placeholder="name@company.com" required>
-                </div>
-                <div class="field-line">
-                  <label class="field-line__label" for="contactPhone">Phone Number<span class="required-star">*</span></label>
-                  <input class="field-line__input" type="tel" id="contactPhone" name="phone" placeholder="e.g. 9876543210" required>
-                </div>
-              </div>
-
-              <div class="field-line" style="margin-bottom: 1rem;">
-                <label class="field-line__label" for="contactCountry">Country<span class="required-star">*</span></label>
-                <input class="field-line__input" type="text" id="contactCountry" name="country" placeholder="e.g. India" required>
-              </div>
-
-              <!-- Interest Area (Chips) -->
-              <div class="field-line" style="margin-bottom: 1.25rem;">
-                <label class="field-line__label">Interest Area (Capsule Sizes)</label>
-                <div style="margin-top: 0.5rem;">
-                  <span style="font-size: 0.8rem; font-weight: 600; color: var(--ink-700); display: block; margin-bottom: 0.25rem;">Gelatin Sizes:</span>
-                  <div class="interest-minimal__chips" style="margin-bottom: 0.75rem;">
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="00"><span>00</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="0EL"><span>0EL</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="0"><span>0</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="1"><span>1</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="2"><span>2</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="3"><span>3</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="4"><span>4</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="gelatin_size" value="5"><span>5</span></label>
-                  </div>
-
-                  <span style="font-size: 0.8rem; font-weight: 600; color: var(--ink-700); display: block; margin-bottom: 0.25rem;">HPMC Vegetarian Sizes:</span>
-                  <div class="interest-minimal__chips">
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="00"><span>00</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="0EL"><span>0EL</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="0"><span>0</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="1"><span>1</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="2"><span>2</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="3"><span>3</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="4"><span>4</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="hpmc_size" value="5"><span>5</span></label>
+            <div class="cf-card__body">
+              <form id="contactPageForm">
+                <div class="cf-field">
+                  <label class="cf-label" for="contactFullName">Full Name<span class="required-star">*</span></label>
+                  <div class="cf-input-wrap">
+                    <span class="cf-input-icon" aria-hidden="true">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                      </svg>
+                    </span>
+                    <input class="cf-input" type="text" id="contactFullName" name="fullName" placeholder="e.g. Rajesh Sharma" required>
                   </div>
                 </div>
-              </div>
 
-              <div class="field-line" style="margin-bottom: 1.5rem;">
-                <label class="field-line__label" for="contactMessage">Your Message</label>
-                <textarea class="field-line__input field-line__textarea" id="contactMessage" name="message" rows="3" placeholder="Machine make and model, annual requirement, or custom colour details..."></textarea>
-              </div>
+                <div class="cf-field">
+                  <label class="cf-label" for="contactCompany">Company Name<span class="required-star">*</span></label>
+                  <div class="cf-input-wrap">
+                    <span class="cf-input-icon" aria-hidden="true">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="16" height="20" x="4" y="2" rx="2" ry="2" />
+                        <path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01" />
+                      </svg>
+                    </span>
+                    <input class="cf-input" type="text" id="contactCompany" name="company" placeholder="e.g. Medilife Formulations" required>
+                  </div>
+                </div>
 
-              <button type="submit" class="btn-gradient-pill" style="width: 100%;"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Send Message</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Message</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
-              <div class="form-status is-hidden" id="contactFormStatus" style="margin-top: 1rem;" role="status"></div>
-            </form>
+                <div class="cf-row-2">
+                  <div>
+                    <label class="cf-label" for="contactEmail">Work Email<span class="required-star">*</span></label>
+                    <div class="cf-input-wrap">
+                      <span class="cf-input-icon" aria-hidden="true">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect width="20" height="16" x="2" y="4" rx="2" />
+                          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                      </span>
+                      <input class="cf-input" type="email" id="contactEmail" name="email" placeholder="name@company.com" required>
+                    </div>
+                  </div>
+                  <div>
+                    <label class="cf-label" for="contactPhone">Phone Number<span class="required-star">*</span></label>
+                    <div class="cf-input-wrap">
+                      <span class="cf-input-icon" aria-hidden="true">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                      </span>
+                      <input class="cf-input" type="tel" id="contactPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cf-field">
+                  <label class="cf-label" for="contactCountry">Country<span class="required-star">*</span></label>
+                  <div class="cf-input-wrap">
+                    <span class="cf-input-icon" aria-hidden="true">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                        <path d="M2 12h20" />
+                      </svg>
+                    </span>
+                    <input class="cf-input cf-input--country" type="text" id="contactCountry" name="country" placeholder="e.g. India" list="contactCountryList" required>
+                    <datalist id="contactCountryList">
+                      <option value="India">
+                      <option value="United States">
+                      <option value="United Kingdom">
+                      <option value="Germany">
+                      <option value="United Arab Emirates">
+                    </datalist>
+                    <svg class="cf-input-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m4 6 4 4 4-4" />
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- Interest Area (Chips) -->
+                <div class="cf-interest">
+                  <div class="cf-interest__title">Interest Area (Capsule Sizes)</div>
+
+                  <div class="cf-size-row">
+                    <span class="cf-size-label">Gelatin Sizes:</span>
+                    <div class="cf-chips">
+                      <label class="cf-chip"><input type="checkbox" name="gelatin_size" value="00"><span>00</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="gelatin_size" value="0EL"><span>0EL</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="gelatin_size" value="0"><span>0</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="gelatin_size" value="1"><span>1</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="gelatin_size" value="2"><span>2</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="gelatin_size" value="3"><span>3</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="gelatin_size" value="4"><span>4</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="gelatin_size" value="5"><span>5</span></label>
+                    </div>
+                  </div>
+
+                  <div class="cf-size-row">
+                    <span class="cf-size-label">HPMC Vegetarian Sizes:</span>
+                    <div class="cf-chips">
+                      <label class="cf-chip"><input type="checkbox" name="hpmc_size" value="00"><span>00</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="hpmc_size" value="0EL"><span>0EL</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="hpmc_size" value="0"><span>0</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="hpmc_size" value="1"><span>1</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="hpmc_size" value="2"><span>2</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="hpmc_size" value="3"><span>3</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="hpmc_size" value="4"><span>4</span></label>
+                      <label class="cf-chip"><input type="checkbox" name="hpmc_size" value="5"><span>5</span></label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cf-field" style="margin-bottom: 1.35rem;">
+                  <label class="cf-label" for="contactMessage">Your Message</label>
+                  <div class="cf-input-wrap cf-input-wrap--textarea">
+                    <span class="cf-input-icon" aria-hidden="true">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        <path d="M8 10h.01M12 10h.01M16 10h.01" />
+                      </svg>
+                    </span>
+                    <textarea class="cf-input cf-textarea" id="contactMessage" name="message" rows="3" placeholder="Machine make and model, annual requirement, or custom colour details..."></textarea>
+                  </div>
+                </div>
+
+                <button type="submit" class="cf-submit">
+                  <span>Send Message</span>
+                  <svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 2L8 6L4 10" />
+                  </svg>
+                </button>
+                <div class="form-status is-hidden" id="contactFormStatus" style="margin-top: 1rem;" role="status"></div>
+              </form>
+            </div>
           </div>
         </div>
 
@@ -317,9 +910,9 @@
        
 
         <!-- 4. Real Facility Location Map & Directions -->
-        <div style="margin-top: var(--space-2xl);" data-aos="fade-up">
+        <div style="margin: var(--space-2xl) 0;" data-aos="fade-up">
           <span class="section-tag"><span class="section-tag__dot"></span>Location</span>
-          <h2 class="section-heading">Facility Location &amp; Directions</h2>
+          <h2 class="section-heading" style="color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;">Facility Location <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">&amp; Directions</span></h2>
           <div class="facility-map-bg-box">
             <!-- Real Interactive Google Map with Pinned Facility Location -->
             <iframe
@@ -368,7 +961,7 @@
             <div class="footer__brand-head">
               <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
                 <span class="brand__logo-wrap">
-                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
+                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
                 </span>
               </a>
             </div>
@@ -477,7 +1070,7 @@
       <button type="button" class="modal-close-btn" data-close-modal aria-label="Close modal">&times;</button>
       <h3 class="modal-title" id="inquiryModalTitle">Send Inquiry</h3>
       <p class="modal-lead">Connect directly with EPL India technical engineering specialists for formulation and machine support.</p>
-      <form class="modal-form" id="globalInquiryForm" novalidate>
+      <form class="modal-form" id="globalInquiryForm">
         <div class="field-line" style="margin-bottom: 0.85rem;">
           <label class="field-line__label" for="modalInqName">Full Name<span class="required-star">*</span></label>
           <input class="field-line__input" type="text" id="modalInqName" name="name" placeholder="e.g. Rajesh Sharma" required>
@@ -493,7 +1086,7 @@
           </div>
           <div class="field-line">
             <label class="field-line__label" for="modalInqPhone">Phone Number<span class="required-star">*</span></label>
-            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required>
+            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
           </div>
         </div>
         <div class="field-line" style="margin-bottom: 0.85rem;">

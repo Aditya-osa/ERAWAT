@@ -90,7 +90,7 @@
       <a class="brand" href="index.html" aria-label="Erawat Pharma Limited Home" data-aos="fade-down"
         data-aos-duration="600">
         <span class="brand__logo-wrap">
-          <img class="brand__logo" src="images/logo_1.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine"
+          <img class="brand__logo" src="images/logo_1.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine"
             width="180" height="48">
         </span>
       </a>
@@ -464,7 +464,7 @@
             <div class="footer__brand-head">
               <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
                 <span class="brand__logo-wrap">
-                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
+                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
                 </span>
               </a>
             </div>
@@ -573,7 +573,7 @@
       <button type="button" class="modal-close-btn" data-close-modal aria-label="Close modal">&times;</button>
       <h3 class="modal-title" id="inquiryModalTitle">Send Inquiry</h3>
       <p class="modal-lead">Connect directly with EPL India technical engineering specialists for formulation and machine support.</p>
-      <form class="modal-form" id="globalInquiryForm" novalidate>
+      <form class="modal-form" id="globalInquiryForm">
         <div class="field-line" style="margin-bottom: 0.85rem;">
           <label class="field-line__label" for="modalInqName">Full Name<span class="required-star">*</span></label>
           <input class="field-line__input" type="text" id="modalInqName" name="name" placeholder="e.g. Rajesh Sharma" required>
@@ -589,7 +589,7 @@
           </div>
           <div class="field-line">
             <label class="field-line__label" for="modalInqPhone">Phone Number<span class="required-star">*</span></label>
-            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required>
+            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
           </div>
         </div>
         <div class="field-line" style="margin-bottom: 0.85rem;">

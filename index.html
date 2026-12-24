@@ -483,9 +483,10 @@
       text-align: center;
     }
 
-    .mission-quote-mark {
+    #missionSection .mission-quote-mark {
       display: inline-block;
-      color: #9ed06c;
+      color: #9ed06c !important;
+      -webkit-text-fill-color: #9ed06c !important;
       font-family: Georgia, serif;
       font-size: 2.4em;
       line-height: 0;
@@ -494,22 +495,24 @@
       user-select: none;
     }
 
-    .mission-quote-mark--open {
+    #missionSection .mission-quote-mark--open {
       margin-right: 4px;
     }
 
-    .mission-quote-mark--close {
+    #missionSection .mission-quote-mark--close {
       margin-left: 4px;
       vertical-align: -0.32em;
     }
 
-    .mission-hl-green {
-      color: #1C552C;
+    #missionSection .mission-hl-green {
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
       font-weight: 700;
     }
 
-    .mission-hl-orange {
-      color: #f36f0b;
+    #missionSection .mission-hl-orange {
+      color: #f36f0b !important;
+      -webkit-text-fill-color: #f36f0b !important;
       font-weight: 700;
     }
 
@@ -1086,6 +1089,27 @@
       }
     }
 
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .site-footer {
+        background: #06421d url('images/footer-bg.jpg') center bottom / 155% 100% no-repeat !important;
+      }
+    }
+
+    @media (max-width: 1023px) {
+      .footer__badge-item {
+        border-right: 0;
+        padding-right: 0;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .footer__badges {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+        gap: 0.85rem 1rem;
+      }
+    }
+
     @media (max-width: 767px) {
       .footer__wave {
         height: 50px;
@@ -1254,7 +1278,7 @@
     }
 
     /* --------------------------------------------------------------------------
-       ANIMATION 1: 4-SCENE 3D SCROLL BANNER (.ez) — FROM animationsection/erawat-banner-4.html
+       ANIMATION 1: 4-SCENE 3D SCROLL BANNER (.ez) â€” FROM animationsection/erawat-banner-4.html
        -------------------------------------------------------------------------- */
     .ez {
       position: relative;
@@ -1340,7 +1364,7 @@
     }
 
     .ez-t.f {
-      max-width: min(560px, 43vw);
+      max-width: min(500px, 39vw);
     }
 
     .ez-t.f h2 {
@@ -1352,6 +1376,10 @@
     .ez-t:not(.s) h1,
     .ez-t:not(.s) h2 {
       color: #bd2920;
+    }
+
+    .ez-t.h h2 {
+      color: #1C552C;
     }
 
     .ez-t:not(.s) p {
@@ -1404,7 +1432,7 @@
       width: 62vw;
       height: 320px;
       margin-left: -31vw;
-      background: radial-gradient(ellipse at 50% 45%, #ffffff 42%, #e6f2ff 82%, #d4e8ff 100%);
+      background: radial-gradient(ellipse at 50% 45%, #edf0f4 35%, #dfe4ec 78%, #cfd6e0 100%);
       border: 2px solid #0b5ed7;
       border-radius: clamp(20px, 2.2vw, 30px);
       opacity: 0;
@@ -1442,11 +1470,11 @@
     .ez-wheel {
       position: absolute;
       z-index: 4;
-      right: 9vw;
+      right: clamp(48px, 6vw, 9vw);
       top: 50%;
-      width: min(76vh, 48vw, 600px);
+      width: min(70vh, 42vw, 560px);
       aspect-ratio: 1;
-      margin-top: calc(min(76vh, 48vw, 600px) / -2);
+      margin-top: calc(min(70vh, 42vw, 560px) / -2);
       opacity: 0;
       pointer-events: none;
       will-change: transform, opacity;
@@ -1576,13 +1604,13 @@
       }
 
       .ez-t.f {
-        max-width: min(460px, 42vw);
+        max-width: min(440px, 40vw);
       }
 
       .ez-wheel {
-        right: 4vw;
-        width: min(68vh, 42vw, 480px);
-        margin-top: calc(min(68vh, 42vw, 480px) / -2);
+        right: 52px;
+        width: min(64vh, 40vw, 450px);
+        margin-top: calc(min(64vh, 40vw, 450px) / -2);
       }
     }
 
@@ -1593,15 +1621,18 @@
 
       .ez-t {
         left: 4vw;
-        right: 4vw;
+        right: auto;
         top: auto;
         bottom: 58px;
-        max-width: none;
+        max-width: min(360px, 92vw);
         padding: 16px 18px;
       }
 
       .ez-t.f {
-        max-width: none;
+        left: 0;
+        right: 0;
+        margin-inline: auto;
+        max-width: min(420px, 90vw);
       }
 
       .ez-t h1,
@@ -1617,7 +1648,10 @@
       }
 
       .ez-t.s {
-        top: 24px;
+        left: 0;
+        right: 0;
+        max-width: none;
+        top: clamp(24px, 28vh, 280px);
         bottom: auto;
       }
 
@@ -1630,10 +1664,10 @@
       .ez-wheel {
         right: auto;
         left: 50%;
-        width: min(84vw, 40vh);
-        margin-left: calc(min(84vw, 40vh) / -2);
-        top: 27%;
-        margin-top: calc(min(84vw, 40vh) / -2);
+        width: min(78vw, 42vh, 400px);
+        margin-left: calc(min(78vw, 42vh, 400px) / -2);
+        top: 29%;
+        margin-top: calc(min(78vw, 42vh, 400px) / -2);
       }
 
       .ez-dots span {
@@ -1666,10 +1700,10 @@
       }
 
       .ez-wheel {
-        width: min(76vw, 34vh);
-        margin-left: calc(min(76vw, 34vh) / -2);
-        top: 24%;
-        margin-top: calc(min(76vw, 34vh) / -2);
+        width: min(74vw, 34vh, 300px);
+        margin-left: calc(min(74vw, 34vh, 300px) / -2);
+        top: 26%;
+        margin-top: calc(min(74vw, 34vh, 300px) / -2);
       }
     }
 
@@ -1679,10 +1713,10 @@
       }
 
       .ez-wheel {
-        width: min(72vw, 30vh);
-        margin-left: calc(min(72vw, 30vh) / -2);
-        top: 36%;
-        margin-top: calc(min(72vw, 30vh) / -2);
+        width: min(68vw, 28vh);
+        margin-left: calc(min(68vw, 28vh) / -2);
+        top: 25%;
+        margin-top: calc(min(68vw, 28vh) / -2);
       }
 
       .ez-t {
@@ -1704,7 +1738,7 @@
     }
 
     /* --------------------------------------------------------------------------
-       ANIMATION 2: WHY YOU SHOULD BUY FROM US (.ew) — animationsection/erawat-why.html + index.html cards
+       ANIMATION 2: WHY YOU SHOULD BUY FROM US (.ew) â€” animationsection/erawat-why.html + index.html cards
        -------------------------------------------------------------------------- */
     .ew {
       position: relative;
@@ -1817,10 +1851,9 @@
       position: absolute;
       right: 0;
       bottom: 0;
-      width: 64px;
-      height: 64px;
-      background: #67b922;
-      border-top-left-radius: 100%;
+      width: 96px;
+      height: 90px;
+      background: radial-gradient(100% 100% at 0 0, transparent 98.5%, #67b922 100%);
       pointer-events: none;
       z-index: 1;
     }
@@ -1860,13 +1893,13 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-width: 70px !important;
-      height: 40px !important;
-      padding: 0 14px 2px 12px !important;
-      border-radius: 0 0 26px 0 !important;
+      min-width: 84px !important;
+      height: 48px !important;
+      padding: 0 16px 2px 14px !important;
+      border-radius: 0 0 32px 0 !important;
       background: #1C552C !important;
       font-weight: 700;
-      font-size: 1.02rem !important;
+      font-size: 1.12rem !important;
       letter-spacing: 0.02em;
       color: #ffffff;
       z-index: 5;
@@ -1878,9 +1911,9 @@
       position: absolute;
       top: 100%;
       left: 0;
-      width: 18px;
-      height: 18px;
-      background: radial-gradient(circle at 100% 100%, transparent 17.5px, #1C552C 18px);
+      width: 24px;
+      height: 24px;
+      background: radial-gradient(100% 100% at 100% 100%, transparent 98.5%, #1C552C 100%);
       border: none !important;
       pointer-events: none;
     }
@@ -2095,26 +2128,28 @@
       }
 
       .ew-row {
-        display: block;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.15rem;
         margin-top: 8px;
-        height: clamp(300px, 48vh, 360px);
+        height: auto;
       }
 
       .ew-card.mfg-card {
-        position: absolute;
-        top: 0;
-        bottom: 0;
+        position: relative;
+        top: auto;
+        bottom: auto;
         min-height: 0 !important;
         height: auto !important;
-        left: 50%;
-        width: 82vw;
-        margin-left: -41vw;
+        left: auto;
+        width: 100%;
+        margin-left: 0;
       }
 
       .mfg-card__badge {
-        min-width: 58px !important;
-        height: 34px !important;
-        font-size: 0.88rem !important;
+        min-width: 68px !important;
+        height: 40px !important;
+        font-size: 0.96rem !important;
       }
 
       .mfg-card__icon-circle {
@@ -2127,28 +2162,27 @@
       }
 
       .ew-card.mfg-card::after {
-        width: 48px;
-        height: 48px;
+        width: 68px;
+        height: 64px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .ew-card.mfg-card .mfg-card__icon-col {
+        align-self: flex-end;
+        padding-right: 0;
+        margin-right: 0.85rem;
       }
     }
 
     @media (max-width: 374px) {
-      .ew-row {
-        height: clamp(310px, 52vh, 370px);
-      }
-
-      .ew-card.mfg-card {
-        width: 90vw !important;
-        margin-left: -45vw !important;
-      }
-
       #missionSection .mission-card__text {
         font-size: 1.1rem !important;
       }
     }
 
     /* --------------------------------------------------------------------------
-       ANIMATION 3: WHO WE ARE (.ww) — animationsection/erawat-who.html + index.html
+       ANIMATION 3: WHO WE ARE (.ww) â€” animationsection/erawat-who.html + index.html
        -------------------------------------------------------------------------- */
     .ww {
       position: relative;
@@ -2211,6 +2245,8 @@
     .ww h2 .w > span {
       display: inline-block;
       will-change: transform;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
     }
 
     .ww h2 .w:last-child > span {
@@ -2515,7 +2551,7 @@
     @media (max-width: 1439px) {
       .ww-features {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 12px 18px;
       }
     }
@@ -2662,7 +2698,7 @@
     }
 
     /* --------------------------------------------------------------------------
-       ANIMATION 4: PLANT & TECHNOLOGY (.pv) — animationsection/erawat-plant.html + index.html
+       ANIMATION 4: PLANT & TECHNOLOGY (.pv) â€” animationsection/erawat-plant.html + index.html
        -------------------------------------------------------------------------- */
     .pv {
       position: relative;
@@ -2734,6 +2770,13 @@
     .pv h2 .w > span {
       display: inline-block;
       will-change: transform;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
+    }
+
+    .pv h2 .w:nth-child(n+3) > span {
+      color: #f36f0b !important;
+      -webkit-text-fill-color: #f36f0b !important;
     }
 
     .pv-head-right {
@@ -2896,15 +2939,44 @@
       color: rgba(255, 255, 255, 0.88);
     }
 
-    @media (max-width: 767px) {
+    @media (max-width: 1023px) {
+      .pv {
+        height: auto;
+      }
+
       .pv-pin {
-        min-height: 460px;
+        position: relative;
+        top: auto;
+        height: auto;
+        min-height: 0;
+        padding: 2.5rem 0;
       }
 
       .pv-head {
         flex-direction: column;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+
+      .pv-head-right {
         gap: 10px;
-        margin-bottom: 12px;
+      }
+
+      .pv-slot {
+        aspect-ratio: 16 / 9;
+        min-height: 220px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .pv-pin {
+        min-height: 0;
+        padding: 2rem 0;
+      }
+
+      .pv-head {
+        gap: 10px;
+        margin-bottom: 14px;
       }
 
       .pv-head-right {
@@ -3248,7 +3320,7 @@
       <a class="brand" href="index.html" aria-label="Erawat Pharma Limited Home" data-aos="fade-down"
         data-aos-duration="600">
         <span class="brand__logo-wrap">
-          <img class="brand__logo" src="images/logo_1.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine"
+          <img class="brand__logo" src="images/logo_1.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine"
             width="180" height="48">
         </span>
       </a>
@@ -3824,9 +3896,13 @@
           panel.style.transform = 'translate3d(0,0,0) scaleX(' + qss(l3 * 2.2).toFixed(4) + ')';
           var base = -.68, asp = W / H, halfW = halfH * asp, spacing = fwid / 7 * 2 * halfW, s0 = Math.min(.44, .62 * spacing);
           var lblTopBase = H / 2 * (1 - base / halfH) + 16;
-          var minPanelTop = (texts[2] ? texts[2].offsetTop + texts[2].offsetHeight : 140) + (nar ? 16 : 24);
-          var panelTop = Math.max(minPanelTop, H / 2 * (1 - (base + 3.45 * s0) / halfH) - (nar ? 14 : 20));
+          var txtH = texts[2] ? texts[2].offsetHeight : 110;
+          var gap = nar ? 14 : 18;
+          var panelTop = Math.max(txtH + gap + 12, H / 2 * (1 - (base + 3.45 * s0) / halfH) - (nar ? 14 : 20));
           var panelBot = lblTopBase + (nar ? 38 : 46);
+          if (texts[2]) {
+            texts[2].style.top = Math.max(12, panelTop - txtH - gap).toFixed(1) + 'px';
+          }
           panel.style.top = panelTop.toFixed(1) + 'px';
           panel.style.height = Math.max(170, panelBot - panelTop).toFixed(1) + 'px';
           for (k = 0; k < 8; k++) {
@@ -4100,9 +4176,11 @@
           dirty = true;
         }
 
+        function hdrH() { return window.__erawatHdrH ? window.__erawatHdrH() : 0; }
+
         function sampleTargets() {
           var r = sec.getBoundingClientRect();
-          tp = cl((innerHeight * .92 - r.top) / Math.max(1, r.height + innerHeight * .25));
+          tp = innerWidth < 1024 ? 1 : cl((innerHeight * .92 - r.top) / Math.max(1, r.height + innerHeight * .25));
           te = cl((innerHeight - r.top) / (innerHeight * .65));
           dirty = true;
         }
@@ -4142,31 +4220,11 @@
           sub.style.opacity = reduce ? 1 : sE.toFixed(4);
           sub.style.transform = 'translate3d(0,' + (reduce ? 0 : (1 - sE) * 16).toFixed(2) + 'px,0)';
 
-          /* staggered deal (no scroll-spotlight pop/tilt) */
-          var s = cl((p - .35) / .57, 0, 1) * 2;
-
-          cards.forEach(function (c, n) {
-            var dn = reduce ? 1 : qss((p - .02 - n * .032) / .27),
-              f = 0,
-              dx = nar ? 0 : (lay.rc - lay.cx[n]) * (1 - dn),
-              ro = n - 1,
-              sc = .88 + .12 * dn,
-              ry = -ro * 22 * (1 - dn),
-              rz = ro * 4.5 * (1 - dn),
-              rx = 0,
-              dy = (1 - dn) * 38,
-              op = reduce ? 1 : qss(enter * 2.4 - .45 - n * .08);
-
-            if (nar) {
-              var o = n - s;
-              dx = o * W * .88 * (.14 + .86 * dn);
-              ry = -ro * 16 * (1 - dn) + o * -14;
-              op *= 1 - .55 * Math.min(1, Math.abs(o));
-              sc *= 1 - .08 * Math.min(1, Math.abs(o));
-            }
-            c.style.transform = 'translate3d(' + dx.toFixed(2) + 'px,' + dy.toFixed(2) + 'px,0px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) rotateZ(' + rz.toFixed(2) + 'deg) scale(' + sc.toFixed(4) + ')';
-            c.style.opacity = op.toFixed(4);
-            c.style.zIndex = nar ? 10 - Math.round(Math.abs(n - s)) : n == 1 ? 3 : 2;
+          /* static cards (no scroll animation) */
+          cards.forEach(function (c) {
+            c.style.transform = '';
+            c.style.opacity = '1';
+            c.style.zIndex = '';
             c.classList.remove('is-spot');
           });
         }
@@ -4332,9 +4390,11 @@
         }).join(' ');
         var ws = [].slice.call(h2.querySelectorAll('.w>span'));
 
+        function hdrH() { return window.__erawatHdrH ? window.__erawatHdrH() : 0; }
+
         function sampleTargets() {
           var r = sec.getBoundingClientRect();
-          tp = cl((innerHeight * .92 - r.top) / Math.max(1, r.height + innerHeight * .25));
+          tp = innerWidth < 1024 ? 1 : cl((innerHeight * .92 - r.top) / Math.max(1, r.height + innerHeight * .25));
           te = cl((innerHeight - r.top) / (innerHeight * .65));
           dirty = true;
         }
@@ -4363,21 +4423,22 @@
         ];
 
         function renderFrame() {
-          var p = sp, nar = innerWidth < 900, enter = se;
-          var u = nar ? p * 3.1 : enter * .55 + p * 1.95;
+          var p = sp, nar = innerWidth < 1024, enter = se;
+          var flat = reduce || nar;
+          var u = enter * .55 + p * 1.95;
 
-          var cU = qss(u * 2.2);
-          chip.style.opacity = reduce ? 1 : cU.toFixed(4);
-          chip.style.transform = 'translate3d(0,' + (reduce ? 0 : (1 - cU) * 14).toFixed(2) + 'px,0)';
+          var cU = flat ? 1 : qss(u * 2.2);
+          chip.style.opacity = flat ? 1 : cU.toFixed(4);
+          chip.style.transform = flat ? '' : 'translate3d(0,' + ((1 - cU) * 14).toFixed(2) + 'px,0)';
           ws.forEach(function (w, n) {
-            var wu = outQuart(cl(u * 2.4 - .26 - n * .24));
-            w.style.transform = 'translate3d(0,' + (reduce ? 0 : (1 - wu) * 112).toFixed(2) + '%,0)';
+            var wu = flat ? 1 : outQuart(cl(u * 2.4 - .26 - n * .24));
+            w.style.transform = flat ? '' : 'translate3d(0,' + ((1 - wu) * 112).toFixed(2) + '%,0)';
           });
 
           /* scrubbed paragraph spanning clean 0.04..0.64 range */
-          var N = sw.length, sc = cl((p - .04) / (nar ? .38 : .58)) * N;
+          var N = sw.length, sc = cl((p - .04) / .58) * N;
           for (var n = 0; n < N; n++) {
-            var ov = reduce ? 1 : (.28 + .72 * qss(sc - n + .6));
+            var ov = flat ? 1 : (.28 + .72 * qss(sc - n + .6));
             if (Math.abs(ov - swLast[n]) > .004) {
               swLast[n] = ov;
               sw[n].style.opacity = ov.toFixed(3);
@@ -4385,9 +4446,9 @@
           }
 
           /* button glide */
-          var b = qss((p - (nar ? .2 : .42)) / .16);
-          btnWrap.style.opacity = reduce ? 1 : b.toFixed(4);
-          btnWrap.style.transform = 'translate3d(0,' + (reduce ? 0 : (1 - b) * 18).toFixed(2) + 'px,0)';
+          var b = flat ? 1 : qss((p - .42) / .16);
+          btnWrap.style.opacity = flat ? 1 : b.toFixed(4);
+          btnWrap.style.transform = flat ? '' : 'translate3d(0,' + ((1 - b) * 18).toFixed(2) + 'px,0)';
 
           /* keep hover-driven split on desktop; only force open when prefers-reduced-motion */
           if (lwhCard && reduce) {
@@ -4395,14 +4456,13 @@
           }
 
           /* tiles fly smoothly into 2x2 grid with damped 3D tilt + parallax */
-          var fScale = nar ? .45 : 1;
           tiles.forEach(function (tl, k) {
-            var a = reduce ? 1 : qss(u * 1.95 - k * .15 - .08),
+            var a = flat ? 1 : qss(u * 1.95 - k * .15 - .08),
               F = FROM[k], m = 1 - a, dz = (k % 2 ? 1 : -1) * 20;
-            tl.style.opacity = a.toFixed(4);
-            tl.style.transform = 'translate3d(' + (F[0] * fScale * m).toFixed(2) + 'px,' + (F[1] * fScale * m).toFixed(2) + 'px,' + (-260 * m + a * dz * smx * 2).toFixed(2) + 'px) rotateX(' + (F[3] * m - smy * 6 * a).toFixed(2) + 'deg) rotateY(' + (F[4] * m + smx * 8 * a).toFixed(2) + 'deg) rotateZ(' + (F[2] * m).toFixed(2) + 'deg) scale(' + (.62 + .38 * a).toFixed(4) + ')';
+            tl.style.opacity = flat ? 1 : a.toFixed(4);
+            tl.style.transform = flat ? '' : 'translate3d(' + (F[0] * m).toFixed(2) + 'px,' + (F[1] * m).toFixed(2) + 'px,' + (-260 * m + a * dz * smx * 2).toFixed(2) + 'px) rotateX(' + (F[3] * m - smy * 6 * a).toFixed(2) + 'deg) rotateY(' + (F[4] * m + smx * 8 * a).toFixed(2) + 'deg) rotateZ(' + (F[2] * m).toFixed(2) + 'deg) scale(' + (.62 + .38 * a).toFixed(4) + ')';
           });
-          text.style.transform = 'translate3d(0,' + ((.5 - p) * 14).toFixed(2) + 'px,0)';
+          text.style.transform = flat ? '' : 'translate3d(0,' + ((.5 - p) * 14).toFixed(2) + 'px,0)';
         }
         renderFrame();
         if (touchBtn && lwhCard) {
@@ -4553,7 +4613,7 @@
           a1h = a1[1];
           s0 = a1w > 0 ? a0[0] / a1w : 1;
 
-          /* Set final image dimensions ONCE here — zero width/height/left/top mutation in rAF */
+          /* Set final image dimensions ONCE here â€” zero width/height/left/top mutation in rAF */
           img.style.width = a1w.toFixed(1) + 'px';
           img.style.height = a1h.toFixed(1) + 'px';
           dirty = true;
@@ -4564,9 +4624,11 @@
         measure();
         setTimeout(measure, 400);
 
+        function hdrH() { return window.__erawatHdrH ? window.__erawatHdrH() : 0; }
+
         function sampleTargets() {
           var r = sec.getBoundingClientRect();
-          tp = cl((innerHeight * .92 - r.top) / Math.max(1, r.height + innerHeight * .25));
+          tp = innerWidth < 1024 ? 1 : cl((innerHeight * .92 - r.top) / Math.max(1, r.height + innerHeight * .25));
           te = cl((innerHeight - r.top) / (innerHeight * .65));
           dirty = true;
         }
@@ -4597,25 +4659,25 @@
         }
 
         function renderFrame() {
-          var p = sp, enter = se, nar = innerWidth < 768;
+          var p = sp, enter = se, nar = innerWidth < 1024;
 
-          /* heading reveal on arrival */
-          var cE = qss(enter * 2.8 - .45),
-            sE = qss(enter * 2.8 - 1.3);
-          chip.style.opacity = reduce ? 1 : cE.toFixed(4);
-          chip.style.transform = 'translate3d(0,' + (reduce ? 0 : (1 - cE) * 12).toFixed(2) + 'px,0)';
+          /* heading reveal on arrival (always full opacity on tablet/phone) */
+          var cE = nar ? 1 : qss(enter * 2.8 - .45),
+            sE = nar ? 1 : qss(enter * 2.8 - 1.3);
+          chip.style.opacity = (reduce || nar) ? 1 : cE.toFixed(4);
+          chip.style.transform = (reduce || nar) ? '' : 'translate3d(0,' + ((1 - cE) * 12).toFixed(2) + 'px,0)';
           ws.forEach(function (w, n) {
-            var we = outQuart(cl(enter * 3.1 - .65 - n * .18));
-            w.style.transform = 'translate3d(0,' + (reduce ? 0 : (1 - we) * 112).toFixed(2) + '%,0)';
+            var we = nar ? 1 : outQuart(cl(enter * 3.1 - .65 - n * .18));
+            w.style.transform = (reduce || nar) ? '' : 'translate3d(0,' + ((1 - we) * 112).toFixed(2) + '%,0)';
           });
-          subWrap.style.opacity = reduce ? 1 : sE.toFixed(4);
-          subWrap.style.transform = 'translate3d(0,' + (reduce ? 0 : (1 - sE) * 14).toFixed(2) + 'px,0)';
+          subWrap.style.opacity = (reduce || nar) ? 1 : sE.toFixed(4);
+          subWrap.style.transform = (reduce || nar) ? '' : 'translate3d(0,' + ((1 - sE) * 14).toFixed(2) + 'px,0)';
 
-          /* expand the rounded preview cleanly via clipPath + GPU transform */
-          var e = qss((p - .05) / .5), out = qss((p - .07) / .3);
-          head.style.opacity = (1 - out).toFixed(4);
-          head.style.transform = 'translate3d(0,' + (-out * 42).toFixed(2) + 'px,0)';
-          head.style.pointerEvents = out > .5 ? 'none' : 'auto';
+          /* expand the rounded preview cleanly via clipPath + GPU transform (desktop only) */
+          var e = nar ? 0 : qss((p - .05) / .5), out = nar ? 0 : qss((p - .07) / .3);
+          head.style.opacity = nar ? '1' : (1 - out).toFixed(4);
+          head.style.transform = nar ? '' : 'translate3d(0,' + (-out * 42).toFixed(2) + 'px,0)';
+          head.style.pointerEvents = (!nar && out > .5) ? 'none' : 'auto';
 
           var ins0 = (Math.max(0, S.t) * (1 - e)).toFixed(1),
             ins1 = (Math.max(0, W - S.l - S.w) * (1 - e)).toFixed(1),
@@ -4756,7 +4818,7 @@
               </p>
             </div>
 
-            <form class="editorial-form" id="inquiryForm" novalidate>
+            <form class="editorial-form" id="inquiryForm">
               <!-- Row 1: Name* & Company Name* -->
               <div class="form-grid-row--2">
                 <div class="field-line">
@@ -4797,7 +4859,7 @@
                   <span class="field-input-wrap">
                     <svg class="field-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                     <input class="field-line__input" type="tel" id="phoneNumber" name="phoneNumber"
-                      placeholder="e.g. 9876543210" autocomplete="tel" required>
+                      placeholder="e.g. 9876543210" autocomplete="tel" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
                   </span>
                   <span class="field__error" id="phoneNumberError" aria-live="polite"></span>
                 </div>
@@ -4946,7 +5008,7 @@
             <div class="footer__brand-head">
               <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
                 <span class="brand__logo-wrap">
-                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
+                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
                 </span>
               </a>
             </div>
@@ -5071,7 +5133,7 @@
       <button type="button" class="modal-close-btn" data-close-modal aria-label="Close modal">&times;</button>
       <h3 class="modal-title" id="inquiryModalTitle">Send Inquiry</h3>
       <p class="modal-lead">Connect directly with EPL India technical engineering specialists for formulation and machine support.</p>
-      <form class="modal-form" id="globalInquiryForm" novalidate>
+      <form class="modal-form" id="globalInquiryForm">
         <div class="field-line" style="margin-bottom: 0.85rem;">
           <label class="field-line__label" for="modalInqName">Full Name<span class="required-star">*</span></label>
           <input class="field-line__input" type="text" id="modalInqName" name="name" placeholder="e.g. Rajesh Sharma" required>
@@ -5087,7 +5149,7 @@
           </div>
           <div class="field-line">
             <label class="field-line__label" for="modalInqPhone">Phone Number<span class="required-star">*</span></label>
-            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required>
+            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
           </div>
         </div>
         <div class="field-line" style="margin-bottom: 0.85rem;">

@@ -688,7 +688,7 @@
     }
 
     /* --------------------------------------------------------------------------
-       ANIMATION 1: 4-SCENE 3D SCROLL BANNER (.ez) — FROM animationsection/erawat-banner-4.html
+       ANIMATION 1: 4-SCENE 3D SCROLL BANNER (.ez) â€” FROM animationsection/erawat-banner-4.html
        -------------------------------------------------------------------------- */
     .ez {
       position: relative;
@@ -1034,7 +1034,7 @@
     }
 
     /* --------------------------------------------------------------------------
-       ANIMATION 2: WHY YOU SHOULD BUY FROM US (.ew) — animationsection/erawat-why.html + index.html cards
+       ANIMATION 2: WHY YOU SHOULD BUY FROM US (.ew) â€” animationsection/erawat-why.html + index.html cards
        -------------------------------------------------------------------------- */
     .ew {
       position: relative;
@@ -1385,7 +1385,7 @@
     }
 
     /* --------------------------------------------------------------------------
-       ANIMATION 3: WHO WE ARE (.ww) — animationsection/erawat-who.html + index.html
+       ANIMATION 3: WHO WE ARE (.ww) â€” animationsection/erawat-who.html + index.html
        -------------------------------------------------------------------------- */
     .ww {
       position: relative;
@@ -1542,7 +1542,7 @@
     }
 
     /* --------------------------------------------------------------------------
-       ANIMATION 4: PLANT & TECHNOLOGY (.pv) — animationsection/erawat-plant.html + index.html
+       ANIMATION 4: PLANT & TECHNOLOGY (.pv) â€” animationsection/erawat-plant.html + index.html
        -------------------------------------------------------------------------- */
     .pv {
       position: relative;
@@ -2060,7 +2060,7 @@
 
 <body>
   <!-- ====================================================================
-       PAGE LOADER (ERAWAT ANIMATED SVG — INDEX-BANNER4 COLORS)
+       PAGE LOADER (ERAWAT ANIMATED SVG â€” INDEX-BANNER4 COLORS)
        ==================================================================== -->
   <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading Erawat Pharma Limited">
     <div class="page-loader__content">
@@ -2182,7 +2182,7 @@
       <a class="brand" href="index.html" aria-label="Erawat Pharma Limited Home" data-aos="fade-down"
         data-aos-duration="600">
         <span class="brand__logo-wrap">
-          <img class="brand__logo" src="images/logo_1.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine"
+          <img class="brand__logo" src="images/logo_1.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine"
             width="180" height="48">
         </span>
       </a>
@@ -3334,7 +3334,7 @@
           a1h = a1[1];
           s0 = a1w > 0 ? a0[0] / a1w : 1;
 
-          /* Set final image dimensions ONCE here — zero width/height/left/top mutation in rAF */
+          /* Set final image dimensions ONCE here â€” zero width/height/left/top mutation in rAF */
           img.style.width = a1w.toFixed(1) + 'px';
           img.style.height = a1h.toFixed(1) + 'px';
           dirty = true;
@@ -3494,7 +3494,7 @@
               </p>
             </div>
 
-            <form class="editorial-form" id="inquiryForm" novalidate>
+            <form class="editorial-form" id="inquiryForm">
               <!-- Row 1: Name* & Company Name* -->
               <div class="form-grid-row--2">
                 <div class="field-line">
@@ -3524,7 +3524,7 @@
                 <div class="field-line">
                   <label class="field-line__label" for="phoneNumber">10 Digit Contact Number<span class="required-star">*</span></label>
                   <input class="field-line__input" type="tel" id="phoneNumber" name="phoneNumber"
-                    placeholder="e.g. 9876543210" autocomplete="tel" required>
+                    placeholder="e.g. 9876543210" autocomplete="tel" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
                   <span class="field__error" id="phoneNumberError" aria-live="polite"></span>
                 </div>
               </div>
@@ -3660,7 +3660,7 @@
         <div class="footer__brand">
           <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
             <span class="brand__logo-wrap">
-              <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="180" height="48">
+              <img class="brand__logo" src="images/logo-white.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine" width="180" height="48">
             </span>
           </a>
           <p class="footer__desc">
@@ -3734,7 +3734,7 @@
       <button type="button" class="modal-close-btn" data-close-modal aria-label="Close modal">&times;</button>
       <h3 class="modal-title" id="inquiryModalTitle">Send Inquiry</h3>
       <p class="modal-lead">Connect directly with EPL India technical engineering specialists for formulation and machine support.</p>
-      <form class="modal-form" id="globalInquiryForm" novalidate>
+      <form class="modal-form" id="globalInquiryForm">
         <div class="field-line" style="margin-bottom: 0.85rem;">
           <label class="field-line__label" for="modalInqName">Full Name<span class="required-star">*</span></label>
           <input class="field-line__input" type="text" id="modalInqName" name="name" placeholder="e.g. Rajesh Sharma" required>
@@ -3750,7 +3750,7 @@
           </div>
           <div class="field-line">
             <label class="field-line__label" for="modalInqPhone">Phone Number<span class="required-star">*</span></label>
-            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required>
+            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
           </div>
         </div>
         <div class="field-line" style="margin-bottom: 0.85rem;">

@@ -41,6 +41,85 @@
   }
 
   /* ------------------------------------------------------------------------
+     1b. SHARED FORM VALIDATION HELPERS
+     ------------------------------------------------------------------------ */
+  function getFieldErrorEl(input) {
+    if (input.id) {
+      const byId = document.getElementById(input.id + "Error");
+      if (byId) return byId;
+    }
+    const container = input.closest(".field-line") || input.parentElement;
+    if (!container) return null;
+    let err = container.querySelector(".field__error");
+    if (!err) {
+      err = document.createElement("span");
+      err.className = "field__error";
+      err.setAttribute("aria-live", "polite");
+      container.appendChild(err);
+    }
+    return err;
+  }
+
+  function setFieldValidity(input, isValid, message) {
+    input.classList.toggle("is-invalid", !isValid);
+    input.setAttribute("aria-invalid", String(!isValid));
+    const errorEl = getFieldErrorEl(input);
+    if (errorEl) {
+      errorEl.textContent = isValid ? "" : message;
+    }
+  }
+
+  function validateFormInput(input) {
+    if (input.type === "checkbox") {
+      const ok = !input.hasAttribute("required") || input.checked;
+      setFieldValidity(input, ok, "This field is required.");
+      return ok;
+    }
+    const value = input.value.trim();
+    if (input.hasAttribute("required") && !value) {
+      setFieldValidity(input, false, "This field is required.");
+      return false;
+    }
+    if (value && input.type === "email") {
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+        setFieldValidity(input, false, "Enter a valid email address.");
+        return false;
+      }
+    }
+    if (value && input.type === "tel") {
+      const digitsOnly = value.replace(/\D/g, "");
+      if (digitsOnly.length !== 10) {
+        setFieldValidity(input, false, "Enter a valid 10-digit contact number.");
+        return false;
+      }
+    }
+    setFieldValidity(input, true, "");
+    return true;
+  }
+
+  function bindBlurValidation(form) {
+    form.querySelectorAll("input, textarea, select").forEach(function (inp) {
+      if (inp.type === "hidden" || inp.type === "checkbox" || inp.type === "radio" || inp.type === "file") return;
+      inp.addEventListener("blur", function () {
+        validateFormInput(inp);
+      });
+    });
+  }
+
+  function validateFormFields(form) {
+    let allValid = true;
+    let firstInvalid = null;
+    form.querySelectorAll("input[required], textarea[required], select[required], input[type='email'], input[type='tel']").forEach(function (inp) {
+      if (inp.type === "hidden" || inp.type === "file") return;
+      if (!validateFormInput(inp)) {
+        allValid = false;
+        if (!firstInvalid) firstInvalid = inp;
+      }
+    });
+    return { allValid: allValid, firstInvalid: firstInvalid };
+  }
+
+  /* ------------------------------------------------------------------------
      2. INQUIRY FORM VALIDATION
      ------------------------------------------------------------------------ */
   function initInquiryForm() {
@@ -59,77 +138,44 @@
       });
     }
 
-    const requiredIds = [
-      "fullName",
-      "companyName",
-      "designation",
-      "workEmail",
-      "country",
-      "city",
-      "phoneNumber"
-    ];
+    bindBlurValidation(form);
 
-    function setFieldValidity(input, isValid, message) {
-      const errorEl = document.getElementById(input.id + "Error");
-      input.classList.toggle("is-invalid", !isValid);
-      input.setAttribute("aria-invalid", String(!isValid));
-      if (errorEl) {
-        errorEl.textContent = isValid ? "" : message;
+    const interestLine = form.querySelector(".interest-area-line");
+    function validateInterestArea() {
+      if (!interestLine || !interestLine.querySelector(".required-star")) return true;
+      const checked = interestLine.querySelectorAll("input[type='checkbox']:checked").length > 0;
+      let err = interestLine.querySelector(".field__error");
+      if (!err) {
+        err = document.createElement("span");
+        err.className = "field__error";
+        err.setAttribute("aria-live", "polite");
+        interestLine.appendChild(err);
       }
+      err.textContent = checked ? "" : "Select at least one capsule size.";
+      return checked;
     }
 
-    function validateField(input) {
-      const value = input.value.trim();
-      if (!value) {
-        setFieldValidity(input, false, "This field is required.");
-        return false;
-      }
-      if (input.type === "email") {
-        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        if (!emailPattern.test(value)) {
-          setFieldValidity(input, false, "Enter a valid email address.");
-          return false;
-        }
-      }
-      if (input.id === "phoneNumber") {
-        const digitsOnly = value.replace(/\D/g, "");
-        if (digitsOnly.length < 10) {
-          setFieldValidity(input, false, "Enter a valid 10-digit contact number.");
-          return false;
-        }
-      }
-      setFieldValidity(input, true, "");
-      return true;
+    if (interestLine) {
+      interestLine.querySelectorAll("input[type='checkbox']").forEach(function (cb) {
+        cb.addEventListener("change", validateInterestArea);
+      });
     }
-
-    requiredIds.forEach(function (id) {
-      const input = document.getElementById(id);
-      if (input) {
-        input.addEventListener("blur", function () {
-          validateField(input);
-        });
-      }
-    });
 
     form.addEventListener("submit", function (event) {
       event.preventDefault();
-      let allValid = true;
-      let firstInvalid = null;
+      const res = validateFormFields(form);
+      const interestOk = validateInterestArea();
+      const recaptchaOk = !recaptchaCheck || recaptchaCheck.checked;
+      if (recaptchaCheck && !recaptchaOk) {
+        setFieldValidity(recaptchaCheck, false, "Please confirm you are not a robot.");
+      } else if (recaptchaCheck) {
+        setFieldValidity(recaptchaCheck, true, "");
+      }
 
-      requiredIds.forEach(function (id) {
-        const input = document.getElementById(id);
-        if (input && !validateField(input)) {
-          allValid = false;
-          if (!firstInvalid) {
-            firstInvalid = input;
-          }
-        }
-      });
-
-      if (!allValid) {
+      if (!res.allValid || !interestOk || !recaptchaOk) {
         statusBox.classList.add("is-hidden");
-        if (firstInvalid) {
-          firstInvalid.focus();
+        if (res.firstInvalid) {
+          res.firstInvalid.focus();
         }
         return;
       }
@@ -607,27 +653,21 @@
     // Generic Modal Form Submissions
     const modalForms = document.querySelectorAll(".modal-form");
     modalForms.forEach(function (form) {
+      bindBlurValidation(form);
       form.addEventListener("submit", function (e) {
         e.preventDefault();
         const statusBox = form.parentElement.querySelector(".modal-success");
-        let isValid = true;
-        
-        const inputs = form.querySelectorAll("input[required], textarea[required]");
-        inputs.forEach(function (inp) {
-          if (!inp.value.trim()) {
-            isValid = false;
-            inp.classList.add("is-invalid");
-          } else {
-            inp.classList.remove("is-invalid");
-          }
-        });
+        const res = validateFormFields(form);
 
-        if (isValid) {
-          form.style.display = "none";
-          if (statusBox) {
-            statusBox.classList.remove("is-hidden");
-            statusBox.style.display = "block";
-          }
+        if (!res.allValid) {
+          if (res.firstInvalid) res.firstInvalid.focus();
+          return;
+        }
+
+        form.style.display = "none";
+        if (statusBox) {
+          statusBox.classList.remove("is-hidden");
+          statusBox.style.display = "block";
         }
       });
     });
@@ -867,19 +907,12 @@
     const joinForm = document.getElementById("joinUsForm");
     const joinStatus = document.getElementById("joinUsFormStatus");
     if (joinForm) {
+      bindBlurValidation(joinForm);
       joinForm.addEventListener("submit", function (e) {
         e.preventDefault();
-        
-        let isValid = true;
-        const requiredInputs = joinForm.querySelectorAll("[required]");
-        requiredInputs.forEach(function (inp) {
-          if (!inp.value.trim()) {
-            isValid = false;
-            inp.classList.add("is-invalid");
-          } else {
-            inp.classList.remove("is-invalid");
-          }
-        });
+
+        const res = validateFormFields(joinForm);
+        let isValid = res.allValid;
 
         // Check resume file
         if (resumeInput && (!resumeInput.files || resumeInput.files.length === 0)) {
@@ -895,6 +928,7 @@
             joinStatus.textContent = "Please fill in all required fields and upload your resume.";
             joinStatus.classList.remove("is-hidden");
           }
+          if (res.firstInvalid) res.firstInvalid.focus();
           return;
         }
 
@@ -1031,6 +1065,49 @@
   }
 
   /* ------------------------------------------------------------------------
+     12c. PAGE FORMS (CONTACT & REQUEST SAMPLE)
+     ------------------------------------------------------------------------ */
+  function initPageForms() {
+    [
+      {
+        formId: "contactPageForm",
+        statusId: "contactFormStatus",
+        successMsg: "Thank you! Your message has been received. Our team will respond within 24 hours."
+      },
+      {
+        formId: "sampleDispatchForm",
+        statusId: "sampleFormStatus",
+        successMsg: "Thank you! Your sample dispatch request has been received. We will confirm details within 24 hours."
+      }
+    ].forEach(function (cfg) {
+      const form = document.getElementById(cfg.formId);
+      const statusBox = document.getElementById(cfg.statusId);
+      if (!form) return;
+
+      bindBlurValidation(form);
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const res = validateFormFields(form);
+        if (!res.allValid) {
+          if (statusBox) {
+            statusBox.className = "form-status form-status--error";
+            statusBox.textContent = "Please correct the highlighted fields before submitting.";
+            statusBox.classList.remove("is-hidden");
+          }
+          if (res.firstInvalid) res.firstInvalid.focus();
+          return;
+        }
+        if (statusBox) {
+          statusBox.className = "form-status form-status--success";
+          statusBox.textContent = cfg.successMsg;
+          statusBox.classList.remove("is-hidden");
+        }
+        form.reset();
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      13. INITIALIZATION
      ------------------------------------------------------------------------ */
   document.addEventListener("DOMContentLoaded", function () {
@@ -1043,6 +1120,7 @@
     initHeaderSearch();
     initMobileNav();
     initInquiryForm();
+    initPageForms();
     initModals();
     initTabs();
     initCookieNotice();

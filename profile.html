@@ -12,7 +12,7 @@
   <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/tokens.css">
@@ -112,11 +112,106 @@
       color: #ffffff !important;
       text-transform: uppercase;
       padding: 0.78rem 1.75rem !important;
+      margin-left: calc(4px + 1.15rem);
     }
 
     .page-banner__cta.btn-gradient-pill:hover {
       background: #991b1b !important;
       border-color: #991b1b !important;
+    }
+
+    #missionSection {
+      position: relative;
+      background: #ffffff !important;
+      min-height: 0 !important;
+      padding: clamp(3.25rem, 5.5vw, 4.75rem) 0 !important;
+      overflow: hidden;
+    }
+
+    #missionSection .mission-bg-waves {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    #missionSection .mission-parallax__container {
+      position: relative;
+      z-index: 1;
+      max-width: 1140px;
+    }
+
+    #missionSection .mission-parallax__content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0 !important;
+    }
+
+    #missionSection .section-tag,
+    .section--mission .section-tag {
+      color: #1C552C !important;
+      font-size: clamp(12px, 1.1vw, 17px) !important;
+      font-weight: 500 !important;
+      padding: clamp(0.45rem, 0.7vw, 0.7rem) clamp(0.75rem, 0.9vw, 0.9rem) !important;
+      border-radius: 69px !important;
+      border: 1px solid #c0c0c0 !important;
+      margin-bottom: 1.25rem !important;
+    }
+
+    #missionSection .mission-card__text {
+      position: relative;
+      margin: 0 auto !important;
+      max-width: 58ch;
+      font-size: clamp(1.25rem, 2.3vw, 34.4px) !important;
+      line-height: 1.38 !important;
+      font-weight: 500;
+      color: #111827 !important;
+      -webkit-text-fill-color: #111827 !important;
+      text-align: center;
+    }
+
+    #missionSection .mission-quote-mark {
+      display: inline-block;
+      color: #9ed06c !important;
+      -webkit-text-fill-color: #9ed06c !important;
+      font-family: Georgia, serif;
+      font-size: 2.4em;
+      line-height: 0;
+      vertical-align: -0.22em;
+      font-weight: 700;
+      user-select: none;
+    }
+
+    #missionSection .mission-quote-mark--open {
+      margin-right: 4px;
+    }
+
+    #missionSection .mission-quote-mark--close {
+      margin-left: 4px;
+      vertical-align: -0.32em;
+    }
+
+    #missionSection .mission-hl-green {
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
+      font-weight: 700;
+    }
+
+    #missionSection .mission-hl-orange {
+      color: #f36f0b !important;
+      -webkit-text-fill-color: #f36f0b !important;
+      font-weight: 700;
+    }
+
+    .mission-capsule-art {
+      display: block;
+      width: clamp(340px, 44vw, 560px);
+      height: auto;
+      margin: 1.25rem auto 0;
     }
 
     /* Image 1: Who are We and What's our Experience */
@@ -386,6 +481,466 @@
         padding: 1.2rem 1rem 1.5rem;
       }
     }
+
+    /* ======================================================================
+       COMPANY OVERVIEW SECTION (#aboutIntro)
+       ====================================================================== */
+    .co-overview {
+      position: relative;
+      background-color: #ffffff;
+      font-family: "Poppins", sans-serif;
+      padding: clamp(3.25rem, 5.5vw, 5rem) 0 clamp(3.5rem, 6vw, 5.25rem);
+      scroll-margin-top: var(--header-h, 110px);
+      overflow: hidden;
+    }
+
+    .co-overview__bg-shape {
+      position: absolute;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .co-overview__bg-shape--tr {
+      top: -60px;
+      right: -80px;
+      width: clamp(340px, 42vw, 620px);
+      height: auto;
+      opacity: 0.9;
+    }
+
+    .co-overview__bg-shape--bl {
+      bottom: -40px;
+      left: -60px;
+      width: clamp(260px, 30vw, 440px);
+      height: auto;
+      opacity: 0.85;
+    }
+
+    .co-overview__container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .co-overview__top {
+      display: grid;
+      grid-template-columns: minmax(0, 0.46fr) minmax(0, 0.54fr);
+      gap: clamp(2.25rem, 4.2vw, 4rem);
+      align-items: center;
+    }
+
+    .co-overview__left {
+      min-width: 0;
+    }
+
+    .co-overview__heading {
+      font-family: "Poppins", sans-serif;
+      font-size: clamp(2.1rem, 3.2vw, 3rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
+      margin: 0 0 1.25rem 0;
+    }
+
+    .co-overview__heading-accent {
+      color: #F36B16 !important;
+      -webkit-text-fill-color: #F36B16 !important;
+      white-space: nowrap;
+    }
+
+    .co-overview__text {
+      font-family: "Poppins", sans-serif;
+      font-size: clamp(0.98rem, 1.12vw, 1.06rem);
+      line-height: 1.65;
+      color: #27272a;
+      margin: 0 0 1rem 0;
+      max-width: 52ch;
+    }
+
+    .co-overview__text--last {
+      margin-bottom: 1.55rem;
+    }
+
+    .co-overview__features {
+      display: flex;
+      align-items: center;
+      flex-wrap: nowrap;
+      gap: 0;
+      margin-bottom: 1.85rem;
+    }
+
+    .co-overview__feature {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding-right: 1rem;
+      margin-right: 1rem;
+      border-right: 1px solid #d4d4d8;
+      min-width: 0;
+    }
+
+    .co-overview__feature:last-child {
+      border-right: 0;
+      padding-right: 0;
+      margin-right: 0;
+    }
+
+    .co-overview__feature-icon {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      color: #56b224 !important;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .co-overview__feature-icon svg {
+      width: 42px !important;
+      height: 42px !important;
+      inline-size: 42px !important;
+      block-size: 42px !important;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .co-overview__feature-label {
+      font-family: "Poppins", sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.32;
+      color: #18181b;
+    }
+
+    .co-overview__cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+      padding: 1rem 2.15rem;
+      background-color: #F36B16;
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff !important;
+      font-family: "Poppins", sans-serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 999px;
+      box-shadow: 0 8px 20px rgba(243, 107, 22, 0.28);
+      transition: transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1),
+                  background-color 0.25s ease,
+                  box-shadow 0.25s ease;
+    }
+
+    .co-overview__cta:hover {
+      background-color: #df5b09;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(243, 107, 22, 0.36);
+    }
+
+    .co-overview__cta svg {
+      transition: transform 0.25s ease;
+    }
+
+    .co-overview__cta:hover svg {
+      transform: translateX(3px);
+    }
+
+    /* Right Media Area */
+    .co-overview__right {
+      position: relative;
+      min-width: 0;
+      padding: 14px 4px 10px 18px;
+    }
+
+    .co-overview__media-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 11;
+    }
+
+    .co-overview__media-accent {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .co-overview__media-accent svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      overflow: visible;
+    }
+
+    .co-overview__media-frame {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 16px 36px rgba(15, 23, 42, 0.14));
+    }
+
+    .co-overview__media-border {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      clip-path: url(#coFactoryOuterClip);
+      -webkit-clip-path: url(#coFactoryOuterClip);
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    .co-overview__media-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      clip-path: url(#coFactoryInnerClip);
+      -webkit-clip-path: url(#coFactoryInnerClip);
+      overflow: hidden;
+      background: #EAF5E8;
+    }
+
+    .co-overview__media-slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      opacity: 0;
+      transition: opacity 0.85s ease;
+    }
+
+    .co-overview__media-slide.is-active {
+      opacity: 1;
+    }
+
+    /* Bottom Statistics Panel */
+    .co-overview__stats {
+      position: relative;
+      z-index: 2;
+      margin-top: clamp(2.25rem, 3.8vw, 3rem);
+      background: #ffffff;
+      border-radius: 22px;
+      box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08);
+      border: 1px solid rgba(28, 85, 44, 0.07);
+      padding: clamp(1.65rem, 2.8vw, 2.2rem) clamp(1.25rem, 2.4vw, 2rem);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      align-items: center;
+    }
+
+    .co-overview__stat {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.1rem;
+      padding: 0.4rem 1.35rem;
+      border-right: 1px solid #e4e4e7;
+    }
+
+    .co-overview__stat:last-child {
+      border-right: 0;
+    }
+
+    .co-overview__stat-icon {
+      width: 52px;
+      height: 52px;
+      flex: 0 0 52px;
+      color: #56b224 !important;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .co-overview__stat-icon svg {
+      width: 52px !important;
+      height: 52px !important;
+      inline-size: 52px !important;
+      block-size: 52px !important;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .co-overview__stat-body {
+      min-width: 0;
+    }
+
+    .co-overview__stat-value {
+      font-family: "Poppins", sans-serif;
+      font-size: clamp(1.75rem, 2.5vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.1;
+      color: #1C552C;
+      margin-bottom: 0.25rem;
+    }
+
+    .co-overview__stat-label {
+      font-family: "Poppins", sans-serif;
+      font-size: 0.9rem;
+      font-weight: 500;
+      line-height: 1.32;
+      color: #18181b;
+    }
+
+    /* Tablet (768px - 1199px) */
+    @media (max-width: 1199px) {
+      .co-overview__top {
+        grid-template-columns: minmax(0, 0.48fr) minmax(0, 0.52fr);
+        gap: 2rem;
+      }
+
+      .co-overview__heading {
+        font-size: clamp(1.6rem, 2.6vw, 2.15rem);
+      }
+
+      .co-overview__features {
+        flex-wrap: wrap;
+        gap: 0.85rem 1.1rem;
+      }
+
+      .co-overview__feature {
+        border-right: 0;
+        padding-right: 0;
+        margin-right: 0;
+      }
+
+      .co-overview__stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem 0;
+      }
+
+      .co-overview__stat {
+        justify-content: flex-start;
+        padding: 0.5rem 1.5rem;
+      }
+
+      .co-overview__stat:nth-child(2n) {
+        border-right: 0;
+      }
+
+      .co-overview__stat:nth-child(1),
+      .co-overview__stat:nth-child(2) {
+        border-bottom: 1px solid #e4e4e7;
+        padding-bottom: 1.25rem;
+      }
+    }
+
+    /* Mobile (< 768px) */
+    @media (max-width: 767px) {
+      .co-overview {
+        padding: 2.5rem 0 3rem;
+      }
+
+      .co-overview__top {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .co-overview__heading {
+        font-size: clamp(1.65rem, 6.2vw, 2.1rem);
+      }
+
+      .co-overview__heading-accent {
+        white-space: normal;
+      }
+
+      .co-overview__text {
+        max-width: 100%;
+      }
+
+      .co-overview__features {
+        flex-wrap: wrap;
+        gap: 0.9rem 1.25rem;
+      }
+
+      .co-overview__cta {
+        width: 100%;
+        padding: 0.9rem 1.25rem;
+        font-size: 0.8rem;
+      }
+
+      .co-overview__right {
+        padding: 0;
+      }
+
+      .co-overview__media-stage {
+        aspect-ratio: 16 / 10.5;
+      }
+
+      .co-overview__media-accent {
+        display: none;
+      }
+
+      .co-overview__media-frame {
+        filter: drop-shadow(0 10px 24px rgba(15, 23, 42, 0.12));
+      }
+
+      .co-overview__media-border {
+        clip-path: none;
+        -webkit-clip-path: none;
+        border-radius: 22px;
+        padding: 6px;
+        border: 2px solid #EAF5E8;
+      }
+
+      .co-overview__media-inner {
+        clip-path: none;
+        -webkit-clip-path: none;
+        border-radius: 16px;
+      }
+
+      .co-overview__stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem 0.5rem;
+        padding: 1.25rem 0.85rem;
+        border-radius: 18px;
+      }
+
+      .co-overview__stat {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.45rem;
+        padding: 0.4rem 0.65rem;
+        border-right: 1px solid #e4e4e7;
+      }
+
+      .co-overview__stat:nth-child(2n) {
+        border-right: 0;
+      }
+
+      .co-overview__stat:nth-child(1),
+      .co-overview__stat:nth-child(2) {
+        border-bottom: 1px solid #e4e4e7;
+        padding-bottom: 1rem;
+      }
+
+              .co-overview__stat-icon {
+        width: 34px;
+        height: 34px;
+        flex: 0 0 34px;
+      }
+
+      .co-overview__stat-icon svg {
+        width: 34px !important;
+        height: 34px !important;
+        inline-size: 34px !important;
+        block-size: 34px !important;
+      }
+
+      .co-overview__stat-value {
+        font-size: 1.35rem;
+      }
+
+      .co-overview__stat-label {
+        font-size: 0.76rem;
+      }
+    }
   </style>
 </head>
 <body>
@@ -459,7 +1014,7 @@
       <a class="brand" href="index.html" aria-label="Erawat Pharma Limited Home" data-aos="fade-down"
         data-aos-duration="600">
         <span class="brand__logo-wrap">
-          <img class="brand__logo" src="images/logo_1.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine"
+          <img class="brand__logo" src="images/logo_1.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine"
             width="180" height="48">
         </span>
       </a>
@@ -564,38 +1119,197 @@
       </div>
     </section>
 
-    <!-- 2. Intro Section (Split, Text Left, Image Right Offset 24px) -->
-    <section class="section" id="aboutIntro">
-      <div class="container">
-        <div class="split-layout">
-          <div class="split-layout__content" data-aos="fade-right">
+    <!-- 2. Company Overview Section -->
+    <section class="co-overview" id="aboutIntro" aria-label="Company Overview">
+      <!-- Subtle background organic light-green shapes -->
+      <svg class="co-overview__bg-shape co-overview__bg-shape--tr" viewBox="0 0 600 420" fill="none" aria-hidden="true">
+        <path d="M160,0 C220,110 340,150 470,120 C540,104 585,130 600,180 L600,0 Z" fill="#EAF5E8"/>
+        <path d="M290,0 C330,75 425,115 540,95 C575,89 595,98 600,120 L600,0 Z" fill="#dff0dc" opacity="0.65"/>
+      </svg>
+      <svg class="co-overview__bg-shape co-overview__bg-shape--bl" viewBox="0 0 440 300" fill="none" aria-hidden="true">
+        <path d="M0,70 C95,95 160,175 235,300 L0,300 Z" fill="#EAF5E8"/>
+      </svg>
+
+      <!-- Reusable SVG clipPaths for the slanted rounded factory image -->
+      <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+        <defs>
+          <clipPath id="coFactoryOuterClip" clipPathUnits="objectBoundingBox">
+            <path d="M 0.16,0.035 C 0.185,0.005 0.215,0 0.26,0 L 0.91,0 C 0.965,0 1,0.045 1,0.11 L 1,0.89 C 1,0.955 0.965,1 0.91,1 L 0.095,1 C 0.035,1 0,0.95 0.015,0.875 L 0.12,0.135 C 0.128,0.085 0.14,0.058 0.16,0.035 Z" />
+          </clipPath>
+          <clipPath id="coFactoryInnerClip" clipPathUnits="objectBoundingBox">
+            <path d="M 0.16,0.035 C 0.185,0.005 0.215,0 0.26,0 L 0.91,0 C 0.965,0 1,0.045 1,0.11 L 1,0.89 C 1,0.955 0.965,1 0.91,1 L 0.095,1 C 0.035,1 0,0.95 0.015,0.875 L 0.12,0.135 C 0.128,0.085 0.14,0.058 0.16,0.035 Z" />
+          </clipPath>
+        </defs>
+      </svg>
+
+      <div class="container co-overview__container">
+        <div class="co-overview__top">
+          <!-- Left Column (~45%) -->
+          <div class="co-overview__left" data-aos="fade-up" data-aos-duration="700">
             <span class="section-tag"><span class="section-tag__dot"></span>Company Overview</span>
-            <h2 class="split-layout__heading" style="color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;">Empty capsules, made in <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">Indore since 1997.</span></h2>
-            <p class="split-layout__lead">
+
+            <h2 class="co-overview__heading">
+              Empty capsules, made in Indore <span class="co-overview__heading-accent">since 1997.</span>
+            </h2>
+
+            <p class="co-overview__text">
               Erawat Pharma Limited is part of the Erawat Group. We make empty hard capsules in gelatin and in HPMC for vegetarian formulations, and we are the second largest capsule manufacturer in India.
             </p>
-            <p class="split-layout__lead">
+            <p class="co-overview__text co-overview__text--last">
               Our team has worked in capsule technology for more than 30 years as a group, and a strong R&amp;D unit sits behind every batch we ship.
             </p>
-            <div>
-              <a class="btn-gradient-pill" href="manufacturing-setup.html"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Explore Manufacturing Setup</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Explore Manufacturing Setup</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
+
+            <div class="co-overview__features" aria-label="Core capabilities">
+              <div class="co-overview__feature">
+                <span class="co-overview__feature-icon" aria-hidden="true">
+                  <svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="#56b224" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="10.5" y="3.5" width="11" height="25" rx="5.5" transform="rotate(42 16 16)" />
+                    <line x1="12.2" y1="12.2" x2="19.8" y2="19.8" />
+                    <path d="M18.8 9.2a2.5 2.5 0 0 1 3.2.4" />
+                  </svg>
+                </span>
+                <span class="co-overview__feature-label">Gelatin &amp;<br>HPMC Capsules</span>
+              </div>
+
+              <div class="co-overview__feature">
+                <span class="co-overview__feature-icon" aria-hidden="true">
+                  <svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="#56b224" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 25c0-7 4.5-12.5 11-14-1 7.5-5.5 12-11 12Z" />
+                    <path d="M16 25c0-6.5-4.5-11.5-11-13 1 7 5.5 11 11 11Z" />
+                    <path d="M16 11v15" />
+                  </svg>
+                </span>
+                <span class="co-overview__feature-label">Vegetarian<br>Formulations</span>
+              </div>
+
+              <div class="co-overview__feature">
+                <span class="co-overview__feature-icon" aria-hidden="true">
+                  <svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="#56b224" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 5h8" />
+                    <path d="M13 5v6.5L6.8 23.2A2.4 2.4 0 0 0 8.9 26.5h14.2a2.4 2.4 0 0 0 2.1-3.3L19 11.5V5" />
+                    <path d="M9.5 19.5h13" />
+                    <circle cx="14" cy="22.5" r="1" fill="#56b224" stroke="none" />
+                    <circle cx="18" cy="23" r="0.85" fill="#56b224" stroke="none" />
+                  </svg>
+                </span>
+                <span class="co-overview__feature-label">Backed by<br>Strong R&amp;D</span>
+              </div>
             </div>
+
+            <a class="co-overview__cta" href="manufacturing-setup.html">
+              <span>Explore Manufacturing Setup</span>
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 3l4 4-4 4" />
+              </svg>
+            </a>
           </div>
-          <div class="split-layout__media split-layout__img--offset" data-aos="fade-left" data-aos-delay="150">
-            <div class="split-collage">
-              <div class="split-collage__item split-collage__item--wide">
-                <img src="images/aboutnew1.webp" alt="Erawat capsule manufacturing facility" loading="eager">
+
+          <!-- Right Column (~55%) -->
+          <div class="co-overview__right" data-aos="fade-left" data-aos-duration="750" data-aos-delay="120">
+            <div class="co-overview__media-stage">
+              <div class="co-overview__media-accent" aria-hidden="true">
+                <svg viewBox="0 0 1000 660" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="coGreenArc" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#9ad84b" />
+                      <stop offset="100%" stop-color="#60b624" />
+                    </linearGradient>
+                  </defs>
+                  <!-- Light green outer glow/wave -->
+                  <path d="M 118,38 C 148,4 185,-2 245,-2 L 580,-2 C 420,40 215,105 148,255 L 48,605 C 25,648 -14,625 -4,565 L 86,115 C 94,78 104,54 118,38 Z" fill="#EAF5E8" />
+                  <!-- Vibrant green curved backing shape along top & left edges -->
+                  <path d="M 135,28 C 165,-4 205,-10 265,-10 L 420,-10 C 310,10 198,68 156,160 L 54,595 C 36,650 -10,640 -2,580 L 92,112 C 102,70 116,48 135,28 Z" fill="url(#coGreenArc)" />
+                  <path d="M 0,585 C 12,642 62,654 128,654 L 395,654 L 115,654 C 45,654 -6,635 0,585 Z" fill="#67ba27" />
+                </svg>
               </div>
-              <div class="split-collage__item">
-                <img src="images/aboutnew2.webp" alt="Erawat cleanroom production lines" loading="lazy">
-              </div>
-              <div class="split-collage__item">
-                <img src="images/aboutnew3.webp" alt="Erawat capsule quality inspection" loading="lazy">
+
+              <div class="co-overview__media-frame">
+                <div class="co-overview__media-border">
+                  <div class="co-overview__media-inner" id="coOverviewSlider">
+                    <img class="co-overview__media-slide is-active" src="images/aboutnew1.webp" alt="Erawat Pharma capsule manufacturing facility in Indore" loading="eager">
+                    <img class="co-overview__media-slide" src="images/aboutnew2.webp" alt="Erawat cleanroom production lines" loading="lazy">
+                    <img class="co-overview__media-slide" src="images/aboutnew3.webp" alt="Erawat capsule quality inspection" loading="lazy">
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </div>
 
+        <!-- Bottom Statistics Panel -->
+        <div class="co-overview__stats" data-aos="fade-up" data-aos-duration="700" data-aos-delay="180" aria-label="Company highlights">
+          <div class="co-overview__stat">
+            <span class="co-overview__stat-icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 36 36" fill="none" stroke="#56b224" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 7h14v8a7 7 0 0 1-14 0V7Z" />
+                <path d="M11 10H6.5a2.5 2.5 0 0 0-2.5 2.5v1a4.5 4.5 0 0 0 4.5 4.5H11" />
+                <path d="M25 10h4.5a2.5 2.5 0 0 1 2.5 2.5v1a4.5 4.5 0 0 1-4.5 4.5H25" />
+                <path d="M18 22v6" />
+                <path d="M12 28h12" />
+                <path d="M18 11.5l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3 1-2Z" />
+              </svg>
+            </span>
+            <div class="co-overview__stat-body">
+              <div class="co-overview__stat-value">#2</div>
+              <div class="co-overview__stat-label">Largest Capsule Manufacturer in India</div>
+            </div>
+          </div>
+
+          <div class="co-overview__stat">
+            <span class="co-overview__stat-icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 36 36" fill="none" stroke="#56b224" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="7" width="26" height="24" rx="3" />
+                <path d="M12 4v6M24 4v6M5 14h26" />
+                <circle cx="12" cy="19.5" r="1.2" fill="#56b224" stroke="none" />
+                <circle cx="18" cy="19.5" r="1.2" fill="#56b224" stroke="none" />
+                <circle cx="24" cy="19.5" r="1.2" fill="#56b224" stroke="none" />
+                <circle cx="12" cy="25" r="1.2" fill="#56b224" stroke="none" />
+                <circle cx="18" cy="25" r="1.2" fill="#56b224" stroke="none" />
+                <circle cx="24" cy="25" r="1.2" fill="#56b224" stroke="none" />
+              </svg>
+            </span>
+            <div class="co-overview__stat-body">
+              <div class="co-overview__stat-value">1997</div>
+              <div class="co-overview__stat-label">Year Founded</div>
+            </div>
+          </div>
+
+          <div class="co-overview__stat">
+            <span class="co-overview__stat-icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 36 36" fill="none" stroke="#56b224" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="18" r="5" />
+                <path d="M18 5v3M18 28v3M5 18h3M28 18h3M8.8 8.8l2.1 2.1M25.1 25.1l2.1 2.1M27.2 8.8l-2.1 2.1M10.9 25.1l-2.1 2.1" />
+                <circle cx="18" cy="18" r="9.5" stroke-dasharray="3.5 3.5" />
+              </svg>
+            </span>
+            <div class="co-overview__stat-body">
+              <div class="co-overview__stat-value">20 Yrs</div>
+              <div class="co-overview__stat-label">Hard Capsule Experience</div>
+            </div>
+          </div>
+
+          <div class="co-overview__stat">
+            <span class="co-overview__stat-icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 36 36" fill="none" stroke="#56b224" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="12" r="4" />
+                <path d="M10.5 28v-2a7.5 7.5 0 0 1 15 0v2" />
+                <circle cx="8.5" cy="14.5" r="3" />
+                <path d="M3.5 27v-1.5a5 5 0 0 1 5-5" />
+                <circle cx="27.5" cy="14.5" r="3" />
+                <path d="M32.5 27v-1.5a5 5 0 0 0-5-5" />
+              </svg>
+            </span>
+            <div class="co-overview__stat-body">
+              <div class="co-overview__stat-value">30 Yrs</div>
+              <div class="co-overview__stat-label">Total Group Experience</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
         <!-- 3c. Detailed Company Story, Philosophy & Quality Policy -->
         <div class="about-narrative" data-aos="fade-up" data-aos-delay="150">
           <div class="about-narrative__item">
@@ -659,25 +1373,60 @@
       </div>
     </section>
 
-    <!-- 5. Our Mission Section (Full-Width Parallax, Matching Home) -->
+    <!-- 5. Our Mission Section (Matching Home) -->
     <section class="section--mission" id="missionSection" aria-label="Our Mission">
-      <div class="mission-parallax__bg" aria-hidden="true">
-        <video class="mission-parallax__video" autoplay muted loop playsinline preload="auto" poster="images/banners/bannerawat2.png">
-          <source src="images/banners/paralexvideo.mp4" type="video/mp4">
-          <source src="images/banners/paralexvideo.mov" type="video/quicktime">
-          <source src="images/banners/paralexvideo.mov" type="video/mp4">
-        </video>
-      </div>
-      <div class="mission-parallax__overlay" aria-hidden="true"></div>
+      <svg class="mission-bg-waves" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="mbWaveL" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#d7eec2" stop-opacity="0.7"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="mbWaveR" x1="1" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#d4ecc0" stop-opacity="0.65"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,190 C90,205 165,285 290,360 L0,360 Z" fill="url(#mbWaveL)"/>
+        <path d="M1440,35 C1355,105 1300,220 1160,360 L1440,360 Z" fill="url(#mbWaveR)"/>
+        <path d="M1440,95 C1315,120 1235,235 1290,360 L1440,360 Z" fill="url(#mbWaveR)"/>
+      </svg>
       <div class="container mission-parallax__container">
         <div class="mission-parallax__content">
           <span class="section-tag" data-aos="fade-down" data-aos-duration="600"><span class="section-tag__dot"></span>Our Mission</span>
 
           <blockquote class="mission-card__text" data-aos="fade-up" data-aos-duration="700" data-aos-delay="150">
-            &ldquo;To provide pharmaceutical manufacturers with products and services with consistent quality of such
-            a level that gives our customers highest output, highest reliability, maximum continuity and thus lowest
-            production cost.&rdquo;
+            <span class="mission-quote-mark mission-quote-mark--open" aria-hidden="true">&ldquo;</span>To provide pharmaceutical manufacturers with products and services with consistent quality of such a level that gives our customers <span class="mission-hl-green">highest output, highest reliability, maximum continuity</span> and thus <span class="mission-hl-orange">lowest production cost.</span><span class="mission-quote-mark mission-quote-mark--close" aria-hidden="true">&rdquo;</span>
           </blockquote>
+
+          <svg class="mission-capsule-art" viewBox="0 0 420 72" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="mcGreen" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#86cf43"/>
+                <stop offset="55%" stop-color="#359c24"/>
+                <stop offset="100%" stop-color="#14611b"/>
+              </linearGradient>
+              <linearGradient id="mcOrange" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffb13b"/>
+                <stop offset="55%" stop-color="#f36f0b"/>
+                <stop offset="100%" stop-color="#c94f00"/>
+              </linearGradient>
+              <linearGradient id="mcArc" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#86cf43" stop-opacity="0"/>
+                <stop offset="30%" stop-color="#86cf43" stop-opacity="0.75"/>
+                <stop offset="50%" stop-color="#5ab329" stop-opacity="0.95"/>
+                <stop offset="70%" stop-color="#86cf43" stop-opacity="0.75"/>
+                <stop offset="100%" stop-color="#86cf43" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M10,50 Q210,68 410,50 Q210,62 10,50 Z" fill="url(#mcArc)"/>
+            <rect x="195" y="34" width="48" height="22" rx="11" fill="url(#mcOrange)"/>
+            <rect x="201" y="38" width="22" height="4" rx="2" fill="#ffffff" opacity="0.35"/>
+            <g transform="translate(176 42) rotate(-42)">
+              <rect x="0" y="0" width="54" height="24" rx="12" fill="url(#mcGreen)"/>
+              <rect x="26" y="0" width="28" height="24" rx="12" fill="#8fd64c" opacity="0.55"/>
+              <rect x="8" y="4" width="32" height="4.5" rx="2.25" fill="#ffffff" opacity="0.4"/>
+            </g>
+          </svg>
         </div>
       </div>
     </section>
@@ -872,7 +1621,7 @@
             <div class="footer__brand-head">
               <a class="footer__logo" href="index.html" aria-label="Erawat Pharma Limited Home">
                 <span class="brand__logo-wrap">
-                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat — Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
+                  <img class="brand__logo" src="images/logo-white.png" alt="Erawat â€” Hard Capsules HPMC/VEG &amp; Gelatine" width="140" height="44" loading="lazy" decoding="async">
                 </span>
               </a>
             </div>
@@ -981,7 +1730,7 @@
       <button type="button" class="modal-close-btn" data-close-modal aria-label="Close modal">&times;</button>
       <h3 class="modal-title" id="inquiryModalTitle">Send Inquiry</h3>
       <p class="modal-lead">Connect directly with EPL India technical engineering specialists for formulation and machine support.</p>
-      <form class="modal-form" id="globalInquiryForm" novalidate>
+      <form class="modal-form" id="globalInquiryForm">
         <div class="field-line" style="margin-bottom: 0.85rem;">
           <label class="field-line__label" for="modalInqName">Full Name<span class="required-star">*</span></label>
           <input class="field-line__input" type="text" id="modalInqName" name="name" placeholder="e.g. Rajesh Sharma" required>
@@ -997,7 +1746,7 @@
           </div>
           <div class="field-line">
             <label class="field-line__label" for="modalInqPhone">Phone Number<span class="required-star">*</span></label>
-            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required>
+            <input class="field-line__input" type="tel" id="modalInqPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
           </div>
         </div>
         <div class="field-line" style="margin-bottom: 0.85rem;">
@@ -1030,5 +1779,22 @@
 
   <script src="js/aos.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script>
+    (function () {
+      var slider = document.getElementById('coOverviewSlider');
+      if (!slider) return;
+      var slides = slider.querySelectorAll('.co-overview__media-slide');
+      if (slides.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var idx = 0, paused = false;
+      slider.addEventListener('mouseenter', function () { paused = true; });
+      slider.addEventListener('mouseleave', function () { paused = false; });
+      setInterval(function () {
+        if (paused) return;
+        slides[idx].classList.remove('is-active');
+        idx = (idx + 1) % slides.length;
+        slides[idx].classList.add('is-active');
+      }, 3500);
+    })();
+  </script>
 </body>
 </html>
