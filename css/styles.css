@@ -8130,8 +8130,8 @@ min-height: clamp(280px, 25vw, 460px) !important;
     background-position: center bottom !important;
     background-size: 100% auto !important;
     background-repeat: no-repeat !important;
-    min-height: clamp(540px, 140vw, 700px) !important;
-    padding-block: clamp(5.5rem, 18vw, 7rem) clamp(15rem, 58vw, 22rem) !important;
+    min-height: clamp(410px, 108vw, 540px) !important;
+    padding-block: clamp(2rem, 7vw, 3rem) clamp(11.5rem, 45vw, 17rem) !important;
     align-items: flex-start !important;
   }
 
