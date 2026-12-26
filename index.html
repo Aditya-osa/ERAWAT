@@ -514,6 +514,16 @@
       font-weight: 700;
     }
 
+    #missionSection .mission-word {
+      display: inline-block;
+      white-space: nowrap;
+    }
+
+    #missionSection .mission-char {
+      display: inline-block;
+      will-change: transform, opacity;
+    }
+
     .mission-capsule-art {
       display: block;
       width: clamp(340px, 44vw, 560px);
@@ -2835,6 +2845,7 @@
       justify-content: space-between;
       align-items: flex-start;
       gap: clamp(1.5rem, 3.5vw, 3.5rem);
+      padding-top: clamp(28px, 4vh, 48px);
       margin-bottom: clamp(18px, 3vh, 30px);
     }
 
@@ -4333,50 +4344,46 @@
             sec.classList.add('is-cards-visible', 'is-cards-settled');
             var isMobile = innerWidth < 768;
             var dist = isMobile ? 36 : 60;
-            gsap.set(cards, { opacity: 0, x: -dist, y: dist });
+            function playCards(targets, staggerVal, dur) {
+              gsap.fromTo(
+                targets,
+                { opacity: 0, x: -dist, y: dist },
+                { opacity: 1, x: 0, y: 0, duration: dur, stagger: staggerVal, ease: 'power2.out', overwrite: 'auto' }
+              );
+            }
+            function resetCards(targets) {
+              gsap.set(targets, { opacity: 0, x: -dist, y: dist, overwrite: 'auto' });
+            }
+            function bindFullViewTrigger(target, onShow, onHide) {
+              var fits = target.offsetHeight < innerHeight - 20;
+              ScrollTrigger.create({
+                trigger: target,
+                start: fits ? 'bottom bottom' : 'top 15%',
+                end: fits ? 'top top' : 'bottom 85%',
+                onEnter: onShow,
+                onEnterBack: onShow,
+                onLeave: onHide,
+                onLeaveBack: onHide
+              });
+            }
+            resetCards(cards);
             if (isMobile) {
               cards.forEach(function (card) {
-                ScrollTrigger.create({
-                  trigger: card,
-                  start: 'top 85%',
-                  once: true,
-                  onEnter: function () {
-                    gsap.to(card, {
-                      opacity: 1,
-                      x: 0,
-                      y: 0,
-                      duration: 0.75,
-                      ease: 'power3.out',
-                      clearProps: 'transform,opacity'
-                    });
-                  }
-                });
+                bindFullViewTrigger(card, function () { playCards(card, 0, 1.15); }, function () { resetCards(card); });
               });
             } else {
-              ScrollTrigger.create({
-                trigger: sec,
-                start: 'top 78%',
-                once: true,
-                onEnter: function () {
-                  gsap.to(cards, {
-                    opacity: 1,
-                    x: 0,
-                    y: 0,
-                    duration: 0.9,
-                    stagger: 0.2,
-                    ease: 'power3.out',
-                    clearProps: 'transform,opacity'
-                  });
-                }
-              });
+              bindFullViewTrigger(sec, function () { playCards(cards, 0.875, 1.25); }, function () { resetCards(cards); });
             }
           } else if ('IntersectionObserver' in window) {
             var cardThreshold = Math.min(0.35, (window.innerHeight * 0.35) / Math.max(1, sec.offsetHeight));
+            var settleTimer = null;
             var cardObs = new IntersectionObserver(function (entries) {
+              clearTimeout(settleTimer);
               if (entries[0].isIntersecting) {
                 sec.classList.add('is-cards-visible');
-                setTimeout(function () { sec.classList.add('is-cards-settled'); }, 1350);
-                cardObs.disconnect();
+                settleTimer = setTimeout(function () { sec.classList.add('is-cards-settled'); }, 1350);
+              } else {
+                sec.classList.remove('is-cards-visible', 'is-cards-settled');
               }
             }, { threshold: cardThreshold });
             cardObs.observe(sec);
@@ -4835,7 +4842,7 @@
           subWrap.style.transform = (reduce || nar) ? '' : 'translate3d(0,' + ((1 - sE) * 14).toFixed(2) + 'px,0)';
 
           /* expand the rounded preview cleanly via clipPath + GPU transform (desktop only) */
-          var e = nar ? 0 : qss((p - .05) / .5), out = nar ? 0 : qss((p - .07) / .3);
+          var e = nar ? 0 : qss((p - .05) / .5), out = nar ? 0 : qss((p - .22) / .45);
           head.style.opacity = nar ? '1' : (1 - out).toFixed(4);
           head.style.transform = nar ? '' : 'translate3d(0,' + (-out * 42).toFixed(2) + 'px,0)';
           head.style.pointerEvents = (!nar && out > .5) ? 'none' : 'auto';
@@ -4923,7 +4930,7 @@
         <div class="mission-parallax__content">
           <span class="section-tag" data-aos="fade-down" data-aos-duration="600"><span class="section-tag__dot"></span>Our Mission</span>
 
-          <blockquote class="mission-card__text" data-aos="fade-up" data-aos-duration="700" data-aos-delay="150">
+          <blockquote class="mission-card__text">
             <span class="mission-quote-mark mission-quote-mark--open" aria-hidden="true">&ldquo;</span>To provide pharmaceutical manufacturers with products and services with consistent quality of such a level that gives our customers <span class="mission-hl-green">highest output, highest reliability, maximum continuity</span> and thus <span class="mission-hl-orange">lowest production cost.</span><span class="mission-quote-mark mission-quote-mark--close" aria-hidden="true">&rdquo;</span>
           </blockquote>
 
@@ -4959,6 +4966,70 @@
         </div>
       </div>
     </section>
+    <script>
+      (function () {
+        if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+        var sec = document.getElementById('missionSection');
+        var quote = sec && sec.querySelector('.mission-card__text');
+        if (!quote) return;
+
+        var chars = [];
+        function wrapTextNodes(node) {
+          [].slice.call(node.childNodes).forEach(function (child) {
+            if (child.nodeType === 3) {
+              var parts = child.nodeValue.split(/(\s+)/);
+              var frag = document.createDocumentFragment();
+              parts.forEach(function (p) {
+                if (!p) return;
+                if (/^\s+$/.test(p)) {
+                  frag.appendChild(document.createTextNode(p));
+                } else {
+                  var w = document.createElement('span');
+                  w.className = 'mission-word';
+                  for (var i = 0; i < p.length; i++) {
+                    var c = document.createElement('span');
+                    c.className = 'mission-char';
+                    c.textContent = p[i];
+                    chars.push(c);
+                    w.appendChild(c);
+                  }
+                  frag.appendChild(w);
+                }
+              });
+              node.replaceChild(frag, child);
+            } else if (child.nodeType === 1 && !child.classList.contains('mission-quote-mark')) {
+              wrapTextNodes(child);
+            }
+          });
+        }
+        wrapTextNodes(quote);
+        if (!chars.length) return;
+
+        function initMissionAnim() {
+          if (!(window.gsap && window.ScrollTrigger)) return;
+          gsap.registerPlugin(ScrollTrigger);
+          function reset() { gsap.set(chars, { opacity: 0, y: 10, overwrite: 'auto' }); }
+          function play() {
+            gsap.fromTo(chars, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, stagger: 0.012, ease: 'power2.out', overwrite: 'auto' });
+          }
+          reset();
+          ScrollTrigger.create({
+            trigger: sec,
+            start: 'top 80%',
+            end: 'bottom 15%',
+            onEnter: play,
+            onEnterBack: play,
+            onLeave: reset,
+            onLeaveBack: reset
+          });
+        }
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', initMissionAnim);
+        } else {
+          initMissionAnim();
+        }
+      })();
+    </script>
 
     <!-- ==================================================================
          6. SEND INQUIRY SECTION (2-PART SPLIT LAYOUT MATCHING INDEX.HTML)
