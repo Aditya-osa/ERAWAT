@@ -267,7 +267,7 @@
       font-size: clamp(15px, 1.15vw, 21px) !important;
       letter-spacing: 0px;
       display: inline-block;
-      transition: font-variation-settings 0.28s cubic-bezier(0.22, 1, 0.36, 1), font-weight 0.28s cubic-bezier(0.22, 1, 0.36, 1), letter-spacing 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: color 0.2s ease;
     }
 
     .site-header .nav__link::after {
@@ -284,10 +284,7 @@
     }
 
     .site-header .nav__link:hover {
-      color: #000000 !important;
-      font-weight: 600 !important;
-      font-variation-settings: "wght" 600;
-      letter-spacing: -0.015em;
+      color: #ff701b !important;
       background-color: transparent !important;
     }
 
@@ -962,11 +959,7 @@
     .site-footer.is-in .footer__capsules { opacity: 1; transform: none; transition-delay: 0.34s; }
 
     .footer__list .footer__link {
-      transition: color 0.2s ease, transform 0.22s ease;
-    }
-
-    .footer__list .footer__link:hover {
-      transform: translateX(4px);
+      transition: color 0.2s ease;
     }
 
     .footer__icon-pill {
@@ -1703,44 +1696,9 @@
       }
     }
 
-    @media (max-width: 767px) {
-      .ez-t {
-        left: 0;
-        right: 0;
-        margin-inline: auto;
-        bottom: 44px;
-        max-width: min(420px, 92vw);
-        border-radius: 24px;
-      }
-
-      .ez-wheel {
-        right: auto;
-        left: 50%;
-        top: 12px;
-        margin-top: 0;
-        width: clamp(140px, 42vw, 220px);
-        margin-left: calc(clamp(140px, 42vw, 220px) / -2);
-      }
-
-      .ez-dots {
-        top: auto;
-        bottom: 12px;
-        right: auto;
-        left: 50%;
-        translate: -50% 0;
-        flex-direction: row;
-        align-items: center;
-        gap: 12px;
-      }
-
-      .ez-mouse {
-        display: none;
-      }
-    }
-
     @media (max-width: 575px) {
       .ez-pin {
-        min-height: 460px;
+        min-height: 420px;
       }
 
       .ez-panel {
@@ -1748,49 +1706,38 @@
       }
 
       .ez-t {
-        bottom: 38px;
-        padding: 13px 16px;
-        border-radius: 22px;
+        bottom: 48px;
+        padding: 14px 16px;
       }
 
-      .ez-t.f .section-tag--light {
-        padding: 4px 10px !important;
-        font-size: 0.72rem !important;
-        margin-bottom: 6px !important;
-      }
-
-      .ez-t.f h2 {
-        margin-bottom: 6px;
-      }
-
-      .ez-t.f p {
-        margin-bottom: 10px;
-      }
-
-      .ez-t .btn-gradient-pill {
-        padding: 9px 18px !important;
-        min-height: 40px !important;
+      .ez-wheel {
+        width: min(80vw, 38vh, 340px);
+        margin-left: calc(min(80vw, 38vh, 340px) / -2);
+        top: 26%;
+        margin-top: calc(min(80vw, 38vh, 340px) / -2);
       }
     }
 
     @media (max-width: 374px) {
       .ez-pin {
-        min-height: 460px;
+        min-height: 380px;
+      }
+
+      .ez-wheel {
+        width: min(74vw, 32vh);
+        margin-left: calc(min(74vw, 32vh) / -2);
+        top: 25%;
+        margin-top: calc(min(74vw, 32vh) / -2);
       }
 
       .ez-t {
-        bottom: 36px;
+        bottom: 42px;
         padding: 12px 14px;
       }
 
       .ez-t h1,
       .ez-t h2 {
-        font-size: clamp(1.38rem, 5.8vw, 1.75rem);
-      }
-
-      .ez-t p {
-        font-size: 0.86rem;
-        line-height: 1.35;
+        font-size: clamp(1.4rem, 6vw, 1.8rem);
       }
     }
 
@@ -2167,7 +2114,6 @@
       color: #ffffff !important;
       text-decoration: none !important;
       letter-spacing: 0.01em !important;
-      transform: translateX(2px);
     }
 
     .ew-prog {

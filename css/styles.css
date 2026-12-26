@@ -4102,7 +4102,6 @@ body.is-loading {
 .mfg-card:hover .mfg-card__readmore,
 .card-readmore:hover {
   text-underline-offset: 8px;
-  letter-spacing: 0.04em;
 }
 
 /* 13. FORM INPUTS & CONTROL STYLING */
@@ -8549,7 +8548,7 @@ body.modal-open {
       font-size: clamp(15px, 1.15vw, 21px) !important;
       letter-spacing: 0px;
       display: inline-block;
-      transition: font-variation-settings 0.28s cubic-bezier(0.22, 1, 0.36, 1), font-weight 0.28s cubic-bezier(0.22, 1, 0.36, 1), letter-spacing 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: color 0.2s ease;
     }
 
     .site-header .nav__link::after {
@@ -8557,7 +8556,12 @@ body.modal-open {
       content: none !important;
     }
 
-    .site-header .nav__link:hover,
+    .site-header .nav__link:hover {
+      color: #ff701b !important;
+      background-color: transparent !important;
+      text-decoration: none !important;
+    }
+
     .site-header .nav__link.is-active {
       color: #ff701b !important;
       font-weight: 600 !important;
@@ -8884,11 +8888,7 @@ body.modal-open {
     .site-footer.is-in .footer__capsules { opacity: 1; transform: none; transition-delay: 0.34s; }
 
     .footer__list .footer__link {
-      transition: color 0.2s ease, transform 0.22s ease;
-    }
-
-    .footer__list .footer__link:hover {
-      transform: translateX(4px);
+      transition: color 0.2s ease;
     }
 
     .footer__icon-pill {
