@@ -538,9 +538,14 @@
     lastActiveElement = triggerEl || document.activeElement;
     modal.classList.add("is-open");
     modal.setAttribute("aria-hidden", "false");
+    modal.setAttribute("data-lenis-prevent", "");
+    document.documentElement.classList.add("modal-open");
+    document.documentElement.style.overflow = "hidden";
     document.body.classList.add("modal-open");
     document.body.style.overflow = "hidden";
     if (lenisInstance) lenisInstance.stop();
+    const dialog = modal.querySelector(".modal-dialog");
+    if (dialog) dialog.scrollTop = 0;
     activeModal = modal;
 
     // Focus first interactive element or close button
@@ -556,6 +561,8 @@
 
     modal.classList.remove("is-open");
     modal.setAttribute("aria-hidden", "true");
+    document.documentElement.classList.remove("modal-open");
+    document.documentElement.style.overflow = "";
     document.body.classList.remove("modal-open");
     document.body.style.overflow = "";
     if (lenisInstance) lenisInstance.start();

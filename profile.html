@@ -55,15 +55,21 @@
 
     .page-banner--about {
       background: #ffffff url('images/banners/about-banner.webp') right center / 100% 100% no-repeat !important;
-      min-height: clamp(360px, 33vw, 520px) !important;
-      padding-block: clamp(3.5rem, 6vw, 5.5rem) !important;
+      min-height: clamp(280px, 25vw, 460px) !important;
+      padding-block: clamp(2.5rem, 4.2vw, 3.85rem) !important;
       border-block-end: 1px solid #e2e8f0 !important;
     }
 
-    @media (max-width: 1023px) {
+    @media (min-width: 768px) and (max-width: 1023px) {
       .page-banner--about {
         background-size: cover !important;
         min-height: clamp(300px, 42vh, 420px) !important;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .page-banner--about {
+        background: #ffffff url('images/banners/about-banner-mobile.jpg') center bottom / 100% auto no-repeat !important;
       }
     }
 

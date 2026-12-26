@@ -495,14 +495,14 @@
     }
 
     /* Responsive Contact Banner */
-    @media (max-width: 1199px) {
+    @media (min-width: 768px) and (max-width: 1199px) {
       .page-banner--contact {
         background-size: cover !important;
         background-position: 75% center !important;
       }
     }
 
-    @media (max-width: 1023px) {
+    @media (min-width: 768px) and (max-width: 1023px) {
       .page-banner--contact {
         min-height: clamp(260px, 34vw, 340px) !important;
         padding-block: clamp(2.25rem, 5vw, 3.25rem) !important;
@@ -510,10 +510,6 @@
     }
 
     @media (max-width: 767px) {
-      .page-banner--contact::before {
-        background: linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.88) 65%, rgba(255, 255, 255, 0.55) 100%) !important;
-      }
-
       .page-banner--contact .page-banner__box {
         max-width: 100%;
         padding-left: 0.9rem;
@@ -528,13 +524,6 @@
         margin-left: calc(4px + 0.9rem) !important;
         max-width: calc(100% - 4px - 0.9rem);
         padding: 0.7rem 1.45rem !important;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .page-banner--contact {
-        min-height: 240px !important;
-        padding-block: 2rem !important;
       }
     }
   </style>
