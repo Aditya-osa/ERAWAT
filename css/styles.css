@@ -8130,7 +8130,7 @@ min-height: clamp(280px, 25vw, 460px) !important;
     background-position: center bottom !important;
     background-size: 100% auto !important;
     background-repeat: no-repeat !important;
-    min-height: clamp(410px, 108vw, 540px) !important;
+    min-height: clamp(410px, 130vw, 540px) !important;
     padding-block: clamp(2rem, 7vw, 3rem) clamp(11.5rem, 45vw, 17rem) !important;
     align-items: flex-start !important;
   }
@@ -9110,7 +9110,6 @@ main .join-us-title span {
 main .section:not(.page-banner):not(.cta-band) h3:not(.cf-card__title):not(.cc-info__title),
 main .mfg-card__headline,
 main .cert-card__title,
-main .tree-card__title,
 main .join-section-legend {
   font-family: var(--heading-font) !important;
   font-weight: var(--heading-weight);
@@ -9118,6 +9117,15 @@ main .join-section-legend {
   letter-spacing: -0.01em;
   color: var(--heading-color);
   -webkit-text-fill-color: var(--heading-color);
+}
+
+main .tree-card__title {
+  font-family: var(--heading-font) !important;
+  font-weight: var(--heading-weight);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
 }
 
 /* Laptop-only: slightly reduce inner page banner height */
