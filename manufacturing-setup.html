@@ -321,6 +321,33 @@
         padding: 0.75rem 0.9rem;
       }
     }
+
+    .mfg-setup-stat,
+    .mfg-setup-media {
+      opacity: 0;
+      transform: translateX(-36px);
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .mfg-setup-stats.is-in .mfg-setup-stat,
+    .mfg-setup-media.is-in {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .mfg-setup-stats.is-in .mfg-setup-stat:nth-child(1) { transition-delay: 0.1s; }
+    .mfg-setup-stats.is-in .mfg-setup-stat:nth-child(2) { transition-delay: 0.35s; }
+    .mfg-setup-stats.is-in .mfg-setup-stat:nth-child(3) { transition-delay: 0.6s; }
+    .mfg-setup-stats.is-in .mfg-setup-stat:nth-child(4) { transition-delay: 0.85s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .mfg-setup-stat,
+      .mfg-setup-media {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
   </style>
 </head>
 <body>
@@ -570,7 +597,7 @@
             </div>
           </div>
 
-          <div class="mfg-setup-media" data-aos="fade-left" data-aos-delay="150">
+          <div class="mfg-setup-media">
             <div class="mfg-setup-media__frame">
               <img src="images/mansetup-new.jpg" alt="Cleanroom automated capsule production line">
             </div>
@@ -771,5 +798,37 @@
 
   <script src="js/aos.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script>
+    (function () {
+      var targets = document.querySelectorAll('.mfg-setup-stats, .mfg-setup-media');
+      if (!targets.length || !('IntersectionObserver' in window)) {
+        targets.forEach(function (el) { el.classList.add('is-in'); });
+        return;
+      }
+      var started = false;
+      function startObserve() {
+        if (started) return;
+        started = true;
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            entry.target.classList.toggle('is-in', entry.isIntersecting);
+          });
+        }, { threshold: 0.2 });
+        targets.forEach(function (el) { io.observe(el); });
+      }
+      var loader = document.getElementById('pageLoader');
+      if (!loader || loader.classList.contains('is-hidden')) {
+        startObserve();
+      } else {
+        var mo = new MutationObserver(function () {
+          if (loader.classList.contains('is-hidden')) {
+            mo.disconnect();
+            setTimeout(startObserve, 120);
+          }
+        });
+        mo.observe(loader, { attributes: true, attributeFilter: ['class'] });
+      }
+    })();
+  </script>
 </body>
 </html>
