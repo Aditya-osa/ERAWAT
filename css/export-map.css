@@ -1,0 +1,927 @@
+/* ==========================================================================
+   EXPORT-MAP.CSS — Export Page & Dotted World Map Styles (Home Design Parity)
+   ========================================================================== */
+
+/* Universal Shadow Removal & Font Smoothing (Matching Home Page) */
+*,
+*::before,
+*::after {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Top Utility Bar (Matching Home Page) */
+.site-topbar {
+  background-color: #063d18 !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 44' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0.52' y1='0.5' x2='1' y2='0.15'%3E%3Cstop offset='0%25' stop-color='%230a4c1d'/%3E%3Cstop offset='42%25' stop-color='%231d731b'/%3E%3Cstop offset='82%25' stop-color='%233fa319'/%3E%3Cstop offset='100%25' stop-color='%2356be1f'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0.78' y1='1' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23115319'/%3E%3Cstop offset='65%25' stop-color='%23237218'/%3E%3Cstop offset='100%25' stop-color='%23368f19'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1440' height='44' fill='%23063d18'/%3E%3Cpath d='M0,0 L1040,0 C1008,18 962,34 908,44 L0,44 Z' fill='url(%23g2)'/%3E%3Cpath d='M0,0 L965,0 C928,18 880,34 820,44 L0,44 Z' fill='url(%23g1)'/%3E%3C/svg%3E") !important;
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+  font-size: 0.88rem !important;
+  line-height: 1 !important;
+}
+
+.site-topbar__inner {
+  padding: 9px clamp(8px, 1vw, 12px) !important;
+}
+
+.site-topbar__icon {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+.site-topbar__muted {
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+
+.site-topbar__link {
+  color: #ffffff !important;
+}
+
+.site-topbar__social {
+  padding: 4px 12px !important;
+  font-size: 0.82rem !important;
+}
+
+@media (max-width: 767px) {
+  .site-topbar__inner {
+    padding: 8px 8px !important;
+    font-size: 0.75rem !important;
+    flex-wrap: wrap !important;
+    gap: 6px 12px !important;
+  }
+
+  .site-topbar__left,
+  .site-topbar__right {
+    flex-wrap: wrap !important;
+    flex-shrink: 1 !important;
+    min-width: 0 !important;
+    gap: 6px 10px !important;
+  }
+
+  .site-topbar__muted {
+    display: none !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .site-topbar__inner {
+    font-size: 0.72rem !important;
+  }
+
+  .site-topbar__left .site-topbar__divider,
+  .site-topbar__right .site-topbar__divider {
+    display: none !important;
+  }
+}
+
+/* Header & Footer Parity (Matching Home Page) */
+.site-header .brand__logo {
+  filter: brightness(0) !important;
+}
+
+.site-header .header__inner {
+  padding-inline: clamp(8px, 1vw, 12px) !important;
+}
+
+@media (min-width: 1024px) {
+  .site-header .header__inner {
+    padding-block: clamp(14px, 1.6vh, 22px) !important;
+  }
+
+  .site-header .nav__link {
+    white-space: nowrap !important;
+  }
+}
+
+.site-footer .footer__link:hover,
+.site-footer a:hover {
+  color: #ff9c52 !important;
+}
+
+/* Page Banner (Matching About Page Design) */
+.page-banner--about {
+  background: #ffffff url('../images/banners/about-banner.webp') center center / cover no-repeat !important;
+  min-height: 24.33vw !important;
+  padding-block: clamp(2rem, 4vw, 4.5rem) !important;
+  border-block-end: 1px solid #e2e8f0 !important;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .page-banner--about {
+    background-size: cover !important;
+    min-height: clamp(300px, 42vh, 420px) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .page-banner--about {
+    background: #ffffff url('../images/banners/about-banner-mobile.jpg') center bottom / 100% auto no-repeat !important;
+    min-height: clamp(410px, 130vw, 540px) !important;
+    padding-block: clamp(2rem, 7vw, 3rem) clamp(11.5rem, 45vw, 17rem) !important;
+    align-items: flex-start !important;
+  }
+}
+
+.page-banner--about .page-banner__inner {
+  align-items: flex-start !important;
+  text-align: left !important;
+}
+
+.page-banner--about .page-banner__title {
+  text-align: left !important;
+  margin-inline: 0 !important;
+  color: #1C552C !important;
+  -webkit-text-fill-color: #1C552C !important;
+  font-size: clamp(2.25rem, 4.5vw, 3.8rem) !important;
+  white-space: nowrap;
+  margin-bottom: 0.45rem !important;
+}
+
+@media (max-width: 480px) {
+  .page-banner--about .page-banner__title {
+    white-space: normal;
+  }
+}
+
+.page-banner--about .page-banner__title span {
+  color: #f36f0b !important;
+  -webkit-text-fill-color: #f36f0b !important;
+}
+
+.page-banner__box {
+  border-left: 4px solid #f36f0b;
+  padding-left: 1.15rem;
+  margin-bottom: 1.25rem;
+  max-width: 520px;
+}
+
+.page-banner__desc {
+  margin: 0 !important;
+  font-size: clamp(1rem, 1.15vw, 1.18rem) !important;
+  line-height: 1.45 !important;
+  color: #1e293b !important;
+  font-weight: 500;
+}
+
+.page-banner__cta.btn-gradient-pill {
+  background: #bd2920 !important;
+  border-color: #bd2920 !important;
+  color: #ffffff !important;
+  text-transform: uppercase;
+  min-height: 48px !important;
+  padding: 14px 26px !important;
+  font-size: 0.92rem !important;
+  font-weight: 600 !important;
+  margin-left: calc(4px + 1.15rem);
+}
+
+.page-banner__cta.btn-gradient-pill::before {
+  background: #ff6600 !important;
+}
+
+.page-banner__cta.btn-gradient-pill:hover {
+  background: #ff6600 !important;
+  border-color: #ff6600 !important;
+}
+
+.export-map-section {
+  background: #ffffff !important;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+  padding-block: clamp(3.25rem, 5.5vw, 4.75rem);
+  position: relative;
+  overflow: hidden;
+}
+
+.export-map-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.export-map-header__copy {
+  max-width: 48rem;
+}
+
+.export-map-header__controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.export-map-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1.1rem;
+  border: 1px solid #c0c0c0;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #1C552C;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.export-map-toggle:hover,
+.export-map-toggle:focus-visible {
+  background: #eef6ea;
+  border-color: #1C552C;
+  color: #1C552C;
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.export-map-toggle__dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: #ff701b;
+}
+
+.export-map-toggle[aria-pressed="true"] .export-map-toggle__dot {
+  background: #71717a;
+}
+
+/* Main Map Canvas Card */
+.world-map-card {
+  position: relative;
+  /* background: #fafafa; */
+  /* border: 1px solid #e2e8f0; */
+  border-radius: 14px;
+  padding: clamp(1rem, 2.5vw, 2.25rem) clamp(0.75rem, 2vw, 1.75rem);
+}
+
+.world-map_wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 104 / 60;
+  max-width: 1120px;
+  margin: 0 auto;
+  user-select: none;
+}
+
+.world-map_icon {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  line-height: 0;
+}
+
+.world-map_icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+/* SVG Dot Colors */
+.wm-land-layer {
+  fill: #d4d4d8;
+}
+
+.wm-land-layer [data-motion="animate-cell-breathe"] {
+  transition: opacity 0.25s linear;
+  will-change: opacity;
+}
+
+.wm-land-layer [data-motion="animate-cell-glow"] {
+  fill: #d4d4d8;
+  will-change: fill;
+}
+
+/* Erawat Export Markets (Neutral land color without whole-area orange fill) */
+.wm-export-layer {
+  fill: #d4d4d8;
+}
+
+.wm-export-layer .wm-export-static {
+  fill: #d4d4d8;
+}
+
+.wm-export-layer .wm-export-deep {
+  fill: #d4d4d8;
+}
+
+.wm-export-layer [data-motion="animate-export-breathe"] {
+  fill: #d4d4d8;
+  will-change: opacity;
+}
+
+/* Animated Trade Lanes from India */
+.wm-lane-layer {
+  fill: #0f172a;
+}
+
+.wm-lane-layer [data-motion="animate-lane-run"] {
+  opacity: 0.14;
+  will-change: opacity;
+}
+
+/* Hub Labels & Pulsing Ping Rings (Halden-style)
+   Anchor the pin ITSELF at (left, top), and position the text pill around it
+   so wide labels never push the pin dot off its continent. */
+.world-map_label {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+  background: none;
+  border: 0;
+  padding: 0;
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  color: #18181b;
+  font-family: var(--font-heading);
+  text-decoration: none;
+  transition: transform 200ms ease, z-index 0s;
+}
+
+.world-map_label:hover,
+.world-map_label:focus-visible,
+.world-map_label.is-active {
+  z-index: 12;
+  outline: none;
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+.world-map_label-pin {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.world-map_label-outlined {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid #ea580c;
+  opacity: 0;
+  transform: scale(1);
+  pointer-events: none;
+  animation: wm-hub-ping 2.8s cubic-bezier(0.2, 0.7, 0.2, 1) infinite;
+}
+
+.world-map_label--origin .world-map_label-outlined {
+  border-color: #0f172a;
+  border-width: 2px;
+  animation-duration: 2.2s;
+}
+
+.world-map_label-on-accent {
+  position: relative;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #ea580c;
+  border: 1.5px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(234, 88, 12, 0.45);
+}
+
+.world-map_label--origin .world-map_label-on-accent {
+  width: 15px;
+  height: 15px;
+  background: #0f172a;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 2px #ea580c, 0 2px 8px rgba(15, 23, 42, 0.35);
+}
+
+.world-map_label-text {
+  position: absolute;
+  left: calc(100% + 4px);
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: clamp(0.625rem, 0.5rem + 0.35vw, 0.88rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: #18181b;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(24, 24, 27, 0.14);
+  padding: 0.22rem 0.5rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(4px);
+}
+
+.world-map_label--origin .world-map_label-text {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.world-map_label--left .world-map_label-text {
+  left: auto;
+  right: calc(100% + 4px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.world-map_label--top .world-map_label-text {
+  left: 50%;
+  top: auto;
+  bottom: calc(100% + 4px);
+  transform: translateX(-50%);
+}
+
+.world-map_label--bottom .world-map_label-text {
+  left: 50%;
+  top: calc(100% + 4px);
+  transform: translateX(-50%);
+}
+
+/* Ping keyframes */
+@keyframes wm-hub-ping {
+  0% {
+    opacity: 0.85;
+    transform: scale(0.95);
+  }
+  75% {
+    opacity: 0;
+    transform: scale(3.2);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(3.2);
+  }
+}
+
+.world-map_wrap[data-paused="true"] .world-map_label-outlined {
+  animation-play-state: paused;
+}
+
+/* Floating Active Region Detail Pill */
+.world-map-detail {
+  margin-top: 1rem;
+  padding: 0.85rem 1.1rem;
+  border-top: 1px solid #e4e4e7;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.world-map-detail__info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 0.85rem;
+  font-size: 0.875rem;
+  color: #3f3f46;
+}
+
+.world-map-detail__badge {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #ea580c;
+  background: rgba(234, 88, 12, 0.1);
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.world-map-detail__badge--origin {
+  color: #ffffff;
+  background: #0f172a;
+}
+
+.world-map-detail__text {
+  color: #27272a;
+  line-height: 1.45;
+}
+
+/* Legend */
+.world-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1.25rem;
+  font-size: 0.78rem;
+  color: #52525b;
+}
+
+.world-map-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  white-space: nowrap;
+}
+
+.world-map-legend__swatch {
+  width: 0.625rem;
+  height: 0.625rem;
+  display: inline-block;
+  border-radius: 2px;
+}
+
+.world-map-legend__swatch--origin {
+  background: #0f172a;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.5px #ea580c;
+}
+
+.world-map-legend__swatch--export {
+  background: #ea580c;
+}
+
+.world-map-legend__swatch--land {
+  background: #d4d4d8;
+}
+
+.world-map-legend__swatch--lane {
+  background: #0f172a;
+  width: 0.85rem;
+  height: 0.2rem;
+  border-radius: 999px;
+}
+
+/* Subtle highlight when clicking a hub to jump to region card */
+.export-card.is-map-highlighted {
+  border-color: #ea580c !important;
+  box-shadow: 0 12px 30px rgba(234, 88, 12, 0.14) !important;
+  transform: translateY(-3px);
+  transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms ease;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .world-map_label-outlined {
+    animation: none;
+    opacity: 0;
+  }
+  .wm-lane-layer [data-motion="animate-lane-run"] {
+    opacity: 0.55;
+  }
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 767px) {
+  .world-map-card {
+    padding: 0.75rem 0.5rem 0.9rem;
+  }
+
+  .world-map_label-text {
+    font-size: 0.56rem;
+    padding: 0.14rem 0.34rem;
+  }
+
+  .world-map_label-pin {
+    width: 8px;
+    height: 8px;
+    flex: 0 0 8px;
+  }
+
+  .world-map_label-on-accent {
+    width: 6px;
+    height: 6px;
+  }
+
+  .world-map_label--origin .world-map_label-on-accent {
+    width: 7px;
+    height: 7px;
+  }
+
+  .world-map-detail {
+    padding: 0.75rem 0.5rem 0.25rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 520px) {
+  /* Hide crowded micro-labels on very narrow screens; keep pins interactive! */
+  .world-map_label-text {
+    display: none;
+  }
+  .world-map_label.is-active .world-map_label-text {
+    display: inline-block;
+  }
+}
+
+/* ==========================================================================
+   EXCLUSIVE AGENTS / DISTRIBUTORS SECTION
+   ========================================================================== */
+.distributors-section {
+  background: #f1f5f9 !important;
+  background-color: #f1f5f9 !important;
+  padding-block: clamp(3.25rem, 5.5vw, 4.75rem);
+}
+
+.distributors-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2.25rem;
+}
+
+.distributors-header__copy {
+  max-width: 42rem;
+}
+
+.distributors-header .section-heading {
+  margin-bottom: 0;
+}
+
+.export-heading--duo {
+  color: #1C552C !important;
+  -webkit-text-fill-color: #1C552C !important;
+}
+
+.export-heading--duo span {
+  color: #ff701b !important;
+  -webkit-text-fill-color: #ff701b !important;
+}
+
+.distributors-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.distributor-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 2rem 1.75rem;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 220ms ease, border-color 220ms ease;
+}
+
+.distributor-card:hover,
+.distributor-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: #1C552C;
+}
+
+.distributor-card__logo-box {
+  width: 100%;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+  background: #ffffff;
+  border-radius: 0.75rem;
+}
+
+.distributor-card__logo {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.distributor-card__name {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #1C552C !important;
+  -webkit-text-fill-color: #1C552C !important;
+  margin: 0 0 0.45rem;
+}
+
+.distributor-card__country {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1C552C;
+  background: #eef6ea;
+  border: 1px solid #d5e8cb;
+  padding: 0.3rem 0.85rem;
+  border-radius: 9999px;
+}
+
+@media (max-width: 640px) {
+  .distributors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .distributor-card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .distributor-card__logo-box {
+    height: 130px;
+  }
+}
+
+/* ==========================================================================
+   EXPORT AREAS LIST & EXPORT CONTACT CARDS
+   ========================================================================== */
+.export-areas-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+  margin-bottom: clamp(1.5rem, 2.5vw, 2.25rem);
+}
+
+.export-areas-list__label {
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #1C552C;
+  white-space: nowrap;
+}
+
+.export-areas-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.export-areas-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #1C552C;
+  background: #eef6ea;
+  border: 1px solid #d5e8cb;
+  border-radius: 9999px;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.export-areas-pill:hover {
+  background: #fff7ed;
+  border-color: #ff701b;
+  color: #ff701b;
+}
+
+.export-map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.export-contact-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.export-contact-card {
+  /* flex: 1 1 auto; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.75rem;
+  background: #ffffff;
+  border: 1px solid #d5ddd2;
+  border-radius: 16px;
+  padding: 1.75rem 1.75rem;
+  transition: border-color 220ms ease;
+}
+
+.export-contact-card:hover {
+  border-color: #1C552C;
+}
+
+.export-contact-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.export-contact-card__title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #c2590a !important;
+  -webkit-text-fill-color: #c2590a !important;
+  margin: 0 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #d4d4d8;
+}
+
+.export-contact-card__title::before {
+  content: "";
+  width: 3px;
+  height: 14px;
+  border-radius: 2px;
+  background: #ea580c;
+  flex-shrink: 0;
+}
+
+.export-contact-card__company {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: #0f172a;
+}
+
+.export-contact-card__text {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #52525b;
+}
+
+.export-contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  color: #333333;
+}
+
+.export-contact-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.export-contact-list li:first-child {
+  padding-top: 0.25rem;
+}
+
+.export-contact-list li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.export-contact-list a {
+  font-weight: 600;
+  color: #0f172a;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.export-contact-list a:hover {
+  color: #ea580c;
+  text-decoration: underline;
+}
+
+.export-contact-list span {
+  font-size: 0.85rem;
+  color: #6b7280;
+  text-align: right;
+}
+
+@media (max-width: 991px) {
+  .export-map-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .export-contact-grid {
+    display: flex;
+  }
+}
+
+@media (max-width: 767px) {
+  .export-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .export-contact-card {
+    padding: 1.25rem 1.35rem;
+  }
+}

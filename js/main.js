@@ -1428,8 +1428,7 @@
         formId: "contactPageForm",
         formType: "Contact Form",
         statusId: "contactFormStatus",
-        successMsg:
-          "Thank you! Your message has been received. Redirecting...",
+        successMsg: "Thank you! Your message has been received. Redirecting...",
       },
       {
         formId: "sampleDispatchForm",
@@ -1553,7 +1552,7 @@
               ease: "power3.out",
               force3D: true,
               clearProps: "transform",
-            }
+            },
           );
         }
         if (window.ScrollTrigger) {

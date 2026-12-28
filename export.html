@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/styles.css?v=2.5">
   <link rel="stylesheet" href="css/aos.css">
+  <link rel="stylesheet" href="css/export-map.css?v=2.0">
 </head>
 <body>
   <!-- ====================================================================
@@ -185,215 +186,270 @@
 
   <main id="mainContent">
     <!-- 1. Page Banner -->
-    <section class="page-banner" aria-label="Page Header">
-      <div class="page-banner__video-wrap" aria-hidden="true">
-        <video class="page-banner__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/banners/innerbanner-poster.jpg" src="images/banners/innerbanner.mp4">
-          <source src="images/banners/innerbanner.mp4" type="video/mp4">
-        </video>
-        <div class="page-banner__overlay"></div>
-      </div>
+    <section class="page-banner page-banner--about" aria-label="Page Header">
       <div class="container page-banner__inner">
-        <h1 class="page-banner__title">Global Export</h1>
+        <div class="page-banner__box">
+          <h1 class="page-banner__title">Global <span>Export</span></h1>
+        </div>
+        <a class="btn-gradient-pill page-banner__cta" href="#exportNetwork"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Know More</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Know More</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
       </div>
     </section>
 
-    <!-- 2. Global Export Overview & Stats -->
-    <section class="section">
+    <!-- 2b. Interactive Dotted Global Export Map (Halden-style) -->
+    <section class="section export-map-section" id="exportNetwork" aria-label="Interactive Global Export Network Map">
       <div class="container">
-        <div class="split-layout">
-          <div class="split-layout__content" data-aos="fade-right">
-            <span class="section-tag"><span class="section-tag__dot"></span>One Star Export House</span>
-            <h2 class="split-layout__heading">Delivering zero-defect capsules across 40+ countries.</h2>
-            <p class="split-layout__lead">
-              From our WHO-cGMP automated cleanrooms in Central India, Erawat Pharma Limited exports over 12 billion empty hard Gelatin and HPMC vegetarian capsules annually to pharmaceutical, nutraceutical, and contract manufacturing partners worldwide â€” including regulated markets across Europe and the United States.
+        <div class="export-map-header">
+          <div class="export-map-header__copy" data-aos="fade-up" data-aos-duration="700">
+            <span class="section-tag"><span class="section-tag__dot"></span>Export Footprint</span>
+            <h2 class="section-heading export-heading--duo" style="margin-top: 0.5rem;">Export <span>Areas</span></h2>
+            <p class="section-lead">
+              With our depth of experience and width of vision, we, Erawat Pharma Limited is involved in exporting its product range in various regions world wide.
             </p>
-            <p class="split-layout__lead">
-              Recognized by the Directorate General of Foreign Trade (DGFT) as a <strong>One Star Export House</strong>, our dedicated export desk manages documentation, customs clearances, moisture-barrier export packaging, and dependable air and sea freight schedules.
-            </p>
-            <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 0.5rem;">
-              <button type="button" class="btn-gradient-pill" data-open-modal="modalSendInquiry">
-                <span class="btn-anim__text">
-                  <span class="btn-anim__text-track">
-                    <span class="btn-anim__text-item">Send Export Inquiry</span>
-                    <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Export Inquiry</span>
-                  </span>
-                </span>
-                <span class="btn-anim__icon">
-                  <span class="btn-anim__icon-track">
-                    <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg>
-                    <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg>
-                  </span>
-                </span>
-              </button>
-              <a class="btn-outline-pill btn-outline-dark" href="request-sample.html">Request Export Sample</a>
+          </div>
+          
+        </div>
+
+        <div class="export-areas-list" aria-label="Export regions" data-aos="fade-up" data-aos-duration="650" data-aos-delay="100">
+          <span class="export-areas-list__label">Hard Gelatin Capsules</span>
+          <div class="export-areas-pills">
+            <span class="export-areas-pill">Europe</span>
+            <span class="export-areas-pill">Asia</span>
+            <span class="export-areas-pill">Africa</span>
+            <span class="export-areas-pill">North America</span>
+            <span class="export-areas-pill">South America</span>
+            <span class="export-areas-pill">Middle East &amp; UAE</span>
+            <span class="export-areas-pill">Australia</span>
+          </div>
+        </div>
+
+        <div class="export-map-layout">
+          <div class="world-map-card" data-aos="fade-up" data-aos-duration="750" data-aos-delay="100">
+          <div data-export-map="" data-paused="false" class="world-map_wrap">
+            <div aria-label="A dotted world map of Erawat Pharma Limited export markets and trade lanes from India" role="img" class="world-map_icon w-embed">
+              <svg viewBox="0 0 104 60" role="img" aria-label="Interactive dotted world map of Erawat Pharma Limited export markets and live trade lanes from India" xmlns="http://www.w3.org/2000/svg">
+                <g class="wm-land-layer">
+                  <path class="wm-land-static" d="M34.1 0.1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-5 1h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm24 0h0.76v0.76h-0.76zm-35 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm22 0h0.76v0.76h-0.76zm-43 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm15 0h0.76v0.76h-0.76zm10 0h0.76v0.76h-0.76zm10 0h0.76v0.76h-0.76zm-55 1h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm25 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm18 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-80 1h0.76v0.76h-0.76zm14 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm11 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm17 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm9 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-85 1h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm10 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm8 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm16 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-86 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm7 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm9 0h0.76v0.76h-0.76zm10 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm-85 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm8 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm26 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-85 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm23 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-87 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm21 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-87 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm23 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm-87 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm12 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm8 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm-85 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm12 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm-79 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm13 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm-80 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm8 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm-78 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm7 0h0.76v0.76h-0.76zm14 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm7 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-79 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm18 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm-79 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm18 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-75 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm15 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-74 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm13 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-74 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm14 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-74 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm15 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm-76 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm17 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-73 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm19 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-73 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm20 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-77 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm20 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm7 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm-75 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm23 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm-73 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm22 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-69 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm23 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-69 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm20 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-67 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm26 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm-66 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm27 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm-62 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm27 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-58 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm21 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm8 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-54 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm16 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm10 0h0.76v0.76h-0.76zm8 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-57 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm15 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm9 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm6 0h0.76v0.76h-0.76zm8 0h0.76v0.76h-0.76zm-61 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm13 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm16 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm-59 1h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm19 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm19 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-59 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm18 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm18 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-59 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm16 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm20 0h0.76v0.76h-0.76zm10 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-67 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm16 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm22 0h0.76v0.76h-0.76zm9 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-67 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm16 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm-32 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm19 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm27 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm-65 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm18 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm23 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-64 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm17 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm22 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-65 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm19 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm24 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-65 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm19 0h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm25 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-66 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm20 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm26 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm4 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-66 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm25 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm27 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-66 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm54 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-66 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm58 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-65 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm60 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-64 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm70 0h0.76v0.76h-0.76zm-72 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm61 0h0.76v0.76h-0.76zm9 0h0.76v0.76h-0.76zm-72 1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm61 0h0.76v0.76h-0.76zm8 0h0.76v0.76h-0.76zm-70 1h0.76v0.76h-0.76zm68 0h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm-1 1h0.76v0.76h-0.76zm-67 1h0.76v0.76h-0.76z"/>
+                  <g data-motion="animate-cell-breathe" data-phase="0.000"><path d="M29.1 5.1h0.76v0.76h-0.76zm45 2h0.76v0.76h-0.76zm-13 1h0.76v0.76h-0.76zm16 0h0.76v0.76h-0.76zm-10 3h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm19 1h0.76v0.76h-0.76zm-3 1h0.76v0.76h-0.76zm-32 3h0.76v0.76h-0.76zm6 1h0.76v0.76h-0.76zm-8 1h0.76v0.76h-0.76zm6 12h0.76v0.76h-0.76zm8 2h0.76v0.76h-0.76zm-11 2h0.76v0.76h-0.76zm-1 1h0.76v0.76h-0.76zm0 5h0.76v0.76h-0.76zm-24 1h0.76v0.76h-0.76zm-4 2h0.76v0.76h-0.76zm33 1h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.063"><path d="M37.1 5.1h0.76v0.76h-0.76zm-9 2h0.76v0.76h-0.76zm8 0h0.76v0.76h-0.76zm-25 1h0.76v0.76h-0.76zm10 0h0.76v0.76h-0.76zm23 0h0.76v0.76h-0.76zm35 1h0.76v0.76h-0.76zm-56 1h0.76v0.76h-0.76zm20 2h0.76v0.76h-0.76zm13 0h0.76v0.76h-0.76zm-23 1h0.76v0.76h-0.76zm24 1h0.76v0.76h-0.76zm16 1h0.76v0.76h-0.76zm8 0h0.76v0.76h-0.76zm-3 1h0.76v0.76h-0.76zm-17 5h0.76v0.76h-0.76zm12 0h0.76v0.76h-0.76zm12 1h0.76v0.76h-0.76zm-9 2h0.76v0.76h-0.76zm6 5h0.76v0.76h-0.76zm-22 8h0.76v0.76h-0.76zm-6 2h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.125"><path d="M12.1 5.1h0.76v0.76h-0.76zm53 5h0.76v0.76h-0.76zm-26 1h0.76v0.76h-0.76zm-29 1h0.76v0.76h-0.76zm69 3h0.76v0.76h-0.76zm-6 1h0.76v0.76h-0.76zm-10 1h0.76v0.76h-0.76zm10 8h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm-29 3h0.76v0.76h-0.76zm13 2h0.76v0.76h-0.76zm-14 3h0.76v0.76h-0.76zm9 3h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.188"><path d="M32.1 1.1h0.76v0.76h-0.76zm5 2h0.76v0.76h-0.76zm7 4h0.76v0.76h-0.76zm45 6h0.76v0.76h-0.76zm-82 1h0.76v0.76h-0.76zm25 0h0.76v0.76h-0.76zm59 0h0.76v0.76h-0.76zm-14 2h0.76v0.76h-0.76zm-18 1h0.76v0.76h-0.76zm11 0h0.76v0.76h-0.76zm4 1h0.76v0.76h-0.76zm8 2h0.76v0.76h-0.76zm8 2h0.76v0.76h-0.76zm-35 1h0.76v0.76h-0.76zm-29 15h0.76v0.76h-0.76zm56 1h0.76v0.76h-0.76zm-45 5h0.76v0.76h-0.76zm25 0h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.250"><path d="M40.1 3.1h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm-14 1h0.76v0.76h-0.76zm9 0h0.76v0.76h-0.76zm44 4h0.76v0.76h-0.76zm-55 1h0.76v0.76h-0.76zm54 0h0.76v0.76h-0.76zm5 3h0.76v0.76h-0.76zm-32 6h0.76v0.76h-0.76zm5 4h0.76v0.76h-0.76zm27 4h0.76v0.76h-0.76zm-10 11h0.76v0.76h-0.76zm11 2h0.76v0.76h-0.76zm-53 5h0.76v0.76h-0.76zm19 1h0.76v0.76h-0.76zm-22 1h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.313"><path d="M67.1 2.1h0.76v0.76h-0.76zm-30 7h0.76v0.76h-0.76zm-27 2h0.76v0.76h-0.76zm65 1h0.76v0.76h-0.76zm2 3h0.76v0.76h-0.76zm-16 1h0.76v0.76h-0.76zm-4 3h0.76v0.76h-0.76zm-2 2h0.76v0.76h-0.76zm2 2h0.76v0.76h-0.76zm5 2h0.76v0.76h-0.76zm-9 16h0.76v0.76h-0.76zm3 4h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.375"><path d="M41.1 2.1h0.76v0.76h-0.76zm30 4h0.76v0.76h-0.76zm-41 1h0.76v0.76h-0.76zm58 0h0.76v0.76h-0.76zm-61 1h0.76v0.76h-0.76zm9 0h0.76v0.76h-0.76zm7 0h0.76v0.76h-0.76zm18 2h0.76v0.76h-0.76zm14 0h0.76v0.76h-0.76zm10 6h0.76v0.76h-0.76zm-52 28h0.76v0.76h-0.76zm30 1h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.438"><path d="M42.1 5.1h0.76v0.76h-0.76zm1 0h0.76v0.76h-0.76zm29 1h0.76v0.76h-0.76zm-52 1h0.76v0.76h-0.76zm57 0h0.76v0.76h-0.76zm-10 1h0.76v0.76h-0.76zm17 2h0.76v0.76h-0.76zm-11 3h0.76v0.76h-0.76zm-2 1h0.76v0.76h-0.76zm-17 1h0.76v0.76h-0.76zm25 1h0.76v0.76h-0.76zm-25 5h0.76v0.76h-0.76zm27 4h0.76v0.76h-0.76zm-6 4h0.76v0.76h-0.76zm-15 2h0.76v0.76h-0.76zm-26 12h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm-7 14h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.500"><path d="M78.1 3.1h0.76v0.76h-0.76zm-68 3h0.76v0.76h-0.76zm28 1h0.76v0.76h-0.76zm54 0h0.76v0.76h-0.76zm-49 4h0.76v0.76h-0.76zm29 3h0.76v0.76h-0.76zm-1 6h0.76v0.76h-0.76zm5 2h0.76v0.76h-0.76zm-15 2h0.76v0.76h-0.76zm12 0h0.76v0.76h-0.76zm9 2h0.76v0.76h-0.76zm-7 2h0.76v0.76h-0.76zm-31 4h0.76v0.76h-0.76zm8 12h0.76v0.76h-0.76zm-17 2h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.563"><path d="M43.1 1.1h0.76v0.76h-0.76zm-30 5h0.76v0.76h-0.76zm57 3h0.76v0.76h-0.76zm16 2h0.76v0.76h-0.76zm-15 1h0.76v0.76h-0.76zm-10 3h0.76v0.76h-0.76zm11 0h0.76v0.76h-0.76zm-36 1h0.76v0.76h-0.76zm36 0h0.76v0.76h-0.76zm10 1h0.76v0.76h-0.76zm0 8h0.76v0.76h-0.76zm-27 4h0.76v0.76h-0.76zm2 0h0.76v0.76h-0.76zm-34 6h0.76v0.76h-0.76zm37 7h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.625"><path d="M45.1 5.1h0.76v0.76h-0.76zm-24 1h0.76v0.76h-0.76zm65 0h0.76v0.76h-0.76zm-72 2h0.76v0.76h-0.76zm79 0h0.76v0.76h-0.76zm-69 2h0.76v0.76h-0.76zm-16 2h0.76v0.76h-0.76zm29 0h0.76v0.76h-0.76zm-6 1h0.76v0.76h-0.76zm61 0h0.76v0.76h-0.76zm-13 9h0.76v0.76h-0.76zm-33 7h0.76v0.76h-0.76zm35 1h0.76v0.76h-0.76zm-37 1h0.76v0.76h-0.76zm41 2h0.76v0.76h-0.76zm-23 5h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.688"><path d="M44.1 6.1h0.76v0.76h-0.76zm-37 2h0.76v0.76h-0.76zm77 1h0.76v0.76h-0.76zm3 0h0.76v0.76h-0.76zm0 1h0.76v0.76h-0.76zm-78 1h0.76v0.76h-0.76zm57 0h0.76v0.76h-0.76zm-28 2h0.76v0.76h-0.76zm16 0h0.76v0.76h-0.76zm19 1h0.76v0.76h-0.76zm-37 1h0.76v0.76h-0.76zm7 0h0.76v0.76h-0.76zm23 3h0.76v0.76h-0.76zm17 0h0.76v0.76h-0.76zm0 9h0.76v0.76h-0.76zm-50 18h0.76v0.76h-0.76zm21 2h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.750"><path d="M39.1 3.1h0.76v0.76h-0.76zm38 7h0.76v0.76h-0.76zm9 0h0.76v0.76h-0.76zm-48 1h0.76v0.76h-0.76zm34 1h0.76v0.76h-0.76zm10 6h0.76v0.76h-0.76zm-22 4h0.76v0.76h-0.76zm-7 13h0.76v0.76h-0.76zm-27 1h0.76v0.76h-0.76zm5 1h0.76v0.76h-0.76zm2 2h0.76v0.76h-0.76zm22 0h0.76v0.76h-0.76zm-1 6h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.813"><path d="M36.1 5.1h0.76v0.76h-0.76zm35 0h0.76v0.76h-0.76zm-47 2h0.76v0.76h-0.76zm48 0h0.76v0.76h-0.76zm18 0h0.76v0.76h-0.76zm-53 1h0.76v0.76h-0.76zm-16 1h0.76v0.76h-0.76zm60 1h0.76v0.76h-0.76zm-23 6h0.76v0.76h-0.76zm11 2h0.76v0.76h-0.76zm-13 5h0.76v0.76h-0.76zm22 5h0.76v0.76h-0.76zm-34 5h0.76v0.76h-0.76zm11 5h0.76v0.76h-0.76zm30 1h0.76v0.76h-0.76zm-22 4h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.875"><path d="M35.1 2.1h0.76v0.76h-0.76zm57 3h0.76v0.76h-0.76zm-21 2h0.76v0.76h-0.76zm-32 1h0.76v0.76h-0.76zm50 1h0.76v0.76h-0.76zm-58 3h0.76v0.76h-0.76zm28 7h0.76v0.76h-0.76zm27 6h0.76v0.76h-0.76zm-27 11h0.76v0.76h-0.76zm-26 7h0.76v0.76h-0.76zm29 3h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-breathe" data-phase="0.938"><path d="M41.1 5.1h0.76v0.76h-0.76zm-28 4h0.76v0.76h-0.76zm55 2h0.76v0.76h-0.76zm9 0h0.76v0.76h-0.76zm2 1h0.76v0.76h-0.76zm5 0h0.76v0.76h-0.76zm-24 1h0.76v0.76h-0.76zm0 2h0.76v0.76h-0.76zm13 3h0.76v0.76h-0.76zm-20 11h0.76v0.76h-0.76zm-23 14h0.76v0.76h-0.76zm7 0h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-glow" data-phase="0.000"><path d="M23.1 7.1h0.76v0.76h-0.76zm53 0h0.76v0.76h-0.76zm-8 2h0.76v0.76h-0.76zm-32 1h0.76v0.76h-0.76zm1 1h0.76v0.76h-0.76zm-28 1h0.76v0.76h-0.76zm69 12h0.76v0.76h-0.76zm-2 3h0.76v0.76h-0.76zm-13 5h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-glow" data-phase="0.100"><path d="M24.1 5.1h0.76v0.76h-0.76zm68 6h0.76v0.76h-0.76zm0 4h0.76v0.76h-0.76zm-61 28h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-glow" data-phase="0.200"><path d="M30.1 2.1h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-glow" data-phase="0.300"><path d="M44.1 5.1h0.76v0.76h-0.76zm-21 3h0.76v0.76h-0.76zm32 6h0.76v0.76h-0.76zm20 1h0.76v0.76h-0.76zm-21 2h0.76v0.76h-0.76zm0 14h0.76v0.76h-0.76zm28 0h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-glow" data-phase="0.400"><path d="M43.1 2.1h0.76v0.76h-0.76zm42 3h0.76v0.76h-0.76zm-16 3h0.76v0.76h-0.76zm14 0h0.76v0.76h-0.76zm-21 10h0.76v0.76h-0.76zm22 5h0.76v0.76h-0.76zm-12 4h0.76v0.76h-0.76zm-39 22h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-glow" data-phase="0.500"><path d="M61.1 11.1h0.76v0.76h-0.76zm18 3h0.76v0.76h-0.76zm0 24h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-glow" data-phase="0.600"><path d="M81.1 8.1h0.76v0.76h-0.76zm-14 9h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-glow" data-phase="0.700"><path d="M76.1 8.1h0.76v0.76h-0.76zm-15 1h0.76v0.76h-0.76zm-26 30h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-glow" data-phase="0.800"><path d="M32.1 5.1h0.76v0.76h-0.76zm5 1h0.76v0.76h-0.76zm55 6h0.76v0.76h-0.76zm-4 1h0.76v0.76h-0.76zm-82 1h0.76v0.76h-0.76zm25 0h0.76v0.76h-0.76zm30 9h0.76v0.76h-0.76zm-8 20h0.76v0.76h-0.76z"/></g>
+                  <g data-motion="animate-cell-glow" data-phase="0.900"><path d="M39.1 6.1h0.76v0.76h-0.76zm13 11h0.76v0.76h-0.76z"/></g>
+                </g>
+                <g class="wm-export-layer">
+                  <path class="wm-export-static" d="M19.1 14.1h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm0 1h0.84v0.84h-0.84zm-2 1h0.84v0.84h-0.84zm2 0h0.84v0.84h-0.84zm-2 1h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm30 4h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm-2 1h0.84v0.84h-0.84zm2 0h0.84v0.84h-0.84zm-31 1h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm28 0h0.84v0.84h-0.84zm-30 1h0.84v0.84h-0.84zm2 0h0.84v0.84h-0.84zm29 0h0.84v0.84h-0.84zm-31 1h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm42 3h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm1 1h0.84v0.84h-0.84zm7 0h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm-11 1h0.84v0.84h-0.84zm10 0h0.84v0.84h-0.84zm2 0h0.84v0.84h-0.84zm4 0h0.84v0.84h-0.84zm2 0h0.84v0.84h-0.84zm-17 1h0.84v0.84h-0.84zm10 0h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm4 0h0.84v0.84h-0.84zm-58 1h0.84v0.84h-0.84zm3 0h0.84v0.84h-0.84zm55 0h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm-59 1h0.84v0.84h-0.84zm2 0h0.84v0.84h-0.84zm34 9h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm-1 1h0.84v0.84h-0.84zm2 0h0.84v0.84h-0.84zm-1 1h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm29 2h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm0 1h0.84v0.84h-0.84zm-59 1h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm56 0h0.84v0.84h-0.84zm2 0h0.84v0.84h-0.84zm-57 1h0.84v0.84h-0.84zm-1 1h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84z"/>
+                  <path class="wm-export-deep" d="M20.1 15.1h0.84v0.84h-0.84zm0 1h0.84v0.84h-0.84zm30 6h0.84v0.84h-0.84zm0 1h0.84v0.84h-0.84zm-30 1h0.84v0.84h-0.84zm42 5h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84zm0 1h0.84v0.84h-0.84zm9 0h0.84v0.84h-0.84zm6 1h0.84v0.84h-0.84zm-21 12h0.84v0.84h-0.84zm31 4h0.84v0.84h-0.84zm-58 2h0.84v0.84h-0.84zm1 0h0.84v0.84h-0.84z"/>
+                  <g data-motion="animate-export-breathe" data-phase="0.000"><path d="M32.1 48.1h0.84v0.84h-0.84zm56 0h0.84v0.84h-0.84zm-58 2h0.84v0.84h-0.84z"/></g>
+                  <g data-motion="animate-export-breathe" data-phase="0.250"><path d="M19.1 15.1h0.84v0.84h-0.84zm0 8h0.84v0.84h-0.84zm32 0h0.84v0.84h-0.84zm10 6h0.84v0.84h-0.84z"/></g>
+                  <g data-motion="animate-export-breathe" data-phase="0.500"><path d="M64.1 28.1h0.84v0.84h-0.84zm-2 2h0.84v0.84h-0.84zm16 0h0.84v0.84h-0.84zm-20 12h0.84v0.84h-0.84zm-2 2h0.84v0.84h-0.84z"/></g>
+                  <g data-motion="animate-export-breathe" data-phase="0.750"><path d="M21.1 17.1h0.84v0.84h-0.84zm28 4h0.84v0.84h-0.84zm-28 4h0.84v0.84h-0.84zm52 4h0.84v0.84h-0.84zm-10 2h0.84v0.84h-0.84zm8 0h0.84v0.84h-0.84zm8 0h0.84v0.84h-0.84zm-58 2h0.84v0.84h-0.84zm66 14h0.84v0.84h-0.84z"/></g>
+                </g>
+                <g class="wm-lane-layer">
+                  <g data-motion="animate-lane-run" data-lane-index="1" data-phase="0.031"><path d="M71.2 29.2h0.56v0.56h-0.56zm1 3h0.56v0.56h-0.56zm-1 0h0.56v0.56h-0.56zm3 -1h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="2" data-phase="0.063"><path d="M69.2 27.2h0.56v0.56h-0.56zm0 1h0.56v0.56h-0.56zm1 5h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="3" data-phase="0.094"><path d="M68.2 26.2h0.56v0.56h-0.56zm0 1h0.56v0.56h-0.56zm2 1h0.56v0.56h-0.56zm2 2h0.56v0.56h-0.56zm-1 3h0.56v0.56h-0.56zm-2 2h0.56v0.56h-0.56zm6 -3h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="4" data-phase="0.125"><path d="M66.2 24.2h0.56v0.56h-0.56zm0 2h0.56v0.56h-0.56zm3 1h0.56v0.56h-0.56zm-1 9h0.56v0.56h-0.56zm5 -6h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="5" data-phase="0.156"><path d="M64.2 23.2h0.56v0.56h-0.56zm0 2h0.56v0.56h-0.56zm7 9h0.56v0.56h-0.56zm-4 3h0.56v0.56h-0.56zm9 -4h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="6" data-phase="0.188"><path d="M63.2 22.2h0.56v0.56h-0.56zm0 2h0.56v0.56h-0.56zm5 2h0.56v0.56h-0.56zm3 3h0.56v0.56h-0.56zm-5 10h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="7" data-phase="0.219"><path d="M61.2 21.2h0.56v0.56h-0.56zm0 3h0.56v0.56h-0.56zm9 10h0.56v0.56h-0.56zm-5 6h0.56v0.56h-0.56zm12 -6h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="8" data-phase="0.250"><path d="M59.2 20.2h0.56v0.56h-0.56zm0 3h0.56v0.56h-0.56zm8 2h0.56v0.56h-0.56zm3 10h0.56v0.56h-0.56zm-7 6h0.56v0.56h-0.56zm11 -11h0.56v0.56h-0.56zm4 5h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="9" data-phase="0.281"><path d="M58.2 19.2h0.56v0.56h-0.56zm0 3h0.56v0.56h-0.56zm8 2h0.56v0.56h-0.56zm4 5h0.56v0.56h-0.56zm-8 13h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="10" data-phase="0.313"><path d="M56.2 18.2h0.56v0.56h-0.56zm0 4h0.56v0.56h-0.56zm13 14h0.56v0.56h-0.56zm-8 7h0.56v0.56h-0.56zm18 -7h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="11" data-phase="0.344"><path d="M54.2 17.2h0.56v0.56h-0.56zm0 4h0.56v0.56h-0.56zm11 2h0.56v0.56h-0.56zm-5 21h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="12" data-phase="0.375"><path d="M53.2 16.2h0.56v0.56h-0.56zm0 5h0.56v0.56h-0.56zm10 2h0.56v0.56h-0.56zm6 5h0.56v0.56h-0.56zm-1 9h0.56v0.56h-0.56zm-10 8h0.56v0.56h-0.56zm17 -16h0.56v0.56h-0.56zm4 8h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="13" data-phase="0.406"><path d="M51.2 15.2h0.56v0.56h-0.56zm0 5h0.56v0.56h-0.56zm6 25h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="14" data-phase="0.438"><path d="M50.2 15.2h0.56v0.56h-0.56zm0 5h0.56v0.56h-0.56zm12 2h0.56v0.56h-0.56zm5 16h0.56v0.56h-0.56zm-11 8h0.56v0.56h-0.56zm24 -8h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="15" data-phase="0.469"><path d="M48.2 14.2h0.56v0.56h-0.56zm0 5h0.56v0.56h-0.56zm7 28h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="16" data-phase="0.500"><path d="M46.2 14.2h0.56v0.56h-0.56zm0 5h0.56v0.56h-0.56zm15 3h0.56v0.56h-0.56zm7 6h0.56v0.56h-0.56zm-1 11h0.56v0.56h-0.56zm-14 9h0.56v0.56h-0.56zm23 -18h0.56v0.56h-0.56zm5 9h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="17" data-phase="0.531"><path d="M45.2 13.2h0.56v0.56h-0.56zm0 6h0.56v0.56h-0.56zm15 2h0.56v0.56h-0.56zm6 18h0.56v0.56h-0.56zm-14 9h0.56v0.56h-0.56zm30 -9h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="18" data-phase="0.563"><path d="M43.2 13.2h0.56v0.56h-0.56zm0 6h0.56v0.56h-0.56zm8 30h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="19" data-phase="0.594"><path d="M41.2 13.2h0.56v0.56h-0.56zm0 6h0.56v0.56h-0.56zm18 2h0.56v0.56h-0.56zm8 7h0.56v0.56h-0.56zm-2 12h0.56v0.56h-0.56zm-16 9h0.56v0.56h-0.56zm34 -9h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="20" data-phase="0.625"><path d="M40.2 12.2h0.56v0.56h-0.56zm0 7h0.56v0.56h-0.56zm18 2h0.56v0.56h-0.56zm-10 28h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="21" data-phase="0.656"><path d="M38.2 12.2h0.56v0.56h-0.56zm0 7h0.56v0.56h-0.56zm26 22h0.56v0.56h-0.56zm-17 9h0.56v0.56h-0.56zm37 -9h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="22" data-phase="0.688"><path d="M37.2 12.2h0.56v0.56h-0.56zm0 7h0.56v0.56h-0.56zm20 2h0.56v0.56h-0.56zm9 7h0.56v0.56h-0.56zm-21 22h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="23" data-phase="0.719"><path d="M35.2 12.2h0.56v0.56h-0.56zm0 8h0.56v0.56h-0.56zm28 21h0.56v0.56h-0.56zm-19 9h0.56v0.56h-0.56zm41 -8h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="24" data-phase="0.750"><path d="M33.2 12.2h0.56v0.56h-0.56zm0 8h0.56v0.56h-0.56zm23 1h0.56v0.56h-0.56zm6 21h0.56v0.56h-0.56zm-20 8h0.56v0.56h-0.56zm35 -20h0.56v0.56h-0.56zm8 13h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="25" data-phase="0.781"><path d="M32.2 13.2h0.56v0.56h-0.56zm0 7h0.56v0.56h-0.56zm23 1h0.56v0.56h-0.56zm10 8h0.56v0.56h-0.56zm-24 21h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="26" data-phase="0.813"><path d="M30.2 13.2h0.56v0.56h-0.56zm0 8h0.56v0.56h-0.56zm31 21h0.56v0.56h-0.56zm-22 9h0.56v0.56h-0.56zm47 -7h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="27" data-phase="0.844"><path d="M28.2 13.2h0.56v0.56h-0.56zm0 8h0.56v0.56h-0.56zm26 0h0.56v0.56h-0.56zm-16 29h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="28" data-phase="0.875"><path d="M27.2 14.2h0.56v0.56h-0.56zm0 8h0.56v0.56h-0.56zm26 0h0.56v0.56h-0.56zm11 7h0.56v0.56h-0.56zm-4 14h0.56v0.56h-0.56zm-23 7h0.56v0.56h-0.56zm41 -19h0.56v0.56h-0.56zm9 14h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="29" data-phase="0.906"><path d="M25.2 14.2h0.56v0.56h-0.56zm0 8h0.56v0.56h-0.56zm10 28h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="30" data-phase="0.938"><path d="M24.2 15.2h0.56v0.56h-0.56zm0 8h0.56v0.56h-0.56zm28 -1h0.56v0.56h-0.56zm7 21h0.56v0.56h-0.56zm-25 7h0.56v0.56h-0.56zm54 -4h0.56v0.56h-0.56z"/></g>
+                  <g data-motion="animate-lane-run" data-lane-index="31" data-phase="0.969"><path d="M22.2 15.2h0.56v0.56h-0.56zm0 9h0.56v0.56h-0.56zm10 26h0.56v0.56h-0.56z"/></g>
+                </g>
+              </svg>
             </div>
+
+            <!-- Hub Markers & Pulsing Ping Rings -->
+            <button type="button" class="world-map_label world-map_label--origin world-map_label--top is-active" data-region="india" style="left: 69.7%; top: 50.8%;" aria-label="India origin manufacturing hub">
+              <span class="world-map_label-pin" aria-hidden="true">
+                <span data-motion="animate-hub-ping" class="world-map_label-outlined"></span>
+                <span class="world-map_label-on-accent"></span>
+              </span>
+              <span class="world-map_label-text">India</span>
+            </button>
+
+            <button type="button" class="world-map_label world-map_label--top" data-region="canada" style="left: 19.7%; top: 26.7%;" aria-label="Canada export market">
+              <span class="world-map_label-pin" aria-hidden="true">
+                <span data-motion="animate-hub-ping" class="world-map_label-outlined"></span>
+                <span class="world-map_label-on-accent"></span>
+              </span>
+              <span class="world-map_label-text">Canada</span>
+            </button>
+
+            <button type="button" class="world-map_label world-map_label--left" data-region="usa" style="left: 19.7%; top: 40.8%;" aria-label="USA export market">
+              <span class="world-map_label-pin" aria-hidden="true">
+                <span data-motion="animate-hub-ping" class="world-map_label-outlined"></span>
+                <span class="world-map_label-on-accent"></span>
+              </span>
+              <span class="world-map_label-text">USA</span>
+            </button>
+
+            <button type="button" class="world-map_label" data-region="mexico" style="left: 20.5%; top: 53.5%;" aria-label="Mexico export market">
+              <span class="world-map_label-pin" aria-hidden="true">
+                <span data-motion="animate-hub-ping" class="world-map_label-outlined"></span>
+                <span class="world-map_label-on-accent"></span>
+              </span>
+              <span class="world-map_label-text">Mexico</span>
+            </button>
+
+            <button type="button" class="world-map_label" data-region="south-america" style="left: 30.2%; top: 82.5%;" aria-label="South America export market">
+              <span class="world-map_label-pin" aria-hidden="true">
+                <span data-motion="animate-hub-ping" class="world-map_label-outlined"></span>
+                <span class="world-map_label-on-accent"></span>
+              </span>
+              <span class="world-map_label-text">South America</span>
+            </button>
+
+            <button type="button" class="world-map_label world-map_label--top" data-region="europe" style="left: 48.6%; top: 38.0%;" aria-label="Europe export market">
+              <span class="world-map_label-pin" aria-hidden="true">
+                <span data-motion="animate-hub-ping" class="world-map_label-outlined"></span>
+                <span class="world-map_label-on-accent"></span>
+              </span>
+              <span class="world-map_label-text">Europe</span>
+            </button>
+
+            <button type="button" class="world-map_label world-map_label--left" data-region="middle-east" style="left: 60.8%; top: 49.7%;" aria-label="Middle East and UAE export market">
+              <span class="world-map_label-pin" aria-hidden="true">
+                <span data-motion="animate-hub-ping" class="world-map_label-outlined"></span>
+                <span class="world-map_label-on-accent"></span>
+              </span>
+              <span class="world-map_label-text">Middle East &amp; UAE</span>
+            </button>
+
+            <button type="button" class="world-map_label" data-region="africa" style="left: 55.3%; top: 72.5%;" aria-label="Africa export market">
+              <span class="world-map_label-pin" aria-hidden="true">
+                <span data-motion="animate-hub-ping" class="world-map_label-outlined"></span>
+                <span class="world-map_label-on-accent"></span>
+              </span>
+              <span class="world-map_label-text">Africa</span>
+            </button>
+
+            <button type="button" class="world-map_label" data-region="asia" style="left: 75.5%; top: 52.5%;" aria-label="Asia export market">
+              <span class="world-map_label-pin" aria-hidden="true">
+                <span data-motion="animate-hub-ping" class="world-map_label-outlined"></span>
+                <span class="world-map_label-on-accent"></span>
+              </span>
+              <span class="world-map_label-text">Asia</span>
+            </button>
+
+            <button type="button" class="world-map_label world-map_label--bottom" data-region="australia" style="left: 85.1%; top: 79.2%;" aria-label="Australia export market">
+              <span class="world-map_label-pin" aria-hidden="true">
+                <span data-motion="animate-hub-ping" class="world-map_label-outlined"></span>
+                <span class="world-map_label-on-accent"></span>
+              </span>
+              <span class="world-map_label-text">Australia</span>
+            </button>
           </div>
-          <div class="split-layout__media" data-aos="fade-left" data-aos-delay="150">
-            <div class="ph" data-ratio="4:3">
-              <img src="images/banners/bannerawat4.jpeg" alt="Erawat zero-defect optical inspection and global pharmaceutical export capsules">
-            </div>
           </div>
-        </div>
 
-        <div class="stat-strip" data-aos="fade-up">
-          <div class="stat-strip__item">
-            <span class="stat-strip__num">40+</span>
-            <span class="stat-strip__label">Countries served across 6 continents</span>
-          </div>
-          <div class="stat-strip__item">
-            <span class="stat-strip__num">12B+</span>
-            <span class="stat-strip__label">Empty capsules supplied annually</span>
-          </div>
-          <div class="stat-strip__item">
-            <span class="stat-strip__num">DMF #018249</span>
-            <span class="stat-strip__label">US FDA Type IV Drug Master File</span>
-          </div>
-          <div class="stat-strip__item">
-            <span class="stat-strip__num">1 Star</span>
-            <span class="stat-strip__label">Govt. of India Export House Status</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Regional Reach & Compliance Alignment -->
-    <section class="section" style="background: #f8fafc; border-block: 1px solid #e2e8f0;">
-      <div class="container">
-        <div style="max-width: 48rem;" data-aos="fade-up">
-          <span class="section-tag"><span class="section-tag__dot"></span>Worldwide Footprint</span>
-          <h2 class="section-heading" style="margin-top: 0.5rem;">Tailored compliance for every destination market.</h2>
-          <p class="section-lead">
-            Different pharmacopoeias, religious certifications, and climate zones demand specialized export support. We align specifications and dossiers to your destination country requirements.
-          </p>
-        </div>
-
-        <div class="export-regions-grid">
-          <article class="export-card" data-aos="fade-up" data-aos-delay="100">
-            <span class="export-card__tag">Europe (EU &amp; UK)</span>
-            <h3 class="export-card__title">European Formulators &amp; CMOs</h3>
-            <p class="export-card__desc">High-speed Gelatin and HPMC capsule shells manufactured under WHO-cGMP and ISO 9001 quality systems with complete batch traceability and COA dossiers.</p>
-          </article>
-
-          <article class="export-card" data-aos="fade-up" data-aos-delay="150">
-            <span class="export-card__tag">Americas</span>
-            <h3 class="export-card__title">North &amp; Latin America</h3>
-            <p class="export-card__desc">Backed by US FDA Drug Master File filings (Type IV DMF #018249 &amp; #17515), TSE/BSE-free raw material traceability, and Kosher certification.</p>
-          </article>
-
-          <article class="export-card" data-aos="fade-up" data-aos-delay="200">
-            <span class="export-card__tag">Middle East &amp; GCC</span>
-            <h3 class="export-card__title">Halal-Certified Supply</h3>
-            <p class="export-card__desc">JUHF Halal-certified Gelatin and plant-based HPMC capsules aligned with MS 1500:2019 &amp; GSO regulatory standards for Gulf and MENA markets.</p>
-          </article>
-
-          <article class="export-card" data-aos="fade-up" data-aos-delay="250">
-            <span class="export-card__tag">Asia-Pacific</span>
-            <h3 class="export-card__title">Regional Pharma &amp; Nutraceuticals</h3>
-            <p class="export-card__desc">Short sea and air transit times from India supporting hygroscopic formulations, botanicals, and high-volume Rx filling operations.</p>
-          </article>
-
-          <article class="export-card" data-aos="fade-up" data-aos-delay="300">
-            <span class="export-card__tag">Africa</span>
-            <h3 class="export-card__title">Climate-Protected Consignments</h3>
-            <p class="export-card__desc">Multi-layer moisture-barrier liners inside heavy-duty corrugated export cartons preserve shell elasticity and locking integrity in humid corridors.</p>
-          </article>
-
-          <article class="export-card" data-aos="fade-up" data-aos-delay="350">
-            <span class="export-card__tag">CIS &amp; Emerging Markets</span>
-            <h3 class="export-card__title">Custom Branding &amp; Bulk Supply</h3>
-            <p class="export-card__desc">Sizes 00 through 5 with axial/radial custom logo printing, metallic or pearl color matching, and flexible LC or wire-transfer trade terms.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. One Star Export House Recognition & Documentation -->
-    <section class="section">
-      <div class="container">
-        <div class="export-recognition-grid">
-          <article class="cert-card" data-aos="fade-right" data-open-modal="modalCertLightbox" data-cert-title="One Star Export House Recognition" data-cert-issuer="Ministry of Commerce and Industry / DGFT, Govt. of India" data-cert-img="images/cert/ecert6.jpg">
-            <div class="cert-card__preview">
-              <img src="images/cert/ecert6.jpg" alt="One Star Export House Recognition Certificate" loading="lazy" width="425" height="603">
-              <div class="cert-card__preview-overlay">
-                <span class="cert-card__preview-badge">View Certificate</span>
+          <div class="export-contact-grid">
+            <div class="export-contact-card" data-aos="fade-up" data-aos-duration="650" data-aos-delay="120">
+              <div class="export-contact-section">
+                <h3 class="export-contact-card__title">Address</h3>
+                <p class="export-contact-card__company">ERAWAT PHARMA LIMITED</p>
+                <p class="export-contact-card__text">
+                  12-C/FA, Scheme No. 94, Ring Road, Near Pipliyahana Square<br>
+                  Indore - 452016, Madhya Pradesh, India
+                </p>
+              </div>
+              <div class="export-contact-section">
+                <h3 class="export-contact-card__title">Phone</h3>
+                <ul class="export-contact-list">
+                  <li><a href="tel:+917316659107">+91 731 6659107</a><span>Exim Department</span></li>
+                  <li><a href="tel:+917316659119">+91 731 6659119</a><span>Marketing</span></li>
+                  <li><a href="tel:+917316659101">+91 731 6659101</a><span>Sales</span></li>
+                  <li><a href="tel:+917316659104">+91 731 6659104</a><span>Sales</span></li>
+                </ul>
               </div>
             </div>
-            <div>
-              <span class="cert-card__badge">Govt. Recognition</span>
-              <h3 class="cert-card__title">One Star Export House</h3>
-              <p class="cert-card__body-text">Official Certificate of Recognition issued by the Directorate General of Foreign Trade (DGFT), Ministry of Commerce &amp; Industry, Government of India.</p>
-            </div>
-            <div class="cert-card__footer">
-              <span class="cert-card__valid">Status: Recognized (Till 2028)</span>
-              <button type="button" class="cert-card__btn"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">View Document</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">View Document</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
-            </div>
-          </article>
-
-          <div class="split-layout__content" data-aos="fade-left" data-aos-delay="100">
-            <span class="section-tag"><span class="section-tag__dot"></span>Regulatory &amp; Trade Desk</span>
-            <h2 class="split-layout__heading">Audit-ready export documentation on every shipment.</h2>
-            <p class="split-layout__lead">
-              Smooth customs clearance and regulatory registration are critical to uninterrupted capsule supply. Our export documentation team prepares complete shipping and technical packets before dispatch.
-            </p>
-            <ul class="export-doc-list">
-              <li>
-                <svg class="export-doc-list__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-                <span><strong>Batch Quality Packet:</strong> Lot-specific Certificate of Analysis (COA), microbiological test summary, and pharmacopeial compliance declaration.</span>
-              </li>
-              <li>
-                <svg class="export-doc-list__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-                <span><strong>Customs &amp; Banking Set:</strong> Commercial Invoice, Packing List, Certificate of Origin, Airway Bill / Bill of Lading, and Export Letter of Credit (LC) compliance.</span>
-              </li>
-              <li>
-                <svg class="export-doc-list__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-                <span><strong>Origin &amp; Diet Compliance:</strong> TSE/BSE-Free certificates, JUHF Halal, Kosher supervision letters, and US FDA DMF Type IV reference access.</span>
-              </li>
-              <li>
-                <svg class="export-doc-list__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-                <span><strong>Direct Export Desk:</strong> Dedicated coordination via <a href="mailto:marketing@erawatgroup.com" style="color: var(--green-700); font-weight: 600;">marketing@erawatgroup.com</a> and <a href="tel:+917316659100" style="color: var(--green-700); font-weight: 600;">+91 731 6659100</a>.</span>
-              </li>
-            </ul>
-            <div style="margin-top: 0.5rem;">
-              <a class="btn-gradient-pill" href="certification.html">
-                <span class="btn-anim__text">
-                  <span class="btn-anim__text-track">
-                    <span class="btn-anim__text-item">View All Certifications</span>
-                    <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">View All Certifications</span>
-                  </span>
-                </span>
-                <span class="btn-anim__icon">
-                  <span class="btn-anim__icon-track">
-                    <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg>
-                    <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg>
-                  </span>
-                </span>
-              </a>
-            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. Export Packaging & Transit Protection -->
-    <section class="section" style="background: #f8fafc; border-block-start: 1px solid #e2e8f0;">
+    <!-- 3. Exclusive Agents / Distributors -->
+    <section class="section distributors-section" aria-label="Our Exclusive Agents and Distributors">
       <div class="container">
-        <div style="max-width: 48rem;" data-aos="fade-up">
-          <span class="section-tag"><span class="section-tag__dot"></span>Sea &amp; Air Freight Packaging</span>
-          <h2 class="section-heading" style="margin-top: 0.5rem;">Engineered to preserve moisture &amp; shell integrity in transit.</h2>
-          <p class="section-lead">
-            Empty capsules are sensitive to ambient humidity and stacking loads during international shipping. Every Erawat export carton is sealed inside double food-grade poly liners with batch barcode labels for end-to-end traceability.
-          </p>
+        <div class="distributors-header" data-aos="fade-up" data-aos-duration="700">
+          <div class="distributors-header__copy">
+            <span class="section-tag"><span class="section-tag__dot"></span>Global Partners</span>
+            <h2 class="section-heading export-heading--duo" style="margin-top: 0.5rem;">Our Exclusive Agents<span> / Distributors</span></h2>
+          </div>
+          <div>
+            <button type="button" class="btn-gradient-pill" data-open-modal="modalSendInquiry">
+              <span class="btn-anim__text">
+                <span class="btn-anim__text-track">
+                  <span class="btn-anim__text-item">Become a Distributor</span>
+                  <span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Become a Distributor</span>
+                </span>
+              </span>
+              <span class="btn-anim__icon">
+                <span class="btn-anim__icon-track">
+                  <svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg>
+                  <svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg>
+                </span>
+              </span>
+            </button>
+          </div>
         </div>
 
-        <div class="gallery-grid gallery-grid--packaging gallery-grid--full-height">
-          <div class="gallery-tile gallery-tile--full-height" data-aos="zoom-in" data-aos-delay="100">
-            <img src="images/pack1n.jpg" alt="Erawat Pharma Limited Corrugated Export Packaging Carton - Front" loading="lazy">
-            <span class="gallery-tile__caption">01 Export Packaging Carton (Front)</span>
-          </div>
-          <div class="gallery-tile gallery-tile--full-height" data-aos="zoom-in" data-aos-delay="200">
-            <img src="images/packaging-box2.png" alt="Erawat Pharma Limited Corrugated Export Packaging Carton - Side" loading="lazy">
-            <span class="gallery-tile__caption">02 Export Packaging Carton (Side)</span>
-          </div>
+        <div class="distributors-grid">
+          <a class="distributor-card" href="#" data-aos="fade-up" data-aos-duration="650" data-aos-delay="100">
+            <div class="distributor-card__logo-box">
+              <img class="distributor-card__logo" src="images/distributors/pharma-trade.png" alt="Pharma Trade logo" loading="lazy">
+            </div>
+            <h3 class="distributor-card__name">PHARMA TRADE</h3>
+            <span class="distributor-card__country">Bangladesh</span>
+          </a>
+
+          <a class="distributor-card" href="#" data-aos="fade-up" data-aos-duration="650" data-aos-delay="180">
+            <div class="distributor-card__logo-box">
+              <img class="distributor-card__logo" src="images/distributors/al-mostakbal.jpg" alt="Al Mostakbal for Import &amp; Export logo" loading="lazy">
+            </div>
+            <h3 class="distributor-card__name">AL MOSTAKBAL</h3>
+            <span class="distributor-card__country">Egypt</span>
+          </a>
         </div>
       </div>
     </section>
@@ -401,7 +457,7 @@
     <!-- 6. CTA Band -->
     <section class="cta-band cta-band--about" aria-label="Call to Action">
       <div class="container cta-band__inner cta-about__inner">
-        <div class="cta-about__left">
+        <div class="cta-about__left" data-aos="fade-up" data-aos-duration="650">
           <div class="cta-about__eyebrow-row">
             <span class="section-tag"><span class="section-tag__dot"></span>Let's Collaborate</span>
           </div>
@@ -410,7 +466,7 @@
           </h2>
         </div>
 
-        <div class="cta-about__right">
+        <div class="cta-about__right" data-aos="fade-up" data-aos-duration="650" data-aos-delay="100">
           <div class="cta-band__actions cta-about__actions">
           <a class="btn-outline-white" href="request-sample.html">Request Export Sample</a>
           <button type="button" class="btn-gradient-pill cta-about__btn-orange" data-open-modal="modalSendInquiry"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Contact Export Team</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Contact Export Team</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
@@ -606,5 +662,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="js/animations.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/export-map.js?v=1.0" defer></script>
 </body>
 </html>
