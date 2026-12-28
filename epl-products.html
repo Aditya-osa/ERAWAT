@@ -324,33 +324,22 @@
 
             <!-- 2. Space 1: Dedicated Inter-Card Info Bay between Gelatin & Specialty (ZERO OVERLAP) -->
             <div class="tree-space-bay tree-space-bay--left" id="treeBayLeft">
-              <!-- Gelatin Specifications Table Panel (Shows in Space 1 ONLY on Hover) -->
-              <div class="tree-bay-panel tree-bay-panel--gelatin" id="bayPanelGelatin" role="region" aria-label="Gelatin Weight and Volume Specifications">
-                <div class="tree-bay-panel__head tree-bay-panel__head--red">
-                  <h4 class="tree-bay-panel__title">WEIGHT OF CAPSULE &amp; VOLUME</h4>
-                  <p class="tree-bay-panel__sub">Average Weight (Â±5%) &amp; Volume (cc)</p>
+              <!-- Live Specialty Item Panel (Shows in Space 2 ONLY on Hover) -->
+              <div class="tree-bay-panel tree-bay-panel--specialty" id="bayPanelSpecialty" role="region" aria-label="Specialty Capsule Feature Details">
+                <div class="tree-bay-panel__head tree-bay-panel__head--blue">
+                  <span class="tree-bay-panel__icon" id="baySpecialtyIcon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="8" width="13" height="8" rx="4" transform="rotate(-35 9.5 12)" />
+                      <line x1="6" y1="9" x2="13" y2="15" transform="rotate(-35 9.5 12)" />
+                      <circle cx="18" cy="5" r="1.2" fill="currentColor"/>
+                      <circle cx="21" cy="9" r="1.6" fill="currentColor"/>
+                      <circle cx="16" cy="10" r="1" fill="currentColor"/>
+                    </svg>
+                  </span>
+                  <h4 class="tree-bay-panel__title" id="baySpecialtyTitle">Sticky Free Capsules</h4>
                 </div>
-                <div class="tree-bay-table-scroll">
-                  <table class="tree-bay-table">
-                    <thead>
-                      <tr>
-                        <th>Size</th>
-                        <th>Avg. Wt(mg)</th>
-                        <th>Vol(cc)</th>
-                        <th>Suitable(1g/cc)</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr><td><strong>00</strong></td><td>119</td><td>0.95</td><td>950 mg</td></tr>
-                      <tr><td><strong>0EL</strong></td><td>104</td><td>0.78</td><td>780 mg</td></tr>
-                      <tr><td><strong>0</strong></td><td>96</td><td>0.68</td><td>680 mg</td></tr>
-                      <tr><td><strong>1</strong></td><td>76</td><td>0.50</td><td>480 mg</td></tr>
-                      <tr><td><strong>2</strong></td><td>63</td><td>0.37</td><td>370 mg</td></tr>
-                      <tr><td><strong>3</strong></td><td>50</td><td>0.30</td><td>300 mg</td></tr>
-                      <tr><td><strong>4</strong></td><td>40</td><td>0.21</td><td>210 mg</td></tr>
-                      <tr><td><strong>5</strong></td><td>28</td><td>0.13</td><td>130 mg</td></tr>
-                    </tbody>
-                  </table>
+                <div class="tree-bay-panel__body">
+                  <p class="tree-bay-panel__desc" id="baySpecialtyDesc">These capsules are specially designed for dry powder medicaments . The residual medicine left in the capsules is substantially less as compared to normal capsules, thus releasing proper desired dosage.</p>
                 </div>
               </div>
             </div>
@@ -523,22 +512,33 @@
 
             <!-- 4. Space 2: Dedicated Inter-Card Info Bay between Specialty & HPMC (ZERO OVERLAP) -->
             <div class="tree-space-bay tree-space-bay--right" id="treeBayRight">
-              <!-- Live Specialty Item Panel (Shows in Space 2 ONLY on Hover) -->
-              <div class="tree-bay-panel tree-bay-panel--specialty" id="bayPanelSpecialty" role="region" aria-label="Specialty Capsule Feature Details">
-                <div class="tree-bay-panel__head tree-bay-panel__head--blue">
-                  <span class="tree-bay-panel__icon" id="baySpecialtyIcon">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <rect x="3" y="8" width="13" height="8" rx="4" transform="rotate(-35 9.5 12)" />
-                      <line x1="6" y1="9" x2="13" y2="15" transform="rotate(-35 9.5 12)" />
-                      <circle cx="18" cy="5" r="1.2" fill="currentColor"/>
-                      <circle cx="21" cy="9" r="1.6" fill="currentColor"/>
-                      <circle cx="16" cy="10" r="1" fill="currentColor"/>
-                    </svg>
-                  </span>
-                  <h4 class="tree-bay-panel__title" id="baySpecialtyTitle">Sticky Free Capsules</h4>
+              <!-- Gelatin Specifications Table Panel (Shows in Space 1 ONLY on Hover) -->
+              <div class="tree-bay-panel tree-bay-panel--gelatin" id="bayPanelGelatin" role="region" aria-label="Gelatin Weight and Volume Specifications">
+                <div class="tree-bay-panel__head tree-bay-panel__head--red">
+                  <h4 class="tree-bay-panel__title">WEIGHT OF CAPSULE &amp; VOLUME</h4>
+                  <p class="tree-bay-panel__sub">Average Weight (Â±5%) &amp; Volume (cc)</p>
                 </div>
-                <div class="tree-bay-panel__body">
-                  <p class="tree-bay-panel__desc" id="baySpecialtyDesc">These capsules are specially designed for dry powder medicaments . The residual medicine left in the capsules is substantially less as compared to normal capsules, thus releasing proper desired dosage.</p>
+                <div class="tree-bay-table-scroll">
+                  <table class="tree-bay-table">
+                    <thead>
+                      <tr>
+                        <th>Size</th>
+                        <th>Avg. Wt(mg)</th>
+                        <th>Vol(cc)</th>
+                        <th>Suitable(1g/cc)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>00</strong></td><td>119</td><td>0.95</td><td>950 mg</td></tr>
+                      <tr><td><strong>0EL</strong></td><td>104</td><td>0.78</td><td>780 mg</td></tr>
+                      <tr><td><strong>0</strong></td><td>96</td><td>0.68</td><td>680 mg</td></tr>
+                      <tr><td><strong>1</strong></td><td>76</td><td>0.50</td><td>480 mg</td></tr>
+                      <tr><td><strong>2</strong></td><td>63</td><td>0.37</td><td>370 mg</td></tr>
+                      <tr><td><strong>3</strong></td><td>50</td><td>0.30</td><td>300 mg</td></tr>
+                      <tr><td><strong>4</strong></td><td>40</td><td>0.21</td><td>210 mg</td></tr>
+                      <tr><td><strong>5</strong></td><td>28</td><td>0.13</td><td>130 mg</td></tr>
+                    </tbody>
+                  </table>
                 </div>
               </div>
 
@@ -731,6 +731,9 @@
           // 1. GELATIN HOVER (Space 1)
           function showGelatin() {
             clearTimeout(gelatinTimer);
+            clearTimeout(hpmcTimer);
+            if (bayPanelHpmc) bayPanelHpmc.classList.remove('is-active');
+            if (btnHpmcSpecs) btnHpmcSpecs.classList.remove('is-active');
             if (bayPanelGelatin) bayPanelGelatin.classList.add('is-active');
             if (btnGelatinSpecs) btnGelatinSpecs.classList.add('is-active');
 
@@ -757,9 +760,15 @@
             cardGelatin.addEventListener('mouseenter', showGelatin);
             cardGelatin.addEventListener('mouseleave', hideGelatin);
           }
-          if (bayLeft) {
-            bayLeft.addEventListener('mouseenter', showGelatin);
-            bayLeft.addEventListener('mouseleave', hideGelatin);
+          if (bayRight) {
+            bayRight.addEventListener('mouseenter', function() {
+              clearTimeout(gelatinTimer);
+              clearTimeout(hpmcTimer);
+            });
+            bayRight.addEventListener('mouseleave', function() {
+              hideGelatin();
+              hideHpmc();
+            });
           }
           if (btnGelatinSpecs) {
             btnGelatinSpecs.addEventListener('focus', showGelatin);
@@ -809,21 +818,19 @@
           if (cardSpecialty) {
             cardSpecialty.addEventListener('mouseleave', hideSpecialty);
           }
-          if (bayRight) {
-            bayRight.addEventListener('mouseenter', function() {
+          if (bayLeft) {
+            bayLeft.addEventListener('mouseenter', function() {
               clearTimeout(specialtyTimer);
-              clearTimeout(hpmcTimer);
             });
-            bayRight.addEventListener('mouseleave', function() {
-              hideSpecialty();
-              hideHpmc();
-            });
+            bayLeft.addEventListener('mouseleave', hideSpecialty);
           }
 
           // 3. HPMC HOVER (Space 2)
           function showHpmc() {
             clearTimeout(hpmcTimer);
-            clearTimeout(specialtyTimer);
+            clearTimeout(gelatinTimer);
+            if (bayPanelGelatin) bayPanelGelatin.classList.remove('is-active');
+            if (btnGelatinSpecs) btnGelatinSpecs.classList.remove('is-active');
 
             // Hide Specialty panel if active
             if (bayPanelSpecialty) bayPanelSpecialty.classList.remove('is-active');
@@ -885,7 +892,7 @@
         <div class="cta-about__right">
           <div class="cta-band__actions cta-about__actions">
           <a class="btn-outline-white" href="request-sample.html">Request Sample</a>
-          <a class="btn-gradient-pill cta-about__btn-orange" href="contact.html"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Talk to our technical team</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Talk to our  team</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
+          <a class="btn-gradient-pill cta-about__btn-orange" href="contact.html"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Talk to our team</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Talk to our  team</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
         </div>
         </div>
       </div>
@@ -1067,19 +1074,50 @@
       var blue = document.getElementById('cardSpecialty');
       var green = document.getElementById('cardHpmc');
       if (!blue || !green) return;
+      var syncing = false;
       function sync() {
+        if (syncing) return;
+        syncing = true;
+        blue.style.height = '';
+        green.style.height = '';
         blue.style.minHeight = '';
         green.style.minHeight = '';
-        if (window.innerWidth <= 900) return;
-        var h = Math.max(blue.offsetHeight, green.offsetHeight);
-        blue.style.minHeight = h + 'px';
-        green.style.minHeight = h + 'px';
+        if (window.innerWidth > 900) {
+          var h = Math.ceil(Math.max(blue.getBoundingClientRect().height, green.getBoundingClientRect().height));
+          blue.style.height = h + 'px';
+          green.style.height = h + 'px';
+          blue.style.minHeight = h + 'px';
+          green.style.minHeight = h + 'px';
+        }
+        syncing = false;
       }
       window.addEventListener('load', sync);
       window.addEventListener('resize', sync);
       if (document.fonts && document.fonts.ready) {
         document.fonts.ready.then(sync);
       }
+      var loader = document.getElementById('pageLoader');
+      if (loader && !loader.classList.contains('is-hidden') && typeof MutationObserver !== 'undefined') {
+        var lo = new MutationObserver(function () {
+          if (loader.classList.contains('is-hidden')) {
+            lo.disconnect();
+            sync();
+          }
+        });
+        lo.observe(loader, { attributes: true, attributeFilter: ['class'] });
+      }
+      if (typeof ResizeObserver !== 'undefined') {
+        var ro = new ResizeObserver(function () {
+          if (!syncing && window.innerWidth > 900) {
+            if (Math.abs(blue.getBoundingClientRect().height - green.getBoundingClientRect().height) > 1) {
+              sync();
+            }
+          }
+        });
+        ro.observe(blue);
+        ro.observe(green);
+      }
+      setTimeout(sync, 300);
       sync();
     })();
   </script>

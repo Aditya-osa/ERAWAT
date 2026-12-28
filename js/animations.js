@@ -47,7 +47,7 @@
     document.documentElement.dataset.erawatAnimInit = "1";
 
     var EXCLUDED_TEXT_ANCESTOR =
-      "#ez, .hero-slider, .page-banner, #missionSection, .section--mission";
+      "#ez, .hero-slider, .page-banner, #missionSection, .section--mission, .tree-space-bay, .tree-bay-panel, .tree-specs-dock";
     var EXCLUDED_MEDIA_ANCESTOR =
       "#ez, .hero-slider, #missionSection, .section--mission";
 

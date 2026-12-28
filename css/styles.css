@@ -5634,6 +5634,19 @@ textarea:focus {
 .tree-card__body {
   padding: 0.85rem 1.15rem 1.25rem;
   flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.tree-card--blue .tree-card__list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tree-card--green .tree-card__specs-btn {
+  margin-top: auto;
 }
 
 .tree-card__list {
@@ -5869,17 +5882,7 @@ textarea:focus {
 }
 
 /* Directional Carets */
-.tree-space-bay--left .tree-bay-panel::before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  right: 100%;
-  transform: translateY(-50%);
-  border: 10px solid transparent;
-  border-right-color: #ef4444;
-}
-
-.tree-space-bay--right .tree-bay-panel--specialty::before {
+.tree-space-bay--left .tree-bay-panel--specialty::before {
   content: "";
   position: absolute;
   top: 50%;
@@ -5887,6 +5890,16 @@ textarea:focus {
   transform: translateY(-50%);
   border: 10px solid transparent;
   border-right-color: #0284c7;
+}
+
+.tree-space-bay--right .tree-bay-panel--gelatin::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  transform: translateY(-50%);
+  border: 10px solid transparent;
+  border-right-color: #ef4444;
 }
 
 .tree-space-bay--right .tree-bay-panel--hpmc::before {
