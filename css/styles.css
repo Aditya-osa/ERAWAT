@@ -9130,15 +9130,15 @@ main .join-us-title {
   word-wrap: break-word;
 }
 
-main .section:not(.page-banner):not(.cta-band):not(.section--mission) .section-heading span:not(.w),
-main .section:not(.page-banner):not(.cta-band) .split-layout__heading span:not(.w),
-main .section:not(.page-banner):not(.cta-band) .about-narrative__heading span:not(.w),
-main .section:not(.page-banner):not(.cta-band) .mfg-header__heading span:not(.w),
-main .section:not(.page-banner):not(.cta-band) .facility-video__heading span:not(.w),
-main .section:not(.page-banner):not(.cta-band) .inquiry-heading span:not(.w),
-main .product-tree-section .section-heading span,
-main .co-overview__heading span,
-main .join-us-title span {
+main .section:not(.page-banner):not(.cta-band):not(.section--mission) .section-heading span:not(.w):not(.line-reveal-mask):not(.line-reveal-inner):not(.line-reveal-word),
+main .section:not(.page-banner):not(.cta-band) .split-layout__heading span:not(.w):not(.line-reveal-mask):not(.line-reveal-inner):not(.line-reveal-word),
+main .section:not(.page-banner):not(.cta-band) .about-narrative__heading span:not(.w):not(.line-reveal-mask):not(.line-reveal-inner):not(.line-reveal-word),
+main .section:not(.page-banner):not(.cta-band) .mfg-header__heading span:not(.w):not(.line-reveal-mask):not(.line-reveal-inner):not(.line-reveal-word),
+main .section:not(.page-banner):not(.cta-band) .facility-video__heading span:not(.w):not(.line-reveal-mask):not(.line-reveal-inner):not(.line-reveal-word),
+main .section:not(.page-banner):not(.cta-band) .inquiry-heading span:not(.w):not(.line-reveal-mask):not(.line-reveal-inner):not(.line-reveal-word),
+main .product-tree-section .section-heading span:not(.line-reveal-mask):not(.line-reveal-inner):not(.line-reveal-word),
+main .co-overview__heading span:not(.line-reveal-mask):not(.line-reveal-inner):not(.line-reveal-word),
+main .join-us-title span:not(.line-reveal-mask):not(.line-reveal-inner):not(.line-reveal-word) {
   color: var(--heading-accent) !important;
   -webkit-text-fill-color: var(--heading-accent) !important;
 }

@@ -223,6 +223,7 @@
                   frag.appendChild(document.createTextNode(p));
                 } else {
                   var w = document.createElement("span");
+                  w.className = "line-reveal-word";
                   w.textContent = p;
                   w.style.display = "inline-block";
                   if (parentStyle) w.setAttribute("style", w.getAttribute("style") + "; " + parentStyle);
@@ -262,12 +263,14 @@
         el.innerHTML = "";
         lines.forEach(function (lineWords) {
           var mask = document.createElement("span");
+          mask.className = "line-reveal-mask";
           mask.style.display = "block";
           mask.style.overflow = "hidden";
           mask.style.paddingBottom = "0.08em";
           mask.style.marginBottom = "-0.08em";
 
           var inner = document.createElement("span");
+          inner.className = "line-reveal-inner";
           inner.style.display = "block";
           inner.style.willChange = "transform, opacity";
 
