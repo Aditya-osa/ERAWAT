@@ -1396,6 +1396,61 @@
   }
 
   /* ------------------------------------------------------------------------
+     12e. HOME FAQ ACCORDION & READ MORE TOGGLE
+     ------------------------------------------------------------------------ */
+  function initHomeFaq() {
+    const list = document.getElementById("homeFaqList");
+    const btn = document.getElementById("faqReadMoreBtn");
+    if (!list) return;
+
+    list.addEventListener("click", function (e) {
+      const trigger = e.target.closest(".faq-trigger");
+      if (!trigger) return;
+      const item = trigger.closest(".faq-item");
+      const panelId = trigger.getAttribute("aria-controls");
+      const panel = panelId ? document.getElementById(panelId) : null;
+      const isOpen = trigger.getAttribute("aria-expanded") === "true";
+
+      trigger.setAttribute("aria-expanded", String(!isOpen));
+      if (item) item.classList.toggle("is-open", !isOpen);
+      if (panel) panel.hidden = isOpen;
+    });
+
+    if (btn) {
+      btn.addEventListener("click", function () {
+        const expanded = list.classList.toggle("is-expanded");
+        btn.setAttribute("aria-expanded", String(expanded));
+        btn.querySelectorAll(".btn-anim__text-item").forEach(function (el) {
+          el.textContent = expanded ? "Show Less" : "Read More";
+        });
+
+        const reduce =
+          typeof window.matchMedia === "function" &&
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (expanded && !reduce && window.gsap) {
+          const extras = list.querySelectorAll(".faq-item--extra");
+          window.gsap.fromTo(
+            extras,
+            { y: 40, opacity: 0 },
+            {
+              y: 0,
+              opacity: 1,
+              duration: 0.85,
+              stagger: 0.04,
+              ease: "power3.out",
+              force3D: true,
+              clearProps: "transform",
+            }
+          );
+        }
+        if (window.ScrollTrigger) {
+          window.ScrollTrigger.refresh();
+        }
+      });
+    }
+  }
+
+  /* ------------------------------------------------------------------------
      13. INITIALIZATION
      ------------------------------------------------------------------------ */
   document.addEventListener("DOMContentLoaded", function () {
@@ -1416,6 +1471,7 @@
     initCareersAccordionAndForm();
     initSpecsTabs();
     initCtaOutlineButtonAnim();
+    initHomeFaq();
     initAOS();
   });
 })();

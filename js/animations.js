@@ -40,6 +40,7 @@
 
     function isExcluded(el) {
       if (!el || el.closest(EXCLUDED_ANCESTOR)) return true;
+      if (el.closest(".faq-item--extra, .faq-panel")) return true;
       if (el.id && RAF_DRIVEN_IDS[el.id]) return true;
       if (el.closest("#ww-btn-wrap")) return true;
       if (
@@ -93,11 +94,7 @@
         "main .btn-solid-pill",
         "main .btn-editorial-send",
         "main .cert-card__btn",
-        "footer.site-footer .footer__heading",
-        "footer.site-footer .footer__desc",
-        "footer.site-footer .footer__badge-item",
-        "footer.site-footer .footer__link",
-        "footer.site-footer .footer__address-line",
+        "main .faq-item:not(.faq-item--extra)",
       ].join(", ");
 
       var raw = gsap.utils.toArray(selector);
@@ -298,26 +295,28 @@
         // Stat counters
         document.querySelectorAll(".stat-strip__num").forEach(animateCountUp);
 
-        // Footer visibility class fallback & bottom bar text rise
+        // Footer visibility class fallback & full footer text rise (prevents mobile bottom-link stall)
         var footer = document.querySelector(".site-footer");
         if (footer) {
           footer.classList.add("is-in");
-          var bottomP = footer.querySelectorAll(".footer__bottom p");
-          if (bottomP.length) {
+          var footerEls = footer.querySelectorAll(
+            ".footer__heading, .footer__desc, .footer__badge-item, .footer__link, .footer__address-line, .footer__bottom p"
+          );
+          if (footerEls.length) {
             gsap.fromTo(
-              bottomP,
+              footerEls,
               { y: 40, opacity: 0 },
               {
                 y: 0,
                 opacity: 1,
                 duration: 0.85,
-                stagger: 0.07,
+                stagger: 0.035,
                 ease: "power3.out",
                 force3D: true,
                 clearProps: "transform",
                 scrollTrigger: {
                   trigger: footer,
-                  start: "top 98%",
+                  start: "top 95%",
                   once: true,
                 },
               }
