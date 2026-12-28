@@ -9166,7 +9166,11 @@ main .tree-card__title {
 .inquiry-image-card,
 .split-layout__media,
 .cert-card__preview,
-.gallery-tile {
+.gallery-tile,
+.exp-media-frame,
+.career-intro__frame,
+.lwh-side-item,
+.page-banner {
   overflow: hidden;
 }
 
@@ -9174,14 +9178,7 @@ main .tree-card__title {
 .tree-card,
 .cert-card,
 .phil-card {
-  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease;
-}
-
-.ew-card:hover,
-.tree-card:hover,
-.cert-card:hover,
-.phil-card:hover {
-  transform: translateY(-4px);
+  transition: border-color 0.3s ease;
 }
 
 .ew-card .mfg-card__readmore svg,
@@ -9194,32 +9191,14 @@ main .tree-card__title {
   transform: translateX(4px);
 }
 
-.cert-card__preview img,
-.gallery-tile img {
-  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.cert-card:hover .cert-card__preview img,
-.gallery-tile:hover img {
-  transform: scale(1.05);
-}
-
 @media (prefers-reduced-motion: reduce) {
   .ew-card,
   .tree-card,
   .cert-card,
   .phil-card,
   .ew-card .mfg-card__readmore svg,
-  .cert-card__btn svg,
-  .cert-card__preview img,
-  .gallery-tile img {
+  .cert-card__btn svg {
     transition: none !important;
-  }
-  .ew-card:hover,
-  .tree-card:hover,
-  .cert-card:hover,
-  .phil-card:hover {
-    transform: none !important;
   }
 }
 
@@ -9301,9 +9280,11 @@ main .tree-card__title {
 
 .faq-q-text {
   flex: 1;
+  min-width: 0;
   display: flex;
   align-items: baseline;
   gap: 0.55rem;
+  overflow-wrap: break-word;
 }
 
 .faq-num {
@@ -9381,11 +9362,34 @@ main .tree-card__title {
 }
 
 @media (max-width: 767px) {
+  .faq-section {
+    padding-block: clamp(2.5rem, 6vw, 3.5rem);
+  }
+  .faq-header {
+    margin-bottom: 1.5rem;
+  }
   .faq-trigger {
-    padding: 1rem 1.1rem;
+    padding: 0.95rem 1.05rem;
+    gap: 0.75rem;
   }
   .faq-panel {
-    padding: 0 1.1rem 1.1rem calc(1.1rem + 2.3ch + 0.55rem);
+    padding: 0 1.05rem 1.05rem calc(1.05rem + 2.3ch + 0.55rem);
+  }
+}
+
+@media (max-width: 479px) {
+  .faq-trigger {
+    padding: 0.9rem;
+    font-size: 0.92rem;
+  }
+  .faq-icon {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+  }
+  .faq-panel {
+    padding: 0 0.9rem 0.95rem;
+    font-size: 0.9rem;
   }
 }
 

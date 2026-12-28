@@ -1912,7 +1912,7 @@
       transform-style: preserve-3d;
       backface-visibility: hidden;
       opacity: 0;
-      transform: translate(-60px, 60px);
+      transform: translateY(60px);
       will-change: transform, opacity;
       transition:
         transform 900ms cubic-bezier(0.16, 1, 0.3, 1),
@@ -1946,7 +1946,7 @@
 
     @media (max-width: 767px) {
       .ew-card.mfg-card {
-        transform: translate(-36px, 36px);
+        transform: translateY(36px);
       }
     }
 
@@ -4380,7 +4380,7 @@
             gsap.registerPlugin(ScrollTrigger);
             sec.classList.add('is-cards-visible', 'is-cards-settled');
             var isMobile = innerWidth < 768;
-            var dist = isMobile ? 26 : 44;
+            var dist = isMobile ? 40 : 60;
             function playCards(targets, staggerVal, dur) {
               gsap.killTweensOf(targets);
               gsap.fromTo(
@@ -4394,17 +4394,17 @@
               cards.forEach(function (card) {
                 ScrollTrigger.create({
                   trigger: card,
-                  start: 'top 86%',
+                  start: 'top 88%',
                   once: true,
-                  onEnter: function () { playCards(card, 0, 0.55); }
+                  onEnter: function () { playCards(card, 0, 0.85); }
                 });
               });
             } else {
               ScrollTrigger.create({
                 trigger: row,
-                start: 'top 84%',
+                start: 'top 86%',
                 once: true,
-                onEnter: function () { playCards(cards, 0.14, 0.6); }
+                onEnter: function () { playCards(cards, 0.15, 0.85); }
               });
             }
           } else if ('IntersectionObserver' in window) {
