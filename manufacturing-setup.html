@@ -235,38 +235,98 @@
 
     .mfg-setup-media {
       position: relative;
-      overflow: visible;
-      padding: 16px 18px 18px 16px;
-      max-width: 90%;
-      margin: clamp(1.5rem, 3vw, 2.75rem) auto 0;
+      min-width: 0;
+      padding: 14px 4px 10px 18px;
+      width: 100%;
+      margin: 0;
     }
 
-    .mfg-setup-media::before {
-      content: "";
+    .mfg-setup-media .co-overview__media-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 11;
+    }
+
+    .mfg-setup-media .co-overview__media-accent {
       position: absolute;
-      inset: 4px 2px;
-      border-radius: 26px;
-      background: #77c025;
-      transform: rotate(-3.5deg);
+      inset: 0;
       z-index: 0;
       pointer-events: none;
     }
 
-    .mfg-setup-media__frame {
-      position: relative;
-      z-index: 1;
-      border-radius: 24px;
-      border: 6px solid #ffffff;
-      overflow: hidden;
-      box-shadow: 0 14px 32px rgba(15, 23, 42, 0.14);
-      aspect-ratio: 4 / 3;
+    .mfg-setup-media .co-overview__media-accent svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      overflow: visible;
     }
 
-    .mfg-setup-media__frame img {
+    .mfg-setup-media .co-overview__media-frame {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 16px 36px rgba(15, 23, 42, 0.14));
+    }
+
+    .mfg-setup-media .co-overview__media-border {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      clip-path: url(#coFactoryOuterClip);
+      -webkit-clip-path: url(#coFactoryOuterClip);
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    .mfg-setup-media .co-overview__media-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      clip-path: url(#coFactoryInnerClip);
+      -webkit-clip-path: url(#coFactoryInnerClip);
+      overflow: hidden;
+      background: #EAF5E8;
+    }
+
+    .mfg-setup-media .co-overview__media-inner img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center;
       display: block;
+    }
+
+    @media (max-width: 767px) {
+      .mfg-setup-media {
+        padding: 0;
+      }
+
+      .mfg-setup-media .co-overview__media-stage {
+        aspect-ratio: 16 / 10.5;
+      }
+
+      .mfg-setup-media .co-overview__media-accent {
+        display: none;
+      }
+
+      .mfg-setup-media .co-overview__media-frame {
+        filter: drop-shadow(0 10px 24px rgba(15, 23, 42, 0.12));
+      }
+
+      .mfg-setup-media .co-overview__media-border {
+        clip-path: none;
+        -webkit-clip-path: none;
+        border-radius: 22px;
+        padding: 6px;
+        border: 2px solid #EAF5E8;
+      }
+
+      .mfg-setup-media .co-overview__media-inner {
+        clip-path: none;
+        -webkit-clip-path: none;
+        border-radius: 16px;
+      }
     }
 
     @media (min-width: 1440px) {
@@ -598,8 +658,40 @@
           </div>
 
           <div class="mfg-setup-media">
-            <div class="mfg-setup-media__frame">
-              <img src="images/mansetup-new.jpg" alt="Cleanroom automated capsule production line">
+            <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+              <defs>
+                <clipPath id="coFactoryOuterClip" clipPathUnits="objectBoundingBox">
+                  <path d="M 0.16,0.035 C 0.185,0.005 0.215,0 0.26,0 L 0.91,0 C 0.965,0 1,0.045 1,0.11 L 1,0.89 C 1,0.955 0.965,1 0.91,1 L 0.095,1 C 0.035,1 0,0.95 0.015,0.875 L 0.12,0.135 C 0.128,0.085 0.14,0.058 0.16,0.035 Z" />
+                </clipPath>
+                <clipPath id="coFactoryInnerClip" clipPathUnits="objectBoundingBox">
+                  <path d="M 0.16,0.035 C 0.185,0.005 0.215,0 0.26,0 L 0.91,0 C 0.965,0 1,0.045 1,0.11 L 1,0.89 C 1,0.955 0.965,1 0.91,1 L 0.095,1 C 0.035,1 0,0.95 0.015,0.875 L 0.12,0.135 C 0.128,0.085 0.14,0.058 0.16,0.035 Z" />
+                </clipPath>
+              </defs>
+            </svg>
+            <div class="co-overview__media-stage">
+              <div class="co-overview__media-accent" aria-hidden="true">
+                <svg viewBox="0 0 1000 660" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="coGreenArc" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#9ad84b"></stop>
+                      <stop offset="100%" stop-color="#60b624"></stop>
+                    </linearGradient>
+                  </defs>
+                  <!-- Light green outer glow/wave -->
+                  <path d="M 118,38 C 148,4 185,-2 245,-2 L 580,-2 C 420,40 215,105 148,255 L 48,605 C 25,648 -14,625 -4,565 L 86,115 C 94,78 104,54 118,38 Z" fill="#EAF5E8"></path>
+                  <!-- Vibrant green curved backing shape along top & left edges -->
+                  <path d="M 135,28 C 165,-4 205,-10 265,-10 L 420,-10 C 310,10 198,68 156,160 L 54,595 C 36,650 -10,640 -2,580 L 92,112 C 102,70 116,48 135,28 Z" fill="url(#coGreenArc)"></path>
+                  <path d="M 0,585 C 12,642 62,654 128,654 L 395,654 L 115,654 C 45,654 -6,635 0,585 Z" fill="#67ba27"></path>
+                </svg>
+              </div>
+
+              <div class="co-overview__media-frame">
+                <div class="co-overview__media-border">
+                  <div class="co-overview__media-inner">
+                    <img src="images/mansetup-new.jpg" alt="Cleanroom automated capsule production line">
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
