@@ -1523,6 +1523,18 @@
       const panel = panelId ? document.getElementById(panelId) : null;
       const isOpen = trigger.getAttribute("aria-expanded") === "true";
 
+      if (!isOpen) {
+        list.querySelectorAll('.faq-trigger[aria-expanded="true"]').forEach(function (otherTrigger) {
+          if (otherTrigger === trigger) return;
+          const otherItem = otherTrigger.closest(".faq-item");
+          const otherPanelId = otherTrigger.getAttribute("aria-controls");
+          const otherPanel = otherPanelId ? document.getElementById(otherPanelId) : null;
+          otherTrigger.setAttribute("aria-expanded", "false");
+          if (otherItem) otherItem.classList.remove("is-open");
+          if (otherPanel) otherPanel.hidden = true;
+        });
+      }
+
       trigger.setAttribute("aria-expanded", String(!isOpen));
       if (item) item.classList.toggle("is-open", !isOpen);
       if (panel) panel.hidden = isOpen;
