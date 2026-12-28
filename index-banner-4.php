@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -824,7 +824,7 @@ requestAnimationFrame(tick);
 
       <div class="footer__bottom">
         <p>Copyright &copy; 2026 Erawat Pharma Limited. All Rights Reserved | <a class="footer__link" href="sitemap.html">SiteMap</a></p>
-        <p>Created and developed by <a href="https://www.10dumbs.com/" target="_blank" rel="noopener noreferrer">10dumbs</a></p>
+        <p>Powered by <a href="https://10dumbs.com/" target="_blank" rel="noopener noreferrer">10 Dumbs Inc.</a></p>
       </div>
     </div>
   </footer>
