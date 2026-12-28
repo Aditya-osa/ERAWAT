@@ -64,6 +64,7 @@
 
     function isTextExcluded(el) {
       if (!el || el.closest(EXCLUDED_TEXT_ANCESTOR)) return true;
+      if (el.hasAttribute("data-line-reveal") || el.closest("[data-line-reveal]")) return true;
       if (el.closest(".faq-item--extra, .faq-panel")) return true;
       if (el.id && RAF_DRIVEN_IDS[el.id]) return true;
       if (el.closest("#ww-btn-wrap")) return true;
@@ -191,6 +192,131 @@
           overwrite: "auto",
         });
       });
+    }
+
+    /* ----------------------------------------------------------------------
+       0c. LINE-BY-LINE MASKED RISE REVEAL ([data-line-reveal])
+       ---------------------------------------------------------------------- */
+    function initLineReveal() {
+      var headings = gsap.utils.toArray("[data-line-reveal]");
+      if (!headings.length) return;
+
+      function splitAndAnimate(el) {
+        if (el.dataset.lineRevealInit === "1") return;
+        el.dataset.lineRevealInit = "1";
+        el.removeAttribute("data-aos");
+        var aosParent = el.closest("[data-aos]");
+        if (aosParent && !aosParent.closest(EXCLUDED_TEXT_ANCESTOR)) {
+          aosParent.removeAttribute("data-aos");
+        }
+
+        // Wrap words while preserving inline styles (e.g. orange accent <span>)
+        var words = [];
+        function collectWords(node, parentStyle) {
+          Array.prototype.slice.call(node.childNodes).forEach(function (child) {
+            if (child.nodeType === 3) {
+              var parts = child.nodeValue.split(/(\s+)/);
+              var frag = document.createDocumentFragment();
+              parts.forEach(function (p) {
+                if (!p) return;
+                if (/^\s+$/.test(p)) {
+                  frag.appendChild(document.createTextNode(p));
+                } else {
+                  var w = document.createElement("span");
+                  w.textContent = p;
+                  w.style.display = "inline-block";
+                  if (parentStyle) w.setAttribute("style", w.getAttribute("style") + "; " + parentStyle);
+                  words.push(w);
+                  frag.appendChild(w);
+                }
+              });
+              node.replaceChild(frag, child);
+            } else if (child.nodeType === 1) {
+              collectWords(child, child.getAttribute("style") || parentStyle || "");
+            }
+          });
+        }
+
+        collectWords(el, "");
+        if (!words.length) return;
+
+        // Group words into visual lines using rendered top position
+        var lines = [];
+        var currentLine = [];
+        var currentTop = null;
+        words.forEach(function (w) {
+          var top = Math.round(w.getBoundingClientRect().top);
+          if (currentTop === null || Math.abs(top - currentTop) <= 6) {
+            currentLine.push(w);
+            if (currentTop === null) currentTop = top;
+          } else {
+            lines.push(currentLine);
+            currentLine = [w];
+            currentTop = top;
+          }
+        });
+        if (currentLine.length) lines.push(currentLine);
+
+        // Rebuild element with overflow-hidden line masks
+        var lineInners = [];
+        el.innerHTML = "";
+        lines.forEach(function (lineWords) {
+          var mask = document.createElement("span");
+          mask.style.display = "block";
+          mask.style.overflow = "hidden";
+          mask.style.paddingBottom = "0.08em";
+          mask.style.marginBottom = "-0.08em";
+
+          var inner = document.createElement("span");
+          inner.style.display = "block";
+          inner.style.willChange = "transform, opacity";
+
+          lineWords.forEach(function (w, idx) {
+            inner.appendChild(w);
+            if (idx < lineWords.length - 1) {
+              inner.appendChild(document.createTextNode(" "));
+            }
+          });
+
+          mask.appendChild(inner);
+          el.appendChild(mask);
+          lineInners.push(inner);
+        });
+
+        gsap.set(lineInners, { yPercent: 110, opacity: 0 });
+
+        function play(waited) {
+          gsap.to(lineInners, {
+            yPercent: 0,
+            opacity: 1,
+            duration: 0.75,
+            delay: waited ? 0.15 : 0,
+            stagger: 0.14,
+            ease: "power3.out",
+            force3D: true,
+            clearProps: "transform,willChange",
+            overwrite: "auto",
+          });
+        }
+
+        ScrollTrigger.create({
+          trigger: el,
+          start: "top 88%",
+          once: true,
+          onEnter: function () {
+            whenLoaderClears(play);
+          },
+        });
+      }
+
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(function () {
+          headings.forEach(splitAndAnimate);
+          ScrollTrigger.refresh();
+        });
+      } else {
+        headings.forEach(splitAndAnimate);
+      }
     }
 
     /* ----------------------------------------------------------------------
@@ -501,6 +627,7 @@
 
     initBannerTextRise();
     initPageBannerRise();
+    initLineReveal();
     initGlobalTextRise();
     initImageZoomReveals();
     initCardsAndGrids();
