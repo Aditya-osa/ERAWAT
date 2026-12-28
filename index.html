@@ -4690,7 +4690,7 @@
           <div class="pv-head" id="pv-head">
             <div>
               <span class="section-tag" id="pv-chip"><span class="section-tag__dot"></span>Plant &amp; Technology</span>
-              <h2 class="facility-video__heading" id="facilityVideoHeading">State-of-the-Art Capsule Manufacturing in Action</h2>
+              <h2 class="facility-video__heading" id="facilityVideoHeading" data-line-reveal>State-of-the-Art Capsule Manufacturing in Action</h2>
             </div>
             <div class="pv-head-right" id="pv-sub-wrap">
               <p class="pv-sub" id="pv-sub">
@@ -4760,13 +4760,6 @@
           mx = 0, my = 0, smx = 0, smy = 0, counted = false;
 
         function hdrH() { return window.__erawatHdrH ? window.__erawatHdrH() : 0; }
-
-        var words = h2.textContent.trim().split(/\s+/);
-        h2.setAttribute('aria-label', h2.textContent.trim());
-        h2.innerHTML = words.map(function (w) {
-          return '<span class="w" aria-hidden="true"><span>' + w + '</span></span>';
-        }).join(' ');
-        var ws = [].slice.call(h2.querySelectorAll('.w>span'));
 
         function measure() {
           W = pin.clientWidth || innerWidth;
@@ -4838,10 +4831,6 @@
             sE = nar ? 1 : qss(enter * 3.1 - .65);
           chip.style.opacity = (reduce || nar) ? 1 : cE.toFixed(4);
           chip.style.transform = (reduce || nar) ? '' : 'translate3d(0,' + ((1 - cE) * 12).toFixed(2) + 'px,0)';
-          ws.forEach(function (w, n) {
-            var we = nar ? 1 : outQuart(cl(enter * 3.1 - .65 - n * .18));
-            w.style.transform = (reduce || nar) ? '' : 'translate3d(0,' + ((1 - we) * 112).toFixed(2) + '%,0)';
-          });
 
           /* expand the rounded preview cleanly via clipPath + GPU transform (desktop only) */
           var e = nar ? 0 : qss((p - .26) / .45), out = nar ? 0 : qss((p - .26) / .35);
