@@ -8944,7 +8944,7 @@ body.modal-open {
     .footer__bottom {
       display: flex !important;
       flex-direction: row !important;
-      justify-content: center !important;
+      justify-content: space-between !important;
       align-items: center !important;
       flex-wrap: wrap;
       gap: 0.5rem 1rem !important;
@@ -8961,9 +8961,7 @@ body.modal-open {
     }
 
     .footer__bottom-sep {
-      width: 1px;
-      height: 14px;
-      background: #cbd5e1;
+      display: none;
     }
 
     .footer__bottom a {
