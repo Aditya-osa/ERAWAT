@@ -637,10 +637,12 @@
       transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, transform 0.25s ease !important;
     }
 
+    .site-header .header__actions .btn-gradient-pill,
     .site-header .btn-gradient-pill {
-      padding: 12px 24px !important;
-      min-height: 44px !important;
-      font-size: clamp(0.88rem, 1vw, 1.1rem) !important;
+      min-height: 48px !important;
+      padding: 14px 26px !important;
+      font-size: 0.92rem !important;
+      font-weight: 600 !important;
     }
 
     .btn-black-pill::before,
@@ -686,14 +688,46 @@
       transform: translateY(-2px) !important;
     }
 
+    .site-header .header__actions .btn-gradient-pill::before,
     .site-header .btn-gradient-pill::before,
     .site-header .nav__mobile-cta .btn-gradient-pill::before {
       display: block !important;
       background: #ff6600 !important;
     }
 
+    .site-header .header__actions .btn-gradient-pill:hover,
     .site-header .btn-gradient-pill:hover,
     .site-header .nav__mobile-cta .btn-gradient-pill:hover {
+      background: #ff6600 !important;
+      border-color: #ff6600 !important;
+      color: #FFFFFF !important;
+    }
+
+    .btn-editorial-send,
+    .ez-btn,
+    .ez-t .btn-gradient-pill,
+    .pv-head-right .btn-black-pill {
+      min-height: 48px !important;
+      padding: 14px 26px !important;
+      font-size: 0.92rem !important;
+      font-weight: 600 !important;
+      white-space: nowrap !important;
+      background: #bd2920 !important;
+      border: 1px solid #bd2920 !important;
+      color: #FFFFFF !important;
+    }
+
+    .btn-editorial-send::before,
+    .ez-btn::before,
+    .ez-t .btn-gradient-pill::before,
+    .pv-head-right .btn-black-pill::before {
+      background: #ff6600 !important;
+    }
+
+    .btn-editorial-send:hover,
+    .ez-btn:hover,
+    .ez-t .btn-gradient-pill:hover,
+    .pv-head-right .btn-black-pill:hover {
       background: #ff6600 !important;
       border-color: #ff6600 !important;
       color: #FFFFFF !important;
@@ -1440,11 +1474,6 @@
       margin: 0;
       color: #fde68a;
       font-weight: 600;
-    }
-
-    .ez-btn {
-      border: 1px solid rgba(255, 255, 255, 0.28) !important;
-      padding: clamp(12px, 1.4vw, 18px) clamp(20px, 2vw, 28px) !important;
     }
 
     .ez-panel {
@@ -4702,7 +4731,7 @@
             </div>
             <div class="pv-head-right" id="pv-sub-wrap">
               <p class="pv-sub" id="pv-sub">
-                Step inside Erawat's fully automated, cGMP-compliant cleanroom facility. With high-speed production lines operating 24/7 under computerized air handling units (AHUs), our plants produce over 12 billion hard gelatin and HPMC vegetarian capsules annually with micron-level precision and zero-defect consistency for global pharmaceutical leaders.
+              Step inside Erawat’s fully automated, cGMP-compliant cleanroom facility. With 24/7 high-speed production and computerized AHUs, we manufacture over 12 billion hard gelatin and HPMC vegetarian capsules annually with micron-level precision and zero-defect consistency.
               </p>
               <a class="btn-black-pill" href="manufacturing-setup.html">
                 <span class="btn-anim__text">

@@ -18,6 +18,43 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/styles.css?v=2.5">
   <link rel="stylesheet" href="css/aos.css">
+  <style>
+    .page-banner--about {
+      background: #ffffff url('images/banners/about-banner.webp') center center / cover no-repeat !important;
+      min-height: 33.33vw !important;
+      padding-block: clamp(2.75rem, min(4.8vw, 7.5vh), 4.5rem) !important;
+      border-block-end: 1px solid #e2e8f0 !important;
+    }
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .page-banner--about { background-size: cover !important; min-height: clamp(300px, 42vh, 420px) !important; }
+    }
+    @media (max-width: 767px) {
+      .page-banner--about {
+        background: #ffffff url('images/banners/about-banner-mobile.jpg') center bottom / 100% auto no-repeat !important;
+        min-height: clamp(410px, 130vw, 540px) !important;
+        padding-block: clamp(2rem, 7vw, 3rem) clamp(11.5rem, 45vw, 17rem) !important;
+        align-items: flex-start !important;
+      }
+    }
+    .page-banner--about .page-banner__inner { align-items: flex-start !important; text-align: left !important; }
+    .page-banner--about .page-banner__title {
+      text-align: left !important; margin-inline: 0 !important;
+      color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;
+      font-size: clamp(2.25rem, 4.5vw, 3.8rem) !important; margin-bottom: 0.45rem !important;
+    }
+    .page-banner--about .page-banner__title span { color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important; }
+    .page-banner__box { border-left: 4px solid #f36f0b; padding-left: 1.15rem; margin-bottom: 1.25rem; max-width: 560px; }
+    .page-banner__desc { margin: 0 !important; font-size: clamp(1rem, 1.15vw, 1.18rem) !important; line-height: 1.45 !important; color: #1e293b !important; font-weight: 500; }
+    .page-banner__cta.btn-gradient-pill { margin-left: calc(4px + 1.15rem); }
+    .why-points-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem 2rem; list-style: none; padding: 0; margin: 1.5rem 0; }
+    .why-points-grid li { position: relative; padding-left: 1.85rem; font-size: 0.95rem; line-height: 1.55; color: #1e293b; }
+    .why-points-grid li::before {
+      content: ""; position: absolute; left: 0; top: 4px; width: 18px; height: 18px; border-radius: 50%;
+      background: #1C552C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-4.8'/%3E%3C/svg%3E") center / 11px 11px no-repeat;
+    }
+    .why-edge-callout { background: #f2f8ef; border-left: 5px solid #f36f0b; border-radius: 8px; padding: 1.15rem 1.35rem; color: #1e293b; font-size: 0.96rem; line-height: 1.6; margin-top: 1.25rem; }
+    @media (max-width: 767px) { .why-points-grid { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
   <!-- ====================================================================
@@ -185,102 +222,37 @@
 
   <main id="mainContent">
     <!-- 1. Page Banner -->
-    <section class="page-banner" aria-label="Page Header">
-      <div class="page-banner__video-wrap" aria-hidden="true">
-        <video class="page-banner__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/banners/innerbanner-poster.jpg" src="images/banners/innerbanner.mp4">
-          <source src="images/banners/innerbanner.mp4" type="video/mp4">
-        </video>
-        <div class="page-banner__overlay"></div>
-      </div>
+    <section class="page-banner page-banner--about" aria-label="Page Header">
       <div class="container page-banner__inner">
-        <h1 class="page-banner__title" data-aos="fade-up" data-aos-delay="100">Why Buy From Us</h1>
+        <div class="page-banner__box" data-aos="fade-up" data-aos-delay="100">
+          <h1 class="page-banner__title">Why <span>Us</span></h1>
+          <p class="page-banner__desc">Minimal rejections, dedicated technical team support, and maximum machine uptime for global pharmaceutical manufacturers.</p>
+        </div>
+        <a class="btn-gradient-pill page-banner__cta" href="#whyChooseUs" data-aos="fade-up" data-aos-delay="150"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Why Choose Us</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Why Choose Us</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
       </div>
     </section>
 
-    <!-- 2. Intro -->
-    <section class="section">
+    <!-- 2. Why Choose Us? -->
+    <section class="section" id="whyChooseUs">
       <div class="container">
-        <div style="max-width: 48rem;" data-aos="fade-up">
-          <span class="section-tag"><span class="section-tag__dot"></span>Operational Reliability</span>
-          <h2 class="section-heading" style="margin-top: 0.5rem;">Protecting your line efficiency shift after shift.</h2>
-          <p class="section-lead">
-            Capsules are a small cost in your product and a big cost when they fail. This is how we keep your line running.
-          </p>
-        </div>
-
-        <!-- Three Large Numbered Blocks (Big numeral 01, 02, 03 in accent colour but light weight) -->
-        <div class="why-reasons-list">
-          <!-- Reason 01 -->
-          <article class="why-block" data-aos="fade-up">
-            <div class="why-block__content">
-              <div class="why-num">01</div>
-              <h3 class="why-title">Fewer rejections.</h3>
-              <p class="why-desc">
-                Minimal rejections on the filling machine mean higher yield and less wasted formulation. Our consistent dome curvature and wall thickness prevent crushing, telescoping, and split ends.
-              </p>
-              <div class="why-meaning">
-                <span class="why-meaning__label">What this means for you:</span>
-                Less expensive fill material thrown away.
-              </div>
-            </div>
-            <div class="why-block__media">
-              <div class="ph" data-ratio="4:3">
-                <img src="images/buycard1.png" alt="High speed filling machine close-up">
-                <span class="ph__tag">Filling machine close-up, 4:3</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Reason 02 (Alternates sides) -->
-          <article class="why-block" data-aos="fade-up">
-            <div class="why-block__content">
-              <div class="why-num">02</div>
-              <h3 class="why-title">Technical help when you need it.</h3>
-              <p class="why-desc">
-                Our technical team and R&amp;D unit are available to fix mechanical and setting problems on your filling machines. When machine tolerances drift or powder density shifts, our engineers provide prompt tooling adjustments.
-              </p>
-              <div class="why-meaning">
-                <span class="why-meaning__label">What this means for you:</span>
-                You call us, not wait for a report.
-              </div>
-            </div>
-            <div class="why-block__media">
-              <div class="ph" data-ratio="4:3">
-                <img src="images/buycard2.png" alt="EPL Technical engineer working at customer filling machine">
-                <span class="ph__tag">Engineer at machine, 4:3</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Reason 03 -->
-          <article class="why-block" data-aos="fade-up">
-            <div class="why-block__content">
-              <div class="why-num">03</div>
-              <h3 class="why-title">Less downtime.</h3>
-              <p class="why-desc">
-                Capsule performance is built to give minimum downtime on the filling machine, so machine and operator output go up. Smooth separation and positive locking reduce cleaning stops.
-              </p>
-              <div class="why-meaning">
-                <span class="why-meaning__label">What this means for you:</span>
-                More capsules filled per shift.
-              </div>
-            </div>
-            <div class="why-block__media">
-              <div class="ph" data-ratio="4:3">
-                <img src="images/buycard3.png" alt="Packed formulation bottles and cartons">
-                <span class="ph__tag">Packed bottles, 4:3</span>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <!-- 6. Customer Voice (Single Quiet Text Block with Company Name, No Photo) -->
-        <div class="customer-voice-card" data-aos="zoom-in">
-          <blockquote class="customer-voice-card__quote">
-            &ldquo;Switching our high-speed filling lines to Erawat cut machine stoppage time by nearly 40%. The batch-to-batch dimensional consistency gives our plant managers dependable yield and zero batch rejections.&rdquo;
-          </blockquote>
-          <div class="customer-voice-card__author">
-            &mdash; Senior Vice President of Operations, Formulation Pharma Manufacturer
+        <div class="join-us-card" data-aos="fade-up" >
+          <span class="section-tag"><span class="section-tag__dot"></span>Why choose us?</span>
+          <h2 class="section-heading" style="margin-top: 0.5rem; margin-bottom: 0.5rem; color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;">Why <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">Us?</span></h2>
+          <ul class="why-points-grid">
+            <li>Minimal rejection on customer&rsquo;s filling machine, resulting in higher yield and lesser wastage of expensive formulation.</li>
+            <li>Readily available technical team and R&amp;D unit to rectify mechanical and setting related problems on customer&rsquo;s filling machines.</li>
+            <li>Providing remarkable consumption in the filling machine, thus giving minimum downtime and maximum operator output.</li>
+            <li>US DMF certified since 2004</li>
+            <li>Short and customized lead-time</li>
+            <li>Halal Certified</li>
+            <li>Dedicated fleet of air-conditioned containers to door deliver capsules up to customer&rsquo;s plant in India.</li>
+            <li>Wide and varied range of capsules to cater to most of the requirements of customers.</li>
+            <li>Confirms to WHO-GMP, USP, BP</li>
+            <li>ISO Certified</li>
+            <li>GMP Certified</li>
+          </ul>
+          <div class="why-edge-callout">
+            As we manufacture the machines ourselves, we have a facility of highly automated plant and sophisticated support staff. This gives an extra edge over competition, in supplying better capsules with higher consistency and continuity. Customers can rely on us more than any other supplier.
           </div>
         </div>
       </div>
@@ -294,7 +266,7 @@
             <span class="section-tag"><span class="section-tag__dot"></span>Let's Collaborate</span>
           </div>
           <h2 class="cta-band__text cta-about__heading">
-            Ready to evaluate Erawat<br><span class="cta-about__heading-accent">capsules on your line?</span>
+            We believe in fulfilling our customers&rsquo; requirements <span class="cta-about__heading-accent">exactly as they desire.</span>
           </h2>
         </div>
 

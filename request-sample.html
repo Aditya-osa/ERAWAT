@@ -18,6 +18,29 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/styles.css?v=2.5">
   <link rel="stylesheet" href="css/aos.css">
+  <style>
+    .sample-legend {
+      display: block !important;
+      width: 100% !important;
+      background: #e1eed9 !important;
+      border-left: 5px solid #f36f0b !important;
+      border-radius: 6px !important;
+      padding: 7px 14px !important;
+      color: #1C552C !important;
+      -webkit-text-fill-color: #1C552C !important;
+      font-weight: 700 !important;
+      font-size: 1.08rem;
+      margin: 0 0 1rem !important;
+    }
+    .sample-subnote { font-size: 0.85rem; color: var(--ink-600, #475569); margin: -0.5rem 0 1rem; }
+    .sample-table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #cbd5e1; border-radius: 10px; background: #ffffff; margin-bottom: 1.25rem; }
+    .sample-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 0.86rem; }
+    .sample-table th { background: #f2f8ef; color: #1C552C; font-weight: 700; text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid #cbd5e1; white-space: nowrap; }
+    .sample-table td { padding: 0.5rem 0.65rem; border-bottom: 1px solid #f1f5f9; vertical-align: middle; }
+    .sample-table tr:last-child td { border-bottom: 0; }
+    .sample-table__size { font-weight: 700; color: #1C552C; white-space: nowrap; width: 82px; }
+    .sample-table .join-input { padding: 0.45rem 0.65rem !important; min-height: 36px !important; font-size: 0.85rem !important; }
+  </style>
 </head>
 <body>
   <!-- ====================================================================
@@ -198,173 +221,212 @@
       </div>
     </section>
 
-    <!-- 2. Form + What Happens Next (3 Short Groups) -->
-    <section class="section">
+    <!-- 2. Free Sample Form + Fulfillment Info -->
+    <section class="join-us-section" aria-label="Free Sample Form">
       <div class="container">
-        <div class="split-layout" style="align-items: flex-start;">
-          <!-- Left: 3-Group Form -->
-          <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: clamp(1.5rem, 3vw, 2.5rem); box-shadow: 0 4px 16px rgba(0,0,0,0.04);" data-aos="fade-right">
-            <h2 style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 800; color: var(--ink-950); margin: 0 0 1.5rem;">Sample Dispatch Request</h2>
-
-            <form id="sampleDispatchForm">
-              <!-- Group 1: Your Company -->
-              <fieldset style="border: none; padding: 0; margin: 0 0 1.75rem 0;">
-                <legend style="font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; color: var(--green-900); border-bottom: 2px solid var(--green-600); padding-bottom: 0.35rem; margin-bottom: 1rem; width: 100%;">1. Your Company Details</legend>
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; margin-bottom: 0.85rem;">
-                  <div class="field-line">
-                    <label class="field-line__label" for="sampCompanyName">Company Name<span class="required-star">*</span></label>
-                    <input class="field-line__input" type="text" id="sampCompanyName" name="company" placeholder="e.g. Medilife Formulations" required>
-                  </div>
-                  <div class="field-line">
-                    <label class="field-line__label" for="sampUserName">Your Name<span class="required-star">*</span></label>
-                    <input class="field-line__input" type="text" id="sampUserName" name="name" placeholder="e.g. Rajesh Sharma" required>
-                  </div>
-                </div>
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem;">
-                  <div class="field-line">
-                    <label class="field-line__label" for="sampEmail">Official Email<span class="required-star">*</span></label>
-                    <input class="field-line__input" type="email" id="sampEmail" name="email" placeholder="name@company.com" required>
-                  </div>
-                  <div class="field-line">
-                    <label class="field-line__label" for="sampPhone">Phone Number<span class="required-star">*</span></label>
-                    <input class="field-line__input" type="tel" id="sampPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit contact number">
-                  </div>
-                </div>
-              </fieldset>
-
-              <!-- Group 2: What You Need -->
-              <fieldset style="border: none; padding: 0; margin: 0 0 1.75rem 0;">
-                <legend style="font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; color: var(--green-900); border-bottom: 2px solid var(--green-600); padding-bottom: 0.35rem; margin-bottom: 1rem; width: 100%;">2. What You Need</legend>
-                
-                <div style="margin-bottom: 1rem;">
-                  <label class="field-line__label">Capsule Type<span class="required-star">*</span></label>
-                  <div style="display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin-top: 0.35rem;">
-                    <label style="font-size: 0.9rem; font-weight: 500; display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer;">
-                      <input type="radio" name="capsule_type" value="Gelatin" checked> Gelatin Hard Capsule
-                    </label>
-                    <label style="font-size: 0.9rem; font-weight: 500; display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer;">
-                      <input type="radio" name="capsule_type" value="HPMC"> HPMC Vegetarian Capsule
-                    </label>
-                  </div>
-                </div>
-
-                <div class="field-line" style="margin-bottom: 1rem;">
-                  <label class="field-line__label">Sizes Required (Multiple Selection)</label>
-                  <div class="interest-minimal__chips" style="margin-top: 0.35rem;">
-                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="00"><span>00</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="0EL"><span>0EL</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="0" checked><span>0</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="1"><span>1</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="2"><span>2</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="3"><span>3</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="4"><span>4</span></label>
-                    <label class="minimal-chip"><input type="checkbox" name="sample_size" value="5"><span>5</span></label>
-                  </div>
-                </div>
-
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; margin-bottom: 0.85rem;">
-                  <div class="field-line">
-                    <label class="field-line__label" for="sampColour">Colour Preference</label>
-                    <input class="field-line__input" type="text" id="sampColour" name="colour" placeholder="e.g. Clear, White/White, Custom">
-                  </div>
-                  <div class="field-line">
-                    <label class="field-line__label" for="sampVol">Monthly Requirement</label>
-                    <input class="field-line__input" type="text" id="sampVol" name="monthly_vol" placeholder="e.g. 5 Million Capsules">
-                  </div>
-                </div>
-
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem;">
-                  <div class="field-line">
-                    <label class="field-line__label" for="sampMachine">Filling Machine Make &amp; Model</label>
-                    <input class="field-line__input" type="text" id="sampMachine" name="machine" placeholder="e.g. Bosch GKF 702 / Pam Pac">
-                  </div>
-                  <div class="field-line">
-                    <label class="field-line__label" for="sampProduct">Product Formulation Type</label>
-                    <select class="field-line__input" id="sampProduct" name="formulation_type">
-                      <option value="Powder">Dry Powder</option>
-                      <option value="Granules">Granules</option>
-                      <option value="Pellets">Pellets / Beads</option>
-                      <option value="Liquid">Non-aqueous Liquid / Paste</option>
-                      <option value="Tablet">Tablet in Capsule</option>
-                    </select>
-                  </div>
-                </div>
-              </fieldset>
-
-              <!-- Group 3: Where to Send -->
-              <fieldset style="border: none; padding: 0; margin: 0 0 1.5rem 0;">
-                <legend style="font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; color: var(--green-900); border-bottom: 2px solid var(--green-600); padding-bottom: 0.35rem; margin-bottom: 1rem; width: 100%;">3. Shipping Destination</legend>
-                <div class="field-line" style="margin-bottom: 0.85rem;">
-                  <label class="field-line__label" for="sampAddress">Factory / Delivery Address<span class="required-star">*</span></label>
-                  <textarea class="field-line__input field-line__textarea" id="sampAddress" name="shipping_address" rows="2" placeholder="Street address, unit/gate number, city, and postal code..." required></textarea>
-                </div>
-                <div class="field-line" style="margin-bottom: 1rem;">
-                  <label class="field-line__label" for="sampCountry">Country<span class="required-star">*</span></label>
-                  <input class="field-line__input" type="text" id="sampCountry" name="country" placeholder="e.g. India" required>
-                </div>
-                <label style="font-size: 0.825rem; color: var(--ink-700); display: flex; align-items: flex-start; gap: 0.5rem; cursor: pointer;">
-                  <input type="checkbox" name="agree_contact" required checked style="margin-top: 0.2rem;">
-                  <span>I agree to be contacted by Erawat technical team regarding this sample request.</span>
-                </label>
-              </fieldset>
-
-              <button type="submit" class="btn-gradient-pill" style="width: 100%;"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Send Sample Request</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Sample Request</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
-              <div class="form-status is-hidden" id="sampleFormStatus" style="margin-top: 1rem;" role="status"></div>
-            </form>
+        <div class="join-us-card" data-aos="fade-up">
+          <div class="join-us-header" style="text-align: left !important; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 0.75rem;">
+            <div>
+              <span class="section-tag" style="margin-bottom: 0.5rem;"><span class="section-tag__dot"></span>Free Sample Form</span>
+              <h2 class="join-us-title" style="color: #1C552C !important; -webkit-text-fill-color: #1C552C !important; text-align: left !important; margin-bottom: 0.25rem;">Send <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">Inquiry</span></h2>
+              <p class="join-us-lead" style="max-width: none; text-align: left !important; margin: 0;">Send your requirements and we will soon connect you!</p>
+            </div>
+            <span style="font-size: 0.82rem; font-weight: 600; color: #dc2626;">* Compulsory Field</span>
           </div>
 
-          <!-- Right Column: What Happens Next (3 Numbered Lines) -->
-          <div data-aos="fade-left" data-aos-delay="150">
-            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: clamp(1.5rem, 2.5vw, 2rem); box-shadow: 0 4px 16px rgba(0,0,0,0.04); margin-bottom: 2rem;">
-              <span class="section-tag"><span class="section-tag__dot"></span>Fast Fulfillment</span>
-              <h3 style="font-family: var(--font-heading); font-size: 1.45rem; font-weight: 800; color: var(--ink-950); margin: 0.5rem 0 1.25rem;">What happens next</h3>
-
-              <div style="display: flex; flex-direction: column; gap: 1.5rem;">
-                <div style="display: flex; gap: 1rem; align-items: flex-start;">
-                  <span style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--green-600); line-height: 1;">1</span>
-                  <div>
-                    <strong style="display: block; font-size: 0.95rem; color: var(--ink-950); margin-bottom: 0.2rem;">Technical Review</strong>
-                    <p style="font-size: 0.85rem; color: var(--ink-700); margin: 0; line-height: 1.5;">Our engineering team reviews your filling machine model and active formulation requirements.</p>
-                  </div>
+          <form id="sampleDispatchForm">
+            <!-- 1. Contact & Address Details -->
+            <div class="join-section-block">
+              <h3 class="sample-legend">1. Contact &amp; Address Details</h3>
+              <div class="join-form-grid-3">
+                <div class="join-field-group">
+                  <label class="join-label" for="sampUserName">Name<span class="required-star">*</span></label>
+                  <input class="join-input" type="text" id="sampUserName" name="name" placeholder="Full Name" minlength="2" required>
                 </div>
-
-                <div style="display: flex; gap: 1rem; align-items: flex-start;">
-                  <span style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--green-600); line-height: 1;">2</span>
-                  <div>
-                    <strong style="display: block; font-size: 0.95rem; color: var(--ink-950); margin-bottom: 0.2rem;">Email Confirmation</strong>
-                    <p style="font-size: 0.85rem; color: var(--ink-700); margin: 0; line-height: 1.5;">We confirm exact size, colour availability, and batch quantity by email within 24 hours.</p>
-                  </div>
+                <div class="join-field-group">
+                  <label class="join-label" for="sampCompanyName">Organization<span class="required-star">*</span></label>
+                  <input class="join-input" type="text" id="sampCompanyName" name="company" placeholder="Organization / Company Name" minlength="2" required>
                 </div>
+                <div class="join-field-group">
+                  <label class="join-label" for="sampDesignation">Designation</label>
+                  <input class="join-input" type="text" id="sampDesignation" name="designation" placeholder="e.g. QA / Production Manager">
+                </div>
+              </div>
 
-                <div style="display: flex; gap: 1rem; align-items: flex-start;">
-                  <span style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--green-600); line-height: 1;">3</span>
-                  <div>
-                    <strong style="display: block; font-size: 0.95rem; color: var(--ink-950); margin-bottom: 0.2rem;">Sample Ships (2&ndash;3 Working Days)</strong>
-                    <p style="font-size: 0.85rem; color: var(--ink-700); margin: 0; line-height: 1.5;">Your sample box is sealed in moisture-barrier packaging and dispatched via express courier with tracking.</p>
-                  </div>
+              <div class="join-field-group">
+                <label class="join-label" for="sampAddress">Street Address<span class="required-star">*</span></label>
+                <input class="join-input" type="text" id="sampAddress" name="shipping_address" placeholder="Street address, unit / plot number" minlength="4" required>
+              </div>
+
+              <div class="join-form-grid-3">
+                <div class="join-field-group">
+                  <label class="join-label" for="sampCity">City<span class="required-star">*</span></label>
+                  <input class="join-input" type="text" id="sampCity" name="city" placeholder="City" minlength="2" required>
+                </div>
+                <div class="join-field-group">
+                  <label class="join-label" for="sampState">State<span class="required-star">*</span></label>
+                  <input class="join-input" type="text" id="sampState" name="state" placeholder="State / Province" minlength="2" required>
+                </div>
+                <div class="join-field-group">
+                  <label class="join-label" for="sampZip">Zip Code<span class="required-star">*</span></label>
+                  <input class="join-input" type="text" id="sampZip" name="zip" placeholder="Postal / Zip Code" pattern="[A-Za-z0-9\-\s]{3,12}" title="Enter a valid 3-12 character Zip / Postal Code" required>
+                </div>
+              </div>
+
+              <div class="join-form-grid-3">
+                <div class="join-field-group">
+                  <label class="join-label" for="sampCountry">Country<span class="required-star">*</span></label>
+                  <select class="join-select" id="sampCountry" name="country" required>
+                    <option value="" disabled selected>Select Country</option>
+                    <option>Afghanistan</option><option>Albania</option><option>Algeria</option><option>American Samoa</option><option>Andorra</option><option>Angola</option><option>Anguilla</option><option>Antarctica</option><option>Antigua And Barbuda</option><option>Argentina</option><option>Armenia</option><option>Aruba</option><option>Australia</option><option>Austria</option><option>Azerbaijan</option><option>Bahamas, The</option><option>Bahrain</option><option>Bangladesh</option><option>Barbados</option><option>Belarus</option><option>Belgium</option><option>Belize</option><option>Benin</option><option>Bermuda</option><option>Bhutan</option><option>Bolivia</option><option>Bosnia and Herzegovina</option><option>Botswana</option><option>Bouvet Island</option><option>Brazil</option><option>British Indian Ocean Territory</option><option>Brunei</option><option>Bulgaria</option><option>Burkina Faso</option><option>Burundi</option><option>Cambodia</option><option>Cameroon</option><option>Canada</option><option>Cape Verde</option><option>Cayman Islands</option><option>Central African Republic</option><option>Chad</option><option>Chile</option><option>China</option><option>Christmas Island</option><option>Cocos (Keeling) Islands</option><option>Colombia</option><option>Comoros</option><option>Congo</option><option>Congo, Democratic Republic of the</option><option>Cook Islands</option><option>Costa Rica</option><option>Cote D'Ivoire (Ivory Coast)</option><option>Croatia (Hrvatska)</option><option>Cuba</option><option>Cyprus</option><option>Czech Republic</option><option>Denmark</option><option>Djibouti</option><option>Dominica</option><option>Dominican Republic</option><option>East Timor</option><option>Ecuador</option><option>Egypt</option><option>El Salvador</option><option>Equatorial Guinea</option><option>Eritrea</option><option>Estonia</option><option>Ethiopia</option><option>Falkland Islands (Islas Malvinas)</option><option>Faroe Islands</option><option>Fiji Islands</option><option>Finland</option><option>France</option><option>French Guiana</option><option>French Polynesia</option><option>French Southern Territories</option><option>Gabon</option><option>Gambia, The</option><option>Georgia</option><option>Germany</option><option>Ghana</option><option>Gibraltar</option><option>Greece</option><option>Greenland</option><option>Grenada</option><option>Guadeloupe</option><option>Guam</option><option>Guatemala</option><option>Guinea</option><option>Guinea-Bissau</option><option>Guyana</option><option>Haiti</option><option>Heard and McDonald Islands</option><option>Honduras</option><option>Hong Kong S.A.R.</option><option>Hungary</option><option>Iceland</option><option>India</option><option>Indonesia</option><option>Iran</option><option>Iraq</option><option>Ireland</option><option>Israel</option><option>Italy</option><option>Jamaica</option><option>Japan</option><option>Jordan</option><option>Kazakhstan</option><option>Kenya</option><option>Kiribati</option><option>Korea</option><option>Korea, North</option><option>Kuwait</option><option>Kyrgyzstan</option><option>Laos</option><option>Latvia</option><option>Lebanon</option><option>Lesotho</option><option>Liberia</option><option>Libya</option><option>Liechtenstein</option><option>Lithuania</option><option>Luxembourg</option><option>Macau S.A.R.</option><option>Macedonia, Former Yugoslav Republic of</option><option>Madagascar</option><option>Malawi</option><option>Malaysia</option><option>Maldives</option><option>Mali</option><option>Malta</option><option>Marshall Islands</option><option>Martinique</option><option>Mauritania</option><option>Mauritius</option><option>Mayotte</option><option>Mexico</option><option>Micronesia</option><option>Moldova</option><option>Monaco</option><option>Mongolia</option><option>Montserrat</option><option>Morocco</option><option>Mozambique</option><option>Myanmar</option><option>Namibia</option><option>Nauru</option><option>Nepal</option><option>Netherlands Antilles</option><option>Netherlands, The</option><option>New Caledonia</option><option>New Zealand</option><option>Nicaragua</option><option>Niger</option><option>Nigeria</option><option>Niue</option><option>Norfolk Island</option><option>Northern Mariana Islands</option><option>Norway</option><option>Oman</option><option>Pakistan</option><option>Palau</option><option>Panama</option><option>Papua New Guinea</option><option>Paraguay</option><option>Peru</option><option>Philippines</option><option>Pitcairn Island</option><option>Poland</option><option>Portugal</option><option>Puerto Rico</option><option>Qatar</option><option>Reunion</option><option>Romania</option><option>Russia</option><option>Rwanda</option><option>Saint Helena</option><option>Saint Kitts And Nevis</option><option>Saint Lucia</option><option>Saint Pierre and Miquelon</option><option>Saint Vincent And The Grenadines</option><option>Samoa</option><option>San Marino</option><option>Sao Tome and Principe</option><option>Saudi Arabia</option><option>Senegal</option><option>Seychelles</option><option>Sierra Leone</option><option>Singapore</option><option>Slovakia</option><option>Slovenia</option><option>Solomon Islands</option><option>Somalia</option><option>South Africa</option><option>South Georgia And The South Sandwich Islands</option><option>Spain</option><option>Sri Lanka</option><option>Sudan</option><option>Suriname</option><option>Svalbard And Jan Mayen Islands</option><option>Swaziland</option><option>Sweden</option><option>Switzerland</option><option>Syria</option><option>Taiwan</option><option>Tajikistan</option><option>Tanzania</option><option>Thailand</option><option>Togo</option><option>Tokelau</option><option>Tonga</option><option>Trinidad And Tobago</option><option>Tunisia</option><option>Turkey</option><option>Turkmenistan</option><option>Turks And Caicos Islands</option><option>Tuvalu</option><option>Uganda</option><option>Ukraine</option><option>United Arab Emirates</option><option>United Kingdom</option><option>United States</option><option>United States Minor Outlying Islands</option><option>Uruguay</option><option>Uzbekistan</option><option>Vanuatu</option><option>Vatican City State (Holy See)</option><option>Venezuela</option><option>Vietnam</option><option>Virgin Islands (British)</option><option>Virgin Islands (US)</option><option>Wallis And Futuna Islands</option><option>Yemen</option><option>Yugoslavia</option><option>Zambia</option><option>Zimbabwe</option>
+                  </select>
+                </div>
+                <div class="join-field-group">
+                  <label class="join-label" for="sampPhone">Phone<span class="required-star">*</span></label>
+                  <input class="join-input" type="tel" id="sampPhone" name="phone" placeholder="e.g. 9876543210" required pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric" title="Enter a valid 10-digit phone number">
+                </div>
+                <div class="join-field-group">
+                  <label class="join-label" for="sampFax">Fax</label>
+                  <input class="join-input" type="text" id="sampFax" name="fax" placeholder="Fax number (Optional)">
+                </div>
+              </div>
+
+              <div class="join-form-grid-2">
+                <div class="join-field-group">
+                  <label class="join-label" for="sampEmail">E-mail<span class="required-star">*</span></label>
+                  <input class="join-input" type="email" id="sampEmail" name="email" placeholder="name@company.com" required>
                 </div>
               </div>
             </div>
 
-            <!-- 4. FAQ -->
-            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.5rem;">
-              <h3 style="font-family: var(--font-heading); font-size: 1.25rem; font-weight: 800; color: var(--ink-950); margin: 0 0 1rem;">Sample Policy FAQs</h3>
-              
-              <div style="border-bottom: 1px solid #edf2f7; padding-bottom: 0.75rem; margin-bottom: 0.75rem;">
-                <strong style="display: block; font-size: 0.9rem; color: var(--ink-950); margin-bottom: 0.2rem;">Is the trial sample free?</strong>
-                <p style="font-size: 0.825rem; color: var(--ink-700); margin: 0; line-height: 1.5;">Yes. Complimentary trial sample boxes are provided to verified pharmaceutical and nutraceutical manufacturers.</p>
-              </div>
-
-              <div style="border-bottom: 1px solid #edf2f7; padding-bottom: 0.75rem; margin-bottom: 0.75rem;">
-                <strong style="display: block; font-size: 0.9rem; color: var(--ink-950); margin-bottom: 0.2rem;">How many capsules are provided?</strong>
-                <p style="font-size: 0.825rem; color: var(--ink-700); margin: 0; line-height: 1.5;">Standard sample packs contain 1,000 to 5,000 capsules, enough for multiple machine tooling calibration test runs.</p>
-              </div>
-
-              <div>
-                <strong style="display: block; font-size: 0.9rem; color: var(--ink-950); margin-bottom: 0.2rem;">Do you ship sample packs internationally?</strong>
-                <p style="font-size: 0.825rem; color: var(--ink-700); margin: 0; line-height: 1.5;">Yes. We regularly dispatch samples worldwide along with CoA and customs clearance documentation.</p>
+            <!-- 2. Filling Machines (Optional) -->
+            <div class="join-section-block">
+              <h3 class="sample-legend">2. Filling Machines (Optional)</h3>
+              <div class="join-form-grid-3">
+                <div class="join-field-group">
+                  <label class="join-label" for="sampMachine">Filling machines You have model &amp; Make</label>
+                  <input class="join-input" type="text" id="sampMachine" name="machine" placeholder="e.g. Bosch GKF 702 / Pam Pac">
+                </div>
+                <div class="join-field-group">
+                  <label class="join-label" for="sampMcInHouse">M/C's in House (In no.)</label>
+                  <input class="join-input" type="number" min="0" id="sampMcInHouse" name="mc_in_house" placeholder="e.g. 4">
+                </div>
+                <div class="join-field-group">
+                  <label class="join-label" for="sampMcVendor">M/C's at Your Vendor</label>
+                  <input class="join-input" type="number" min="0" id="sampMcVendor" name="mc_vendor" placeholder="e.g. 2">
+                </div>
               </div>
             </div>
+
+            <!-- 3. Regular Capsule Consumption -->
+            <div class="join-section-block">
+              <h3 class="sample-legend">3. Regular Capsule Consumption</h3>
+              <p class="sample-subnote">* Regular or/and Seasonal — enter monthly volume (Millions per Month) and most common colors.</p>
+              <div class="sample-table-wrap">
+                <table class="sample-table">
+                  <thead>
+                    <tr>
+                      <th>Size</th>
+                      <th>Gelatin (Millions/mo)</th>
+                      <th>HPMC (Millions/mo)</th>
+                      <th>Gelatin Most Common Colors</th>
+                      <th>HPMC Most Common Colors</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="sample-table__size">'00'</td><td><input class="join-input" type="text" name="reg_gel_a_00" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_hpmc_a_00" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_gel_b_00" placeholder="Color"></td><td><input class="join-input" type="text" name="reg_hpmc_b_00" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'0EL'</td><td><input class="join-input" type="text" name="reg_gel_a_0EL" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_hpmc_a_0EL" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_gel_b_0EL" placeholder="Color"></td><td><input class="join-input" type="text" name="reg_hpmc_b_0EL" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'0'</td><td><input class="join-input" type="text" name="reg_gel_a_0" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_hpmc_a_0" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_gel_b_0" placeholder="Color"></td><td><input class="join-input" type="text" name="reg_hpmc_b_0" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'1'</td><td><input class="join-input" type="text" name="reg_gel_a_1" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_hpmc_a_1" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_gel_b_1" placeholder="Color"></td><td><input class="join-input" type="text" name="reg_hpmc_b_1" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'2'</td><td><input class="join-input" type="text" name="reg_gel_a_2" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_hpmc_a_2" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_gel_b_2" placeholder="Color"></td><td><input class="join-input" type="text" name="reg_hpmc_b_2" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'3'</td><td><input class="join-input" type="text" name="reg_gel_a_3" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_hpmc_a_3" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_gel_b_3" placeholder="Color"></td><td><input class="join-input" type="text" name="reg_hpmc_b_3" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'4'</td><td><input class="join-input" type="text" name="reg_gel_a_4" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_hpmc_a_4" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_gel_b_4" placeholder="Color"></td><td><input class="join-input" type="text" name="reg_hpmc_b_4" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'5'</td><td><input class="join-input" type="text" name="reg_gel_a_5" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_hpmc_a_5" placeholder="Millions"></td><td><input class="join-input" type="text" name="reg_gel_b_5" placeholder="Color"></td><td><input class="join-input" type="text" name="reg_hpmc_b_5" placeholder="Color"></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- 4. Seasonal Consumption -->
+            <div class="join-section-block">
+              <h3 class="sample-legend">4. Seasonal Consumption</h3>
+              <div class="sample-table-wrap">
+                <table class="sample-table">
+                  <thead>
+                    <tr>
+                      <th>Size</th>
+                      <th>Gelatin (Millions)</th>
+                      <th>HPMC (Millions)</th>
+                      <th>Gelatin Colors</th>
+                      <th>HPMC Colors</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="sample-table__size">'00'</td><td><input class="join-input" type="text" name="sea_gel_a_00" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_hpmc_a_00" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_gel_b_00" placeholder="Color"></td><td><input class="join-input" type="text" name="sea_hpmc_b_00" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'0EL'</td><td><input class="join-input" type="text" name="sea_gel_a_0EL" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_hpmc_a_0EL" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_gel_b_0EL" placeholder="Color"></td><td><input class="join-input" type="text" name="sea_hpmc_b_0EL" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'0'</td><td><input class="join-input" type="text" name="sea_gel_a_0" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_hpmc_a_0" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_gel_b_0" placeholder="Color"></td><td><input class="join-input" type="text" name="sea_hpmc_b_0" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'1'</td><td><input class="join-input" type="text" name="sea_gel_a_1" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_hpmc_a_1" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_gel_b_1" placeholder="Color"></td><td><input class="join-input" type="text" name="sea_hpmc_b_1" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'2'</td><td><input class="join-input" type="text" name="sea_gel_a_2" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_hpmc_a_2" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_gel_b_2" placeholder="Color"></td><td><input class="join-input" type="text" name="sea_hpmc_b_2" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'3'</td><td><input class="join-input" type="text" name="sea_gel_a_3" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_hpmc_a_3" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_gel_b_3" placeholder="Color"></td><td><input class="join-input" type="text" name="sea_hpmc_b_3" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'4'</td><td><input class="join-input" type="text" name="sea_gel_a_4" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_hpmc_a_4" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_gel_b_4" placeholder="Color"></td><td><input class="join-input" type="text" name="sea_hpmc_b_4" placeholder="Color"></td></tr>
+                    <tr><td class="sample-table__size">'5'</td><td><input class="join-input" type="text" name="sea_gel_a_5" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_hpmc_a_5" placeholder="Millions"></td><td><input class="join-input" type="text" name="sea_gel_b_5" placeholder="Color"></td><td><input class="join-input" type="text" name="sea_hpmc_b_5" placeholder="Color"></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- 5. Free Samples Of -->
+            <div class="join-section-block">
+              <h3 class="sample-legend">5. Free Samples Of<span class="required-star">*</span></h3>
+              <p class="sample-subnote">Specify Cap Color and Body Color for the Gelatin or HPMC sizes you require.</p>
+              <div class="sample-table-wrap">
+                <table class="sample-table">
+                  <thead>
+                    <tr>
+                      <th>Size<span class="required-star">*</span></th>
+                      <th>Gelatin<span class="required-star">*</span> Cap Color</th>
+                      <th>Gelatin<span class="required-star">*</span> Body Color</th>
+                      <th>HPMC<span class="required-star">*</span> Cap Color</th>
+                      <th>HPMC<span class="required-star">*</span> Body Color</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="sample-table__size">'00'</td><td><input class="join-input" type="text" name="samp_gel_a_00" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_a_00" placeholder="Body Color"></td><td><input class="join-input" type="text" name="samp_gel_b_00" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_b_00" placeholder="Body Color"></td></tr>
+                    <tr><td class="sample-table__size">'0EL'</td><td><input class="join-input" type="text" name="samp_gel_a_0EL" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_a_0EL" placeholder="Body Color"></td><td><input class="join-input" type="text" name="samp_gel_b_0EL" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_b_0EL" placeholder="Body Color"></td></tr>
+                    <tr><td class="sample-table__size">'0'</td><td><input class="join-input" type="text" name="samp_gel_a_0" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_a_0" placeholder="Body Color"></td><td><input class="join-input" type="text" name="samp_gel_b_0" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_b_0" placeholder="Body Color"></td></tr>
+                    <tr><td class="sample-table__size">'1'</td><td><input class="join-input" type="text" name="samp_gel_a_1" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_a_1" placeholder="Body Color"></td><td><input class="join-input" type="text" name="samp_gel_b_1" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_b_1" placeholder="Body Color"></td></tr>
+                    <tr><td class="sample-table__size">'2'</td><td><input class="join-input" type="text" name="samp_gel_a_2" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_a_2" placeholder="Body Color"></td><td><input class="join-input" type="text" name="samp_gel_b_2" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_b_2" placeholder="Body Color"></td></tr>
+                    <tr><td class="sample-table__size">'3'</td><td><input class="join-input" type="text" name="samp_gel_a_3" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_a_3" placeholder="Body Color"></td><td><input class="join-input" type="text" name="samp_gel_b_3" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_b_3" placeholder="Body Color"></td></tr>
+                    <tr><td class="sample-table__size">'4'</td><td><input class="join-input" type="text" name="samp_gel_a_4" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_a_4" placeholder="Body Color"></td><td><input class="join-input" type="text" name="samp_gel_b_4" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_b_4" placeholder="Body Color"></td></tr>
+                    <tr><td class="sample-table__size">'5'</td><td><input class="join-input" type="text" name="samp_gel_a_5" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_a_5" placeholder="Body Color"></td><td><input class="join-input" type="text" name="samp_gel_b_5" placeholder="Cap Color"></td><td><input class="join-input" type="text" name="samp_hpmc_b_5" placeholder="Body Color"></td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <label style="font-size: 0.85rem; color: var(--ink-700); display: flex; align-items: flex-start; gap: 0.5rem; cursor: pointer; margin-bottom: 1.25rem;">
+                <input type="checkbox" name="agree_contact" required checked style="margin-top: 0.2rem;">
+                <span>I agree to be contacted by Erawat technical team regarding this free sample request.</span>
+              </label>
+
+              <button type="submit" class="btn-gradient-pill"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Send Sample Request</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Send Sample Request</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></button>
+              <div class="form-status is-hidden" id="sampleFormStatus" style="margin-top: 1rem;" role="status"></div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Location Map -->
+        <div style="margin: var(--space-2xl) 0 0;" data-aos="fade-up">
+          <span class="section-tag"><span class="section-tag__dot"></span>Location</span>
+          <h2 class="section-heading" style="color: #1C552C !important; -webkit-text-fill-color: #1C552C !important;">Facility Location <span style="color: #f36f0b !important; -webkit-text-fill-color: #f36f0b !important;">&amp; Directions</span></h2>
+          <div class="facility-map-bg-box">
+            <iframe
+              class="facility-map-iframe"
+              src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!2m1!1sErawat+Pharma+Limited,+12-C/FA,+Scheme+No.+94,+Ring+Road,+Near+Pipliyahana+Square,+Indore,+Madhya+Pradesh+452016!6i16"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Erawat Pharma Limited Location Map">
+            </iframe>
           </div>
         </div>
       </div>
@@ -375,16 +437,16 @@
       <div class="container cta-band__inner cta-about__inner">
         <div class="cta-about__left">
           <div class="cta-about__eyebrow-row">
-            <span class="section-tag"><span class="section-tag__dot"></span>Let's Collaborate</span>
+            <span class="section-tag"><span class="section-tag__dot"></span>Reach Us &amp; Learn More</span>
           </div>
-          <h2 class="cta-band__text cta-about__heading">
-            Have questions before<br><span class="cta-about__heading-accent">submitting your request?</span>
+          <h2 class="cta-band__text cta-about__heading" style="font-size: clamp(1.25rem, 1.8vw, 1.75rem) !important; line-height: 1.3 !important;">
+            We believe in fulfilling our customers&rsquo; requirements <span class="cta-about__heading-accent">exactly as they desire.</span>
           </h2>
         </div>
 
         <div class="cta-about__right">
           <div class="cta-band__actions cta-about__actions">
-          <a class="btn-gradient-pill cta-about__btn-orange" href="contact.html"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Contact Us</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Contact Us</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
+          <a class="btn-gradient-pill cta-about__btn-orange" href="contact.html"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Contact</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Contact</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
           <button type="button" class="btn-outline-white" data-open-modal="modalSendInquiry">Send Inquiry</button>
         </div>
         </div>
@@ -549,5 +611,20 @@
 
   <script src="js/aos.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script>
+    (function () {
+      var form = document.getElementById('sampleDispatchForm');
+      if (!form) return;
+      var sampleInputs = [].slice.call(form.querySelectorAll('input[name^="samp_"]'));
+      if (!sampleInputs.length) return;
+      function syncSampleValidity() {
+        var hasAny = sampleInputs.some(function (el) { return el.value.trim() !== ''; });
+        sampleInputs[0].setCustomValidity(hasAny ? '' : 'Please specify at least one sample Cap or Body color.');
+      }
+      syncSampleValidity();
+      sampleInputs.forEach(function (el) { el.addEventListener('input', syncSampleValidity); });
+      form.addEventListener('reset', function () { setTimeout(syncSampleValidity, 0); });
+    })();
+  </script>
 </body>
 </html>
