@@ -215,6 +215,16 @@
       font-weight: 700;
     }
 
+    #missionSection .mission-word {
+      display: inline-block;
+      white-space: nowrap;
+    }
+
+    #missionSection .mission-char {
+      display: inline-block;
+      will-change: transform, opacity;
+    }
+
     .mission-capsule-art {
       display: block;
       width: clamp(340px, 44vw, 560px);
@@ -353,11 +363,18 @@
       position: absolute;
       right: 0;
       bottom: 0;
-      width: 36px;
-      height: 36px;
-      background: #67b922;
-      border-top-left-radius: 100%;
+      width: 96px;
+      height: 90px;
+      background: radial-gradient(100% 100% at 0 0, transparent 98.5%, #67b922 100%);
       pointer-events: none;
+      z-index: 1;
+    }
+
+    @media (max-width: 767px) {
+      .phil-card::after {
+        width: 68px;
+        height: 64px;
+      }
     }
 
     .phil-card__head {
@@ -1405,7 +1422,7 @@
         <div class="mission-parallax__content">
           <span class="section-tag" data-aos="fade-down" data-aos-duration="600"><span class="section-tag__dot"></span>Our Mission</span>
 
-          <blockquote class="mission-card__text" data-aos="fade-up" data-aos-duration="700" data-aos-delay="150">
+          <blockquote class="mission-card__text">
             <span class="mission-quote-mark mission-quote-mark--open" aria-hidden="true">&ldquo;</span>To provide pharmaceutical manufacturers with products and services with consistent quality of such a level that gives our customers <span class="mission-hl-green">highest output, highest reliability, maximum continuity</span> and thus <span class="mission-hl-orange">lowest production cost.</span><span class="mission-quote-mark mission-quote-mark--close" aria-hidden="true">&rdquo;</span>
           </blockquote>
 
@@ -1441,6 +1458,70 @@
         </div>
       </div>
     </section>
+    <script>
+      (function () {
+        if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+        var sec = document.getElementById('missionSection');
+        var quote = sec && sec.querySelector('.mission-card__text');
+        if (!quote) return;
+
+        var chars = [];
+        function wrapTextNodes(node) {
+          [].slice.call(node.childNodes).forEach(function (child) {
+            if (child.nodeType === 3) {
+              var parts = child.nodeValue.split(/(\s+)/);
+              var frag = document.createDocumentFragment();
+              parts.forEach(function (p) {
+                if (!p) return;
+                if (/^\s+$/.test(p)) {
+                  frag.appendChild(document.createTextNode(p));
+                } else {
+                  var w = document.createElement('span');
+                  w.className = 'mission-word';
+                  for (var i = 0; i < p.length; i++) {
+                    var c = document.createElement('span');
+                    c.className = 'mission-char';
+                    c.textContent = p[i];
+                    chars.push(c);
+                    w.appendChild(c);
+                  }
+                  frag.appendChild(w);
+                }
+              });
+              node.replaceChild(frag, child);
+            } else if (child.nodeType === 1 && !child.classList.contains('mission-quote-mark')) {
+              wrapTextNodes(child);
+            }
+          });
+        }
+        wrapTextNodes(quote);
+        if (!chars.length) return;
+
+        function initMissionAnim() {
+          if (!(window.gsap && window.ScrollTrigger)) return;
+          gsap.registerPlugin(ScrollTrigger);
+          function reset() { gsap.set(chars, { opacity: 0, y: 10, overwrite: 'auto' }); }
+          function play() {
+            gsap.fromTo(chars, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, stagger: 0.012, ease: 'power2.out', overwrite: 'auto' });
+          }
+          reset();
+          ScrollTrigger.create({
+            trigger: sec,
+            start: 'top 80%',
+            end: 'bottom 15%',
+            onEnter: play,
+            onEnterBack: play,
+            onLeave: reset,
+            onLeaveBack: reset
+          });
+        }
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', initMissionAnim);
+        } else {
+          initMissionAnim();
+        }
+      })();
+    </script>
 
     <!-- 6. Guiding Philosophy & Quality Policy -->
     <section class="section phil-section">
