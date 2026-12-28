@@ -5506,11 +5506,18 @@ textarea:focus {
   display: grid;
   grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.92fr) minmax(0, 1.16fr) minmax(0, 0.92fr) minmax(0, 1.02fr);
   gap: var(--tree-gap, 16px);
-  align-items: stretch;
+  align-items: start;
   position: relative;
   z-index: 2;
   margin-top: 44px;
 }
+
+/* Reorder cards so Gelatin (Red) is centered; shrink cards to fit content */
+#cardSpecialty { order: 1; }
+#treeBayLeft { order: 2; }
+#cardGelatin { order: 3; }
+#treeBayRight { order: 4; }
+#cardHpmc { order: 5; }
 
 /* Tree Card Structure */
 .tree-card {
@@ -5522,7 +5529,7 @@ textarea:focus {
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
   display: flex;
   flex-direction: column;
-  height: 100%;
+  height: auto;
 }
 
 .tree-card:hover {

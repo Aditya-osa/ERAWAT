@@ -134,8 +134,71 @@
   }
 
   /* ------------------------------------------------------------------------
-     2. INQUIRY FORM VALIDATION
+     2. INQUIRY FORM VALIDATION + SHARED PHP SUBMIT HELPER
      ------------------------------------------------------------------------ */
+  function submitFormToPhp(form, formType, callbacks) {
+    const fd = new FormData(form);
+    fd.set("form_type", formType || "Website Inquiry");
+
+    // Combine multi-checkbox groups (gelatin_size / hpmc_size) into comma-separated strings
+    ["gelatin_size", "hpmc_size"].forEach(function (name) {
+      const vals = fd.getAll(name).filter(Boolean);
+      if (vals.length) {
+        fd.delete(name);
+        fd.set(name + "s", vals.join(", "));
+      }
+    });
+
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const origDisabled = submitBtn ? submitBtn.disabled : false;
+    if (submitBtn) submitBtn.disabled = true;
+
+    fetch("send-mail.php", {
+      method: "POST",
+      body: fd,
+      headers: { "X-Requested-With": "XMLHttpRequest" },
+    })
+      .then(function (res) {
+        return res
+          .json()
+          .catch(function () {
+            return { ok: false, error: "Server error. Please try again." };
+          })
+          .then(function (data) {
+            return { status: res.status, data: data };
+          });
+      })
+      .then(function (result) {
+        if (submitBtn) submitBtn.disabled = origDisabled;
+        if (result.data && result.data.ok) {
+          if (callbacks && typeof callbacks.onSuccess === "function") {
+            callbacks.onSuccess(result.data);
+          } else {
+            window.location.href = result.data.redirect || "thank-you.html";
+          }
+        } else {
+          const msg =
+            (result.data && result.data.error) ||
+            "Your message could not be sent. Please try again.";
+          if (callbacks && typeof callbacks.onError === "function") {
+            callbacks.onError(msg);
+          } else {
+            alert(msg);
+          }
+        }
+      })
+      .catch(function () {
+        if (submitBtn) submitBtn.disabled = origDisabled;
+        const msg =
+          "Could not reach the server. Please check your connection and try again.";
+        if (callbacks && typeof callbacks.onError === "function") {
+          callbacks.onError(msg);
+        } else {
+          alert(msg);
+        }
+      });
+  }
+
   function initInquiryForm() {
     const form = document.getElementById("inquiryForm");
     const statusBox = document.getElementById("formStatus");
@@ -203,10 +266,21 @@
         return;
       }
 
-      statusBox.textContent =
-        "Thank you! Your inquiry has been sent to Erawat Pharma Limited. Our team will contact you shortly.";
-      statusBox.classList.remove("is-hidden");
-      form.reset();
+      submitFormToPhp(form, "Website Inquiry", {
+        onSuccess: function (data) {
+          statusBox.className = "form-status form-status--success";
+          statusBox.textContent =
+            "Thank you! Your inquiry has been sent to Erawat Pharma Limited. Redirecting...";
+          statusBox.classList.remove("is-hidden");
+          form.reset();
+          window.location.href = data.redirect || "thank-you.html";
+        },
+        onError: function (msg) {
+          statusBox.className = "form-status form-status--error";
+          statusBox.textContent = msg;
+          statusBox.classList.remove("is-hidden");
+        },
+      });
     });
   }
 
@@ -802,11 +876,26 @@
           return;
         }
 
-        form.style.display = "none";
-        if (statusBox) {
-          statusBox.classList.remove("is-hidden");
-          statusBox.style.display = "block";
-        }
+        const formLabels = {
+          globalInquiryForm: "Modal Inquiry",
+          quickSampleForm: "Quick Sample Request",
+          jobApplyForm: "Job Application",
+        };
+        submitFormToPhp(form, formLabels[form.id] || "Website Inquiry", {
+          onSuccess: function (data) {
+            form.style.display = "none";
+            if (statusBox) {
+              statusBox.classList.remove("is-hidden");
+              statusBox.style.display = "block";
+            }
+            window.setTimeout(function () {
+              window.location.href = data.redirect || "thank-you.html";
+            }, 900);
+          },
+          onError: function (msg) {
+            alert(msg);
+          },
+        });
       });
     });
   }
@@ -1149,25 +1238,35 @@
 
         const submitBtn = joinForm.querySelector("button[type='submit']");
         if (submitBtn) {
-          submitBtn.disabled = true;
           submitBtn.textContent = "Submitting Application...";
         }
 
-        setTimeout(function () {
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = "Submit Application &rarr;";
-          }
-          if (joinStatus) {
-            joinStatus.className = "form-status form-status--success";
-            joinStatus.innerHTML =
-              "<strong>Thank you for applying!</strong> Your application has been received by the Erawat HR & Technical Recruitment panel. We will review your profile and contact you soon.";
-            joinStatus.classList.remove("is-hidden");
-          }
-          joinForm.reset();
-          if (fileNameDisplay) fileNameDisplay.textContent = "";
-          joinStatus.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        }, 1200);
+        submitFormToPhp(joinForm, "Career Application", {
+          onSuccess: function (data) {
+            if (submitBtn) {
+              submitBtn.innerHTML = "Submit Application &rarr;";
+            }
+            if (joinStatus) {
+              joinStatus.className = "form-status form-status--success";
+              joinStatus.innerHTML =
+                "<strong>Thank you for applying!</strong> Your application has been received by the Erawat HR & Technical Recruitment panel. Redirecting...";
+              joinStatus.classList.remove("is-hidden");
+            }
+            joinForm.reset();
+            if (fileNameDisplay) fileNameDisplay.textContent = "";
+            window.location.href = data.redirect || "thank-you.html";
+          },
+          onError: function (msg) {
+            if (submitBtn) {
+              submitBtn.innerHTML = "Submit Application &rarr;";
+            }
+            if (joinStatus) {
+              joinStatus.className = "form-status form-status--error";
+              joinStatus.textContent = msg;
+              joinStatus.classList.remove("is-hidden");
+            }
+          },
+        });
       });
     }
   }
@@ -1327,15 +1426,17 @@
     [
       {
         formId: "contactPageForm",
+        formType: "Contact Form",
         statusId: "contactFormStatus",
         successMsg:
-          "Thank you! Your message has been received. Our team will respond within 24 hours.",
+          "Thank you! Your message has been received. Redirecting...",
       },
       {
         formId: "sampleDispatchForm",
+        formType: "Sample Dispatch Request",
         statusId: "sampleFormStatus",
         successMsg:
-          "Thank you! Your sample dispatch request has been received. We will confirm details within 24 hours.",
+          "Thank you! Your sample dispatch request has been received. Redirecting...",
       },
     ].forEach(function (cfg) {
       const form = document.getElementById(cfg.formId);
@@ -1356,12 +1457,24 @@
           if (res.firstInvalid) res.firstInvalid.focus();
           return;
         }
-        if (statusBox) {
-          statusBox.className = "form-status form-status--success";
-          statusBox.textContent = cfg.successMsg;
-          statusBox.classList.remove("is-hidden");
-        }
-        form.reset();
+        submitFormToPhp(form, cfg.formType, {
+          onSuccess: function (data) {
+            if (statusBox) {
+              statusBox.className = "form-status form-status--success";
+              statusBox.textContent = cfg.successMsg;
+              statusBox.classList.remove("is-hidden");
+            }
+            form.reset();
+            window.location.href = data.redirect || "thank-you.html";
+          },
+          onError: function (msg) {
+            if (statusBox) {
+              statusBox.className = "form-status form-status--error";
+              statusBox.textContent = msg;
+              statusBox.classList.remove("is-hidden");
+            }
+          },
+        });
       });
     });
   }

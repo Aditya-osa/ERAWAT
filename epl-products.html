@@ -885,7 +885,7 @@
         <div class="cta-about__right">
           <div class="cta-band__actions cta-about__actions">
           <a class="btn-outline-white" href="request-sample.html">Request Sample</a>
-          <a class="btn-gradient-pill cta-about__btn-orange" href="contact.html"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Talk to our technical team</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Talk to our technical team</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
+          <a class="btn-gradient-pill cta-about__btn-orange" href="contact.html"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Talk to our technical team</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Talk to our  team</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2L8 6L4 10" /></svg></span></span></a>
         </div>
         </div>
       </div>
@@ -1062,5 +1062,26 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="js/animations.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script>
+    (function () {
+      var blue = document.getElementById('cardSpecialty');
+      var green = document.getElementById('cardHpmc');
+      if (!blue || !green) return;
+      function sync() {
+        blue.style.minHeight = '';
+        green.style.minHeight = '';
+        if (window.innerWidth <= 900) return;
+        var h = Math.max(blue.offsetHeight, green.offsetHeight);
+        blue.style.minHeight = h + 'px';
+        green.style.minHeight = h + 'px';
+      }
+      window.addEventListener('load', sync);
+      window.addEventListener('resize', sync);
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(sync);
+      }
+      sync();
+    })();
+  </script>
 </body>
 </html>
