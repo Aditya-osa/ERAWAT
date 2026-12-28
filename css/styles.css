@@ -9233,25 +9233,31 @@ main .tree-card__title {
 }
 
 .faq-header {
-  max-width: 760px;
-  margin-inline: auto;
-  text-align: center;
-  margin-bottom: clamp(2rem, 4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  margin-bottom: clamp(2rem, 3.5vw, 2.75rem);
+}
+
+.faq-header .section-heading {
+  margin-bottom: 0.6rem;
 }
 
 .faq-lead {
   color: var(--ink-700, #334155);
   font-size: clamp(0.98rem, 0.92rem + 0.25vw, 1.08rem);
   line-height: 1.65;
-  margin: 0.75rem auto 0;
+  max-width: 68ch;
+  margin: 0;
 }
 
 .faq-list {
-  max-width: 960px;
-  margin-inline: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.95rem 1.25rem;
+  align-items: start;
 }
 
 .faq-item {
@@ -9278,7 +9284,7 @@ main .tree-card__title {
 .faq-trigger {
   width: 100%;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 1rem;
   padding: 1.15rem 1.35rem;
@@ -9287,26 +9293,31 @@ main .tree-card__title {
   text-align: left;
   cursor: pointer;
   font-family: var(--font-heading, "Rubik", sans-serif);
-  font-size: clamp(0.98rem, 0.92rem + 0.22vw, 1.08rem);
+  font-size: clamp(0.96rem, 0.91rem + 0.2vw, 1.04rem);
   font-weight: 600;
-  line-height: 1.4;
+  line-height: 1.45;
   color: #0f172a;
-}
-
-.faq-num {
-  color: #f36f0b;
-  font-weight: 700;
-  margin-right: 0.45rem;
 }
 
 .faq-q-text {
   flex: 1;
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+
+.faq-num {
+  flex: 0 0 2.3ch;
+  color: #f36f0b;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
 }
 
 .faq-icon {
   flex: 0 0 28px;
   width: 28px;
   height: 28px;
+  margin-top: 1px;
   border-radius: 50%;
   background: #eef6ea;
   color: #1C552C;
@@ -9343,9 +9354,9 @@ main .tree-card__title {
 }
 
 .faq-panel {
-  padding: 0 1.35rem 1.25rem;
+  padding: 0 1.35rem 1.25rem calc(1.35rem + 2.3ch + 0.55rem);
   color: #334155;
-  font-size: 0.96rem;
+  font-size: 0.95rem;
   line-height: 1.7;
 }
 
@@ -9363,12 +9374,18 @@ main .tree-card__title {
   justify-content: center;
 }
 
+@media (max-width: 959px) {
+  .faq-list {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 767px) {
   .faq-trigger {
     padding: 1rem 1.1rem;
   }
   .faq-panel {
-    padding: 0 1.1rem 1.1rem;
+    padding: 0 1.1rem 1.1rem calc(1.1rem + 2.3ch + 0.55rem);
   }
 }
 
