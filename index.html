@@ -638,8 +638,9 @@
     }
 
     .site-header .btn-gradient-pill {
-      padding: 10px 20px !important;
-      font-size: 0.82rem !important;
+      padding: 12px 24px !important;
+      min-height: 44px !important;
+      font-size: clamp(0.88rem, 1vw, 1.1rem) !important;
     }
 
     .btn-black-pill::before,
@@ -687,6 +688,7 @@
 
     .site-header .btn-gradient-pill::before,
     .site-header .nav__mobile-cta .btn-gradient-pill::before {
+      display: block !important;
       background: #ff6600 !important;
     }
 

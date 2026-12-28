@@ -3922,6 +3922,7 @@ body.is-loading {
 
 .btn-gradient-pill:hover .btn-anim__text-track,
 .btn-black-pill:hover .btn-anim__text-track,
+.btn-outline-white:hover .btn-anim__text-track,
 .btn-primary:hover .btn-anim__text-track,
 .btn:hover .btn-anim__text-track {
   transform: translateY(-100%);
@@ -7122,11 +7123,14 @@ main svg:not([class*="btn"] svg):not(.ez-wheel svg) {
 
 .site-header .btn-gradient-pill,
 .site-header .nav__mobile-cta .btn-gradient-pill {
+  padding: 12px 24px !important;
+  min-height: 44px !important;
   transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, transform 0.25s ease !important;
 }
 
 .site-header .btn-gradient-pill::before,
 .site-header .nav__mobile-cta .btn-gradient-pill::before {
+  display: block !important;
   background: #ff6600 !important;
 }
 
@@ -7507,12 +7511,14 @@ textarea:focus {
 }
 
 .cta-band--about .cta-about__btn-orange {
-  background: #ff6600 !important;
+  background: #bd2920 !important;
+  border-color: #bd2920 !important;
   color: #ffffff !important;
 }
 
 .cta-band--about .cta-about__btn-orange:hover {
-  background: #e05500 !important;
+  background: #ff6600 !important;
+  border-color: #ff6600 !important;
   color: #ffffff !important;
 }
 
@@ -8083,7 +8089,7 @@ body {
 
 :is(.page-banner--cert, .page-banner--mfg, .page-banner--contact, .page-banner--products) {
   background: #ffffff url('../images/banners/about-banner.webp') center center / cover no-repeat !important;
-  min-height: 25.33vw !important;
+  min-height: 33.33vw !important;
   padding-block: clamp(2rem, 4vw, 4.5rem) !important;
   border-block-end: 1px solid #e2e8f0 !important;
 }
@@ -8221,7 +8227,7 @@ body {
   border-color: #991b1b !important;
 }
 
-/* Disable Hover Color Change on CTA Band Buttons */
+/* CTA Band Buttons: Red at rest, Orange on hover */
 .cta-band .btn-outline-white,
 .cta-band .btn-gradient-pill {
   min-height: 48px !important;
@@ -8229,9 +8235,19 @@ body {
   white-space: nowrap !important;
 }
 
-.cta-band .btn-outline-white::before,
-.cta-band .btn-gradient-pill::before {
+.cta-band .btn-gradient-pill {
+  background: #bd2920 !important;
+  border-color: #bd2920 !important;
+  color: #ffffff !important;
+}
+
+.cta-band .btn-outline-white::before {
   display: none !important;
+}
+
+.cta-band .btn-gradient-pill::before {
+  display: block !important;
+  background: #ff6600 !important;
 }
 
 .cta-band .btn-outline-white:hover {
@@ -8241,8 +8257,8 @@ body {
 }
 
 .cta-band .btn-gradient-pill:hover {
-  background: #bd2920 !important;
-  border-color: #bd2920 !important;
+  background: #ff6600 !important;
+  border-color: #ff6600 !important;
   color: #ffffff !important;
 }
 
