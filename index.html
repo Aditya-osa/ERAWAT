@@ -4365,8 +4365,6 @@
             var we = outQuart(cl(enter * 3.1 - .75 - i * .22));
             w.style.transform = 'translate3d(0,' + (reduce ? 0 : (1 - we) * 112).toFixed(2) + '%,0)';
           });
-          sub.style.opacity = reduce ? 1 : sE.toFixed(4);
-          sub.style.transform = 'translate3d(0,' + (reduce ? 0 : (1 - sE) * 16).toFixed(2) + 'px,0)';
 
           /* card entrance handled by CSS + IntersectionObserver */
           cards.forEach(function (c) {
@@ -4382,38 +4380,32 @@
             gsap.registerPlugin(ScrollTrigger);
             sec.classList.add('is-cards-visible', 'is-cards-settled');
             var isMobile = innerWidth < 768;
-            var dist = isMobile ? 36 : 60;
+            var dist = isMobile ? 26 : 44;
             function playCards(targets, staggerVal, dur) {
               gsap.killTweensOf(targets);
               gsap.fromTo(
                 targets,
-                { opacity: 0, x: -dist, y: dist },
-                { opacity: 1, x: 0, y: 0, duration: dur, stagger: staggerVal ? { each: staggerVal, from: 0 } : 0, ease: 'power2.out', overwrite: true }
+                { opacity: 0, y: dist },
+                { opacity: 1, y: 0, duration: dur, stagger: staggerVal ? { each: staggerVal, from: 0 } : 0, ease: 'power3.out', force3D: true, clearProps: 'transform', overwrite: true }
               );
             }
-            function resetCards(targets) {
-              gsap.killTweensOf(targets);
-              gsap.set(targets, { opacity: 0, x: -dist, y: dist });
-            }
-            function bindFullViewTrigger(target, onShow, onHide) {
-              var fits = target.offsetHeight < innerHeight - 20;
-              ScrollTrigger.create({
-                trigger: target,
-                start: fits ? 'bottom bottom' : 'top 15%',
-                end: fits ? 'top top' : 'bottom 85%',
-                onEnter: onShow,
-                onEnterBack: onShow,
-                onLeave: onHide,
-                onLeaveBack: onHide
-              });
-            }
-            resetCards(cards);
+            gsap.set(cards, { opacity: 0, y: dist });
             if (isMobile) {
               cards.forEach(function (card) {
-                bindFullViewTrigger(card, function () { playCards(card, 0, 1.15); }, function () { resetCards(card); });
+                ScrollTrigger.create({
+                  trigger: card,
+                  start: 'top 86%',
+                  once: true,
+                  onEnter: function () { playCards(card, 0, 0.55); }
+                });
               });
             } else {
-              bindFullViewTrigger(sec, function () { playCards(cards, 0.875, 1.25); }, function () { resetCards(cards); });
+              ScrollTrigger.create({
+                trigger: row,
+                start: 'top 84%',
+                once: true,
+                onEnter: function () { playCards(cards, 0.14, 0.6); }
+              });
             }
           } else if ('IntersectionObserver' in window) {
             var cardThreshold = Math.min(0.35, (window.innerHeight * 0.35) / Math.max(1, sec.offsetHeight));
@@ -4644,16 +4636,6 @@
             w.style.transform = flat ? '' : 'translate3d(0,' + ((1 - wu) * 112).toFixed(2) + '%,0)';
           });
 
-          /* scrubbed paragraph spanning clean 0.04..0.64 range */
-          var N = sw.length, sc = cl((p - .04) / .58) * N;
-          for (var n = 0; n < N; n++) {
-            var ov = flat ? 1 : (.28 + .72 * qss(sc - n + .6));
-            if (Math.abs(ov - swLast[n]) > .004) {
-              swLast[n] = ov;
-              sw[n].style.opacity = ov.toFixed(3);
-            }
-          }
-
           /* button glide */
           var b = flat ? 1 : qss((p - .42) / .16);
           btnWrap.style.opacity = flat ? 1 : b.toFixed(4);
@@ -4879,8 +4861,6 @@
             var we = nar ? 1 : outQuart(cl(enter * 3.1 - .65 - n * .18));
             w.style.transform = (reduce || nar) ? '' : 'translate3d(0,' + ((1 - we) * 112).toFixed(2) + '%,0)';
           });
-          subWrap.style.opacity = (reduce || nar) ? 1 : sE.toFixed(4);
-          subWrap.style.transform = (reduce || nar) ? '' : 'translate3d(0,' + ((1 - sE) * 14).toFixed(2) + 'px,0)';
 
           /* expand the rounded preview cleanly via clipPath + GPU transform (desktop only) */
           var e = nar ? 0 : qss((p - .26) / .45), out = nar ? 0 : qss((p - .26) / .35);
@@ -5480,23 +5460,7 @@
   <script src="js/lenis.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script>
-    (function () {
-      if (matchMedia('(prefers-reduced-motion:reduce)').matches || !window.Lenis) return;
-      var lenis = new Lenis({
-        duration: 1.15,
-        easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); },
-        smoothWheel: true
-      });
-      if (window.ScrollTrigger) lenis.on('scroll', ScrollTrigger.update);
-      if (window.gsap) {
-        gsap.ticker.add(function (time) { lenis.raf(time * 1000); });
-        gsap.ticker.lagSmoothing(0);
-      } else {
-        (function raf(t) { lenis.raf(t); requestAnimationFrame(raf); })(0);
-      }
-    })();
-  </script>
+  <script src="js/animations.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 

@@ -9160,5 +9160,68 @@ main .tree-card__title {
   -webkit-text-fill-color: #ffffff !important;
 }
 
+/* ==========================================================================
+   MOTION & HOVER MICRO-INTERACTIONS (NON-BANNER SECTIONS ONLY)
+   ========================================================================== */
+.inquiry-image-card,
+.split-layout__media,
+.cert-card__preview,
+.gallery-tile {
+  overflow: hidden;
+}
+
+.ew-card,
+.tree-card,
+.cert-card,
+.phil-card {
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease;
+}
+
+.ew-card:hover,
+.tree-card:hover,
+.cert-card:hover,
+.phil-card:hover {
+  transform: translateY(-4px);
+}
+
+.ew-card .mfg-card__readmore svg,
+.cert-card__btn svg {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ew-card:hover .mfg-card__readmore svg,
+.cert-card:hover .cert-card__btn svg {
+  transform: translateX(4px);
+}
+
+.cert-card__preview img,
+.gallery-tile img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cert-card:hover .cert-card__preview img,
+.gallery-tile:hover img {
+  transform: scale(1.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ew-card,
+  .tree-card,
+  .cert-card,
+  .phil-card,
+  .ew-card .mfg-card__readmore svg,
+  .cert-card__btn svg,
+  .cert-card__preview img,
+  .gallery-tile img {
+    transition: none !important;
+  }
+  .ew-card:hover,
+  .tree-card:hover,
+  .cert-card:hover,
+  .phil-card:hover {
+    transform: none !important;
+  }
+}
+
 
 

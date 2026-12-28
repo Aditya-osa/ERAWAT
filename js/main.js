@@ -1277,8 +1277,29 @@
     }
 
     function startLenis() {
-      if (typeof Lenis === "undefined") return;
-      lenisInstance = new Lenis({ autoRaf: true, anchors: true });
+      if (typeof Lenis === "undefined" || lenisInstance) return;
+      if (window.innerWidth < 768) return;
+
+      var hasGsapTicker = !!(window.gsap && window.ScrollTrigger);
+      lenisInstance = new Lenis({
+        duration: 0.95,
+        easing: function (t) {
+          return 1 - Math.pow(1 - t, 3);
+        },
+        smoothWheel: true,
+        smoothTouch: false,
+        autoRaf: !hasGsapTicker,
+        anchors: true,
+      });
+
+      if (hasGsapTicker) {
+        lenisInstance.on("scroll", window.ScrollTrigger.update);
+        window.gsap.ticker.add(function (time) {
+          if (lenisInstance) lenisInstance.raf(time * 1000);
+        });
+        window.gsap.ticker.lagSmoothing(0);
+      }
+
       if (
         document.documentElement.classList.contains("is-loading") ||
         activeModal
@@ -1349,27 +1370,29 @@
      12d. CTA OUTLINE BUTTON TEXT ROLL ANIMATION
      ------------------------------------------------------------------------ */
   function initCtaOutlineButtonAnim() {
-    document.querySelectorAll(".cta-band .btn-outline-white").forEach(function (btn) {
-      if (btn.querySelector(".btn-anim__text")) return;
-      const label = btn.textContent.trim();
-      if (!label) return;
-      const wrap = document.createElement("span");
-      wrap.className = "btn-anim__text";
-      const track = document.createElement("span");
-      track.className = "btn-anim__text-track";
-      const item = document.createElement("span");
-      item.className = "btn-anim__text-item";
-      item.textContent = label;
-      const clone = document.createElement("span");
-      clone.className = "btn-anim__text-item btn-anim__text-clone";
-      clone.setAttribute("aria-hidden", "true");
-      clone.textContent = label;
-      track.appendChild(item);
-      track.appendChild(clone);
-      wrap.appendChild(track);
-      btn.textContent = "";
-      btn.appendChild(wrap);
-    });
+    document
+      .querySelectorAll(".cta-band .btn-outline-white")
+      .forEach(function (btn) {
+        if (btn.querySelector(".btn-anim__text")) return;
+        const label = btn.textContent.trim();
+        if (!label) return;
+        const wrap = document.createElement("span");
+        wrap.className = "btn-anim__text";
+        const track = document.createElement("span");
+        track.className = "btn-anim__text-track";
+        const item = document.createElement("span");
+        item.className = "btn-anim__text-item";
+        item.textContent = label;
+        const clone = document.createElement("span");
+        clone.className = "btn-anim__text-item btn-anim__text-clone";
+        clone.setAttribute("aria-hidden", "true");
+        clone.textContent = label;
+        track.appendChild(item);
+        track.appendChild(clone);
+        wrap.appendChild(track);
+        btn.textContent = "";
+        btn.appendChild(wrap);
+      });
   }
 
   /* ------------------------------------------------------------------------
