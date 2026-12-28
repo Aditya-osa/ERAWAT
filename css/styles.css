@@ -5623,11 +5623,12 @@ textarea:focus {
 
 .tree-card__title {
   font-family: var(--font-heading, "Poppins", sans-serif);
-  font-size: clamp(1.25rem, 1.15rem + 0.4vw, 1.55rem);
+  font-size: clamp(1.05rem, 1.35vw, 1.42rem);
   font-weight: 700;
   color: #ffffff;
   margin: 0;
   letter-spacing: -0.01em;
+  white-space: nowrap;
 }
 
 /* Card Body & List */
@@ -5642,7 +5643,13 @@ textarea:focus {
   flex: 1;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
+}
+
+.tree-card--blue .tree-card__list > .tree-card__item {
+  flex: 1 0 auto;
+  display: flex;
+  align-items: center;
 }
 
 .tree-card--green .tree-card__specs-btn {
