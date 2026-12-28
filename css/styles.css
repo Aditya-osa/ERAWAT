@@ -9397,5 +9397,69 @@ main .tree-card__title {
   }
 }
 
+/* --------------------------------------------------------------------------
+   HEADER TEXT HOVER — SMOOTH FONT WEIGHT (ZERO LAYOUT SHIFT)
+   -------------------------------------------------------------------------- */
+.site-header .nav__link[data-nav-label],
+.site-topbar__link[data-nav-label],
+.site-topbar__social-text[data-nav-label] {
+  display: inline-flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition:
+    color 0.22s ease,
+    font-weight 0.25s ease,
+    font-variation-settings 0.25s ease !important;
+}
+
+.site-header .nav__link[data-nav-label]::before,
+.site-topbar__link[data-nav-label]::before,
+.site-topbar__social-text[data-nav-label]::before {
+  content: attr(data-nav-label);
+  font-weight: 600;
+  font-variation-settings: "wght" 600;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.site-topbar__link--highlight[data-nav-label]::before {
+  font-weight: 700;
+  font-variation-settings: "wght" 700;
+}
+
+.site-header .nav__link[data-nav-label]:hover,
+.site-header .nav__link[data-nav-label]:focus-visible {
+  font-weight: 600 !important;
+  font-variation-settings: "wght" 600 !important;
+}
+
+.site-topbar__link[data-nav-label]:hover,
+.site-topbar__link[data-nav-label]:focus-visible,
+.site-topbar__social:hover .site-topbar__social-text[data-nav-label],
+.site-topbar__social:focus-visible .site-topbar__social-text[data-nav-label] {
+  font-weight: 600 !important;
+  font-variation-settings: "wght" 600 !important;
+}
+
+.site-topbar__link--highlight[data-nav-label]:hover,
+.site-topbar__link--highlight[data-nav-label]:focus-visible {
+  font-weight: 700 !important;
+  font-variation-settings: "wght" 700 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header .nav__link[data-nav-label],
+  .site-topbar__link[data-nav-label],
+  .site-topbar__social-text[data-nav-label] {
+    transition: color 0.2s ease !important;
+  }
+}
+
 
 

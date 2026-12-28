@@ -3,11 +3,31 @@
  * - Text elements: fade-in-up (y: 40 -> 0, opacity: 0 -> 1, 0.85s, power3.out, staggered).
  * - Images (Halyard /customers style): zoom-out reveal (scale: 1.16 -> 1, 1.2s, delay: 0.2s, power3.out, start: "top 95%").
  * - Cards & Grids: featured (y: 56, 1.1s), grids (y: 48, 1s), cards (y: 44, 0.8s, stagger: 0.09).
- * - Card title hover: x: 5px on enter, x: 0 on leave (0.45s, power3.out).
+ * - Header text hover: smooth font-weight transition (400 -> 600) with zero layout shift via data-nav-label reservation.
  * Excludes homepage banner image/3D (#ez), .hero-slider, and Our Mission (#missionSection, .section--mission).
  */
 (function () {
   "use strict";
+
+  // Reserve bold width on header/nav text so hover font-weight never shifts layout
+  function initHeaderNavLabels() {
+    document
+      .querySelectorAll(
+        ".site-header .nav__link, .site-topbar__link, .site-topbar__social-text"
+      )
+      .forEach(function (el) {
+        var label = el.textContent.trim();
+        if (label && !el.hasAttribute("data-nav-label")) {
+          el.setAttribute("data-nav-label", label);
+        }
+      });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initHeaderNavLabels);
+  } else {
+    initHeaderNavLabels();
+  }
 
   if (
     typeof window.matchMedia === "function" &&
@@ -412,42 +432,6 @@
     }
 
     /* ----------------------------------------------------------------------
-       4. CARD TITLE HOVER (x: 5px on enter, x: 0 on leave, 0.45s, power3.out)
-       ---------------------------------------------------------------------- */
-    function initCardTitleHover() {
-      var cards = gsap.utils.toArray(
-        ".ew-card, .cert-card, .tree-card, .phil-card, .why-points-grid > *"
-      );
-      cards.forEach(function (card) {
-        if (card.closest(EXCLUDED_MEDIA_ANCESTOR)) return;
-        var title = card.querySelector(
-          ".mfg-card__headline, .cert-card__title, .tree-card__title, .phil-card__title, h3, h4"
-        );
-        if (!title || card.dataset.animHoverInit === "1") return;
-        card.dataset.animHoverInit = "1";
-
-        card.addEventListener("mouseenter", function () {
-          gsap.to(title, {
-            x: 5,
-            duration: 0.45,
-            ease: "power3.out",
-            force3D: true,
-            overwrite: "auto",
-          });
-        });
-        card.addEventListener("mouseleave", function () {
-          gsap.to(title, {
-            x: 0,
-            duration: 0.45,
-            ease: "power3.out",
-            force3D: true,
-            overwrite: "auto",
-          });
-        });
-      });
-    }
-
-    /* ----------------------------------------------------------------------
        5. NUMERIC COUNTERS & FOOTER
        ---------------------------------------------------------------------- */
     function animateCountUp(el) {
@@ -520,7 +504,6 @@
     initGlobalTextRise();
     initImageZoomReveals();
     initCardsAndGrids();
-    initCardTitleHover();
     document.querySelectorAll(".stat-strip__num").forEach(animateCountUp);
     initFooter();
 
