@@ -4557,33 +4557,6 @@
 
         function hdrH() { return window.__erawatHdrH ? window.__erawatHdrH() : 0; }
 
-        /* word-by-word scroll scrub (links keep their colour, zero CSS transition fight) */
-        var sw = [], swLast = [];
-        function wrap(n) {
-          [].slice.call(n.childNodes).forEach(function (c) {
-            if (c.nodeType == 3) {
-              var f = document.createDocumentFragment();
-              c.textContent.split(/(\s+)/).forEach(function (w) {
-                if (!w) return;
-                if (/^\s+$/.test(w)) {
-                  f.appendChild(document.createTextNode(w));
-                } else {
-                  var s = document.createElement('span');
-                  s.className = 'sw';
-                  s.textContent = w;
-                  sw.push(s);
-                  swLast.push(-1);
-                  f.appendChild(s);
-                }
-              });
-              n.replaceChild(f, c);
-            } else if (c.nodeType == 1) {
-              wrap(c);
-            }
-          });
-        }
-        [].slice.call(text.querySelectorAll('p')).forEach(wrap);
-
         var words = h2.textContent.trim().split(/\s+/);
         h2.setAttribute('aria-label', h2.textContent.trim());
         h2.innerHTML = words.map(function (w) {

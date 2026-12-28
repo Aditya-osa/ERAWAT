@@ -327,6 +327,62 @@
       }
     );
 
+    /* ----------------------------------------------------------------------
+       0. HOMEPAGE BANNER TEXT RISE (#ez .ez-t children on scene activation)
+       ---------------------------------------------------------------------- */
+    function initBannerTextRise() {
+      var ez = document.getElementById("ez");
+      if (!ez) return;
+      var scenes = Array.prototype.slice.call(ez.querySelectorAll(".ez-t"));
+      var dotsWrap = document.getElementById("ez-dots");
+      if (!scenes.length) return;
+
+      var lastPlayed = -1;
+      function playScene(idx) {
+        if (idx === lastPlayed || !scenes[idx]) return;
+        lastPlayed = idx;
+        var kids = scenes[idx].querySelectorAll(
+          ".section-tag, h1, h2, p, .ez-btn"
+        );
+        if (!kids.length) return;
+        gsap.fromTo(
+          kids,
+          { y: 40, opacity: 0 },
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.85,
+            stagger: 0.08,
+            ease: "power3.out",
+            force3D: true,
+            clearProps: "transform",
+            overwrite: "auto",
+          }
+        );
+      }
+
+      // Scene 0 enters immediately on load
+      playScene(0);
+
+      if (dotsWrap && typeof MutationObserver !== "undefined") {
+        var obs = new MutationObserver(function () {
+          var dots = dotsWrap.children;
+          for (var i = 0; i < dots.length; i++) {
+            if (dots[i].classList.contains("on")) {
+              playScene(i);
+              break;
+            }
+          }
+        });
+        obs.observe(dotsWrap, {
+          subtree: true,
+          attributes: true,
+          attributeFilter: ["class"],
+        });
+      }
+    }
+
+    initBannerTextRise();
     initGlobalTextRise();
 
     window.addEventListener(
