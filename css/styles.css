@@ -3924,6 +3924,8 @@ body.is-loading {
 .btn-black-pill:hover .btn-anim__text-track,
 .btn-outline-white:hover .btn-anim__text-track,
 .btn-primary:hover .btn-anim__text-track,
+.btn-editorial-send:hover .btn-anim__text-track,
+.ew-card:hover .btn-anim__text-track,
 .btn:hover .btn-anim__text-track {
   transform: translateY(-100%);
 }
@@ -3974,6 +3976,8 @@ body.is-loading {
 .btn-gradient-pill:hover .btn-anim__icon-item:not(.btn-anim__icon-clone),
 .btn-black-pill:hover .btn-anim__icon-item:not(.btn-anim__icon-clone),
 .btn-primary:hover .btn-anim__icon-item:not(.btn-anim__icon-clone),
+.btn-editorial-send:hover .btn-anim__icon-item:not(.btn-anim__icon-clone),
+.ew-card:hover .btn-anim__icon-item:not(.btn-anim__icon-clone),
 .btn:hover .btn-anim__icon-item:not(.btn-anim__icon-clone) {
   transform: translateX(150%);
   opacity: 0;
@@ -3982,6 +3986,8 @@ body.is-loading {
 .btn-gradient-pill:hover .btn-anim__icon-clone,
 .btn-black-pill:hover .btn-anim__icon-clone,
 .btn-primary:hover .btn-anim__icon-clone,
+.btn-editorial-send:hover .btn-anim__icon-clone,
+.ew-card:hover .btn-anim__icon-clone,
 .btn:hover .btn-anim__icon-clone {
   transform: translateX(0);
   opacity: 1;

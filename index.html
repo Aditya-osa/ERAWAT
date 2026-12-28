@@ -706,7 +706,9 @@
     .btn-editorial-send,
     .ez-btn,
     .ez-t .btn-gradient-pill,
-    .pv-head-right .btn-black-pill {
+    .pv-head-right .btn-black-pill,
+    #ww-btn,
+    #faqReadMoreBtn {
       min-height: 48px !important;
       padding: 14px 26px !important;
       font-size: 0.92rem !important;
@@ -720,14 +722,18 @@
     .btn-editorial-send::before,
     .ez-btn::before,
     .ez-t .btn-gradient-pill::before,
-    .pv-head-right .btn-black-pill::before {
+    .pv-head-right .btn-black-pill::before,
+    #ww-btn::before,
+    #faqReadMoreBtn::before {
       background: #ff6600 !important;
     }
 
     .btn-editorial-send:hover,
     .ez-btn:hover,
     .ez-t .btn-gradient-pill:hover,
-    .pv-head-right .btn-black-pill:hover {
+    .pv-head-right .btn-black-pill:hover,
+    #ww-btn:hover,
+    #faqReadMoreBtn:hover {
       background: #ff6600 !important;
       border-color: #ff6600 !important;
       color: #FFFFFF !important;
@@ -2142,7 +2148,7 @@
       gap: 8px;
       padding: 9px 20px;
       border-radius: 999px;
-      background: #f36f0b;
+      background: #bd2920;
       color: #ffffff !important;
       font-family: var(--font-body, "Rubik", sans-serif);
       font-size: 0.9rem;
@@ -2155,7 +2161,7 @@
 
     .ew-card.mfg-card:hover .mfg-card__readmore,
     .ew-card.mfg-card.is-spot .mfg-card__readmore {
-      background: #e05e00;
+      background: #ff6600;
       color: #ffffff !important;
       text-decoration: none !important;
       letter-spacing: 0.01em !important;
@@ -2460,17 +2466,21 @@
     }
 
     #ww-btn.btn-black-pill {
-      background: #f36f0b !important;
-      border-color: #f36f0b !important;
+      background: #bd2920 !important;
+      border-color: #bd2920 !important;
       color: #ffffff !important;
       text-transform: uppercase;
       padding: 12px 26px !important;
       border-radius: 999px !important;
     }
 
+    #ww-btn.btn-black-pill::before {
+      background: #ff6600 !important;
+    }
+
     #ww-btn.btn-black-pill:hover {
-      background: #e05e00 !important;
-      border-color: #e05e00 !important;
+      background: #ff6600 !important;
+      border-color: #ff6600 !important;
     }
 
     .ww-grid {
@@ -4199,7 +4209,7 @@
                       </p>
                     </div>
                     <div class="mfg-card__action">
-                      <span class="mfg-card__readmore">Read More <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                      <span class="mfg-card__readmore"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Read More</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Read More</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></span>
                     </div>
                   </div>
                 </div>
@@ -4234,7 +4244,7 @@
                       </p>
                     </div>
                     <div class="mfg-card__action">
-                      <span class="mfg-card__readmore">Read More <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                      <span class="mfg-card__readmore"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Read More</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Read More</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></span>
                     </div>
                   </div>
                 </div>
@@ -4265,7 +4275,7 @@
                       </p>
                     </div>
                     <div class="mfg-card__action">
-                      <span class="mfg-card__readmore">Read More <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                      <span class="mfg-card__readmore"><span class="btn-anim__text"><span class="btn-anim__text-track"><span class="btn-anim__text-item">Read More</span><span class="btn-anim__text-item btn-anim__text-clone" aria-hidden="true">Read More</span></span></span><span class="btn-anim__icon"><span class="btn-anim__icon-track"><svg class="btn-anim__icon-item" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><svg class="btn-anim__icon-item btn-anim__icon-clone" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></span>
                     </div>
                   </div>
                 </div>
